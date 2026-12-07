@@ -1,0 +1,1 @@
+function r(o){return o?typeof o.swap_mode=="boolean"?o.swap_mode:!!(o.owner&&!o.paid):!1}function n(o,a=2){const e=Math.max(0,Math.floor(o)),t=Math.max(1,Math.floor(a));return Math.ceil(e/t)}export{r as i,n as p};

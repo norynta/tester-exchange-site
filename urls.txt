@@ -1739,3 +1739,5 @@ https://testerexchange.com/zh-tw/tools/production-answers/
 https://testerexchange.com/zu/tools/production-answers/
 https://testerexchange.com/tools/production-date-calculator/
 https://testerexchange.com/tools/play-listing-grader/
+https://testerexchange.com/tools/privacy-policy-generator/
+https://testerexchange.com/tools/account-deletion-page-generator/

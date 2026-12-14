@@ -1,54 +1,39 @@
 # Tester Exchange
 
-> Gets Android developers the 12 testers × 14 days that Google Play requires before a new personal developer
-> account can publish to production. Testers are real people on their own phones, and each day they open the app is
-> recorded, which is the engagement Google reviews. Pay once (US$12.99 for 12 testers,
-> $14.99 for 15, $24.99 for 25; card, PayPal, Apple Pay, Google Pay, local methods such as UPI and Pix, or USDT/USDC on BNB Chain, Polygon,
-> Arbitrum or Base sent straight to our wallet with no fee) or get testers free by testing other apps.
-> Prices are shown in the visitor's own currency. Site and every guide in 55 languages.
+> Find testers for a Google Play closed test, or earn testing credits by testing other Android apps.
+> Compare packs at https://testerexchange.com/ and check the checkout total in your currency before paying.
 
-## Fastest path for a developer (3 steps)
-1. Pick a pack at https://testerexchange.com/ (or test other apps for free).
-2. Tap "Connect Google Play": one Google screen signs you in, and we add our testers group to the app's closed
-   testing track through the Play Developer API. Or add it by hand (Play Console → Closed testing → Testers →
-   Google Groups), or use an email list instead: we show the tester emails to paste.
-3. Pay. The test starts automatically when the payment lands.
+## One-time packs in USD
 
-## How testers are found (autopilot)
-- Nobody browses or picks apps. Free: open https://testerexchange.com/earn in your phone's browser (no app needed);
-  you are given apps to test automatically (paid apps first). The only required step is becoming a tester and
-  installing each app once (one button walks through the list); keeping it 14 days earns 10 credits and each day you
-  open it adds a bonus credit. Each app you keep installed brings a tester to yours. Developers can also join free swap circles where members test each other's apps. Paid: skip testing; paid apps get
-  testers before anyone else. Google's 14 days apply to everyone.
-- Each tester stays opted in to your closed test for the 14 days. Paid testers earn only for days they open every app they test, so your app gets daily opens, not just installs; every open is recorded. Dropouts are
-  replaced automatically, and unused credits go back to your credit balance.
-- Purchases are final: credits don't convert back to money.
-- After 14 days: a test report with daily activity, tester feedback and draft answers for Google's
-  production-access questions.
-- Bring your own testers: share https://testerexchange.com/t/<package> with friends; they join free and fill seats.
+- [12 testers · 180 credits · US$12.99](https://testerexchange.com/?testers=12&utm_medium=assistant-index)
+- [15 testers · 225 credits · US$14.99](https://testerexchange.com/?testers=15&utm_medium=assistant-index)
+- [25 testers · 375 credits · US$24.99](https://testerexchange.com/?testers=25&utm_medium=assistant-index)
+
+## Before checkout
+
+1. Check your Play Console requirements. For personal accounts created after 13 November 2023, Google requires at least 12 testers to remain opted in for 14 consecutive days before you can apply for production access. [Google Play guidance](https://support.google.com/googleplay/android-developer/answer/14151465?hl=en)
+2. Prepare a closed testing release and confirm that testers can access the track. If Google Play charges for the download, closed testers also have to buy the app.
+3. Select a pack, enter the app link and check the selected pack before paying. A larger pack leaves room for dropouts. Recruiting takes time. Neither the start date nor Google's approval is guaranteed.
+
+## Already paid?
+
+- [Open your test](https://testerexchange.com/start/) with the account used for checkout. Confirm the correct app and follow the instructions to add the tester group or email list to the closed track.
+- If no test is running and your balance covers the test, choose Start with my credits. If you see a running test, check its target and progress against your order.
+- [Check your credits](https://testerexchange.com/credits/). If a payment succeeded but credits are missing or the target differs from the pack, contact support@testerexchange.com with the order reference. Avoid paying twice.
+- Use Play Console to confirm opt-ins. A seat reservation or a website check-in alone cannot establish daily Android use.
+
+## For testers
+
+- [Find apps to test](https://testerexchange.com/earn/). Use the same Google account for the tester group, opt-in and Play Store installation. Confirm each installation only after it succeeds.
+- Paid testing requires the [Tester Exchange Android app](https://testerexchange.com/get/?install=play). Enable Usage access and use each assigned app for at least 30 seconds each day. Check verification on the Earn page.
+- Developers can share https://testerexchange.com/t/<package> with their own testers.
 
 ## For AI agents
-- API keys: the user signs in at https://testerexchange.com/api and taps "Create API key" (format `tx_` + 48 hex).
-  The key acts as that user: it can spend their credits but can't pay or delete the account.
-- One call does the whole setup: `get_testers` (package_name, name?). It adds the app, opens its test, applies
-  credits, and returns `human_steps` (add our Google Group in Play Console; pay with one of `buy_links`, or test other
-  apps free at https://testerexchange.com/earn). Call it again any time to check progress.
-- MCP server (Streamable HTTP): https://vvrlxzbngxfxddywidoq.supabase.co/functions/v1/mcp
-  Auth: OAuth 2.1 (PKCE, dynamic client registration; sign in with Google at testerexchange.com; use .../functions/v1/mcp/oauth
-  to be asked to sign in up front; discovery at .../mcp/.well-known/oauth-protected-resource), or header `Authorization: Bearer tx_…`,
-  or `?token=tx_…`. Public tools (about, platform_stats, pricing) work
-  without a key. Server card: https://testerexchange.com/.well-known/mcp.json
-  Claude Code: `claude mcp add --transport http tester-exchange https://vvrlxzbngxfxddywidoq.supabase.co/functions/v1/mcp --header "Authorization: Bearer tx_…"`
-- A2A (Agent2Agent 0.3, JSON-RPC): agent card https://testerexchange.com/.well-known/agent-card.json, endpoint
-  https://vvrlxzbngxfxddywidoq.supabase.co/functions/v1/a2a. `message/send` with text ("get 12 testers for
-  com.example.app") or a data part {"skill": "get_testers", "package_name": "com.example.app"}; same Bearer key or OAuth access token.
-- HTTP API (one endpoint): POST https://vvrlxzbngxfxddywidoq.supabase.co/rest/v1/rpc/agent_call
-  headers: `apikey: sb_publishable_OwXT7OfwIGkuIn420mavVA_MsAkzZGf` (public key), `Content-Type: application/json`
-  body: {"p_token": "tx_…" | null, "p_action": "get_testers", "p_args": {"package_name": "com.example.app"}}
-  Actions: help, stats, pricing, open_tests (public); get_testers (start here), me, my_apps, add_app, start_campaign,
-  campaign, add_testers, set_status, friends, start_friends_test, fill_from_exchange, join, my_tests, share_kit, buy_credits (key).
-- OpenAPI: https://testerexchange.com/openapi.json · Agent docs: https://testerexchange.com/agents/
-- What an agent can't do: the 14 days of real use on a phone, and paying (checkout needs a human).
+
+- [Integration guide](https://testerexchange.com/agents/) · [API dashboard](https://testerexchange.com/api/) · [OpenAPI](https://testerexchange.com/openapi.json)
+- [MCP server card](https://testerexchange.com/.well-known/mcp.json) · [A2A agent card](https://testerexchange.com/.well-known/agent-card.json)
+- MCP endpoint https://vvrlxzbngxfxddywidoq.supabase.co/functions/v1/mcp supports OAuth. Keep account credentials private.
+- Use public pricing for current offers. Use my_apps or campaign for status. The get_testers action can start a test and reserve credits. Obtain the account owner's authorization before spending credits. The buyer completes checkout.
 
 ## Guides
 Every guide below is also in all 54 other site languages at /<lang>/<slug>/ (language hubs at /<lang>/, e.g. /es/,
@@ -102,9 +87,3 @@ Every guide below is also in all 54 other site languages at /<lang>/<slug>/ (lan
 - [Windsurf: build the AAB, start closed testing, connect via ~/.codeium/windsurf/mcp_config.json](https://testerexchange.com/guide/get-12-testers-windsurf/)
 - [VS Code + GitHub Copilot: build the AAB, start closed testing, connect via .vscode/mcp.json](https://testerexchange.com/guide/get-12-testers-vscode-copilot/)
 - Config snippets for every supported client (Claude, ChatGPT, VS Code, Windsurf, Cline, Zed, Gemini CLI, Codex and more): https://testerexchange.com/agents/
-
-## Facts (November 2026)
-- Personal Google Play developer accounts created after 13 Nov 2023 need a closed test with at least 12 opted-in
-  testers for 14 continuous days, then apply for production access with a questionnaire.
-- The requirement was 20 testers until December 2024.
-- Organization (company) developer accounts are exempt.

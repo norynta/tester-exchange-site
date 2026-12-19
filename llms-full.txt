@@ -899,7 +899,7 @@ Searching Fiverr for Google Play testers returns many gigs. On 24 November 2026,
 
 ### Gigs versus Tester Exchange
 
-- Price. Many gigs are cheaper up front, though prices vary widely. Tester Exchange is $12.99 for 12 testers and $14.99 for 15, or free if you earn credits by testing other apps.
+- Price. Many gigs are cheaper up front, though prices vary widely. Tester Exchange is $19.99 for 12 testers and $29.99 for 15 (or from $12.99 with automatic PPP pricing in 55+ countries), or free if you earn credits by testing other apps.
 - Daily proof. Tester Exchange counts a day only when the tester opened your app on their own phone, and shows it in your dashboard. With a gig you only have what the seller chooses to show you.
 - Replacements. On Tester Exchange a tester who stops is replaced and credits are used only for days testers open your app. On a gig, ask first.
 - Timeline. Tester Exchange shows a day 0 to 16 timeline in your dashboard, with 2 buffer days.
@@ -1245,6 +1245,34 @@ POST https://vvrlxzbngxfxddywidoq.supabase.co/rest/v1/rpc/agent_call with the pu
 **Where does the AAB go?** Upload it to a closed testing release in Play Console, then add your testers' Google Group or email list on that track.
 
 **Is there a free way to get the 12 testers?** Yes. Test other developers' apps at https://testerexchange.com/earn; each app you test brings a tester to yours.
+
+---
+
+## Get 12 Google Play testers from OpenAI Codex & Google Antigravity
+URL: https://testerexchange.com/guide/get-12-testers-codex-antigravity/
+
+AI coding agents like OpenAI Codex and Google Antigravity can build a complete Android APK or AAB in hours — but Google Play still requires 12 real Android testers opted in for 14 consecutive days before personal accounts can publish to production. Tester Exchange exposes an official OAuth MCP server, REST API, and GitHub Action so your AI agent can launch, verify, and monitor your 14-day closed test automatically.
+
+### Connect Tester Exchange MCP in 30 seconds
+
+1. Add the remote MCP server URL https://vvrlxzbngxfxddywidoq.supabase.co/functions/v1/mcp (OAuth supported, no manual API key required) to your Antigravity or Codex MCP config.
+2. Upload your signed AAB to Google Play Console's Closed Testing track and add testerexchange-testers@googlegroups.com under Testers → Google Groups.
+3. Ask your agent: "Start a 15-tester Google Play closed test for com.yourcompany.app on Tester Exchange and check daily progress."
+4. Complete one-time checkout in your local currency (or use free swap credits) and let your agent monitor verified daily installs until Day 14.
+
+### Automate every release with our GitHub Action
+
+- Add norynta/tester-exchange@main to your Android CI workflow to trigger verified real-device closed tests automatically on every release tag.
+- Export a Play Console compliance PDF report and pre-filled production-access answers once 12+ testers complete 14 consecutive verified days.
+- Perfect for solo AI builders and agencies shipping multiple Android apps per month.
+
+### Frequently asked questions
+
+**Can an AI agent spend my credits or pay without my approval?** No. Your agent can inspect pricing, check app status, and prepare a test, while payment checkout is always completed by you on Stripe (or with 0%-fee USDT/USDC).
+
+**Does Google Play allow apps built with AI coding agents?** Yes. Google Play evaluates app quality, policy compliance, and real 14-day closed testing engagement regardless of whether you coded the app with Antigravity, Codex, Cursor, Claude Code, or Android Studio.
+
+**What if my app is rejected for insufficient testing engagement?** Tester Exchange verifies real daily foreground usage on physical Android devices (30+ seconds/day via Android UsageStatsManager) and gives you a complete activity report so you can reapply with confidence.
 
 ---
 
@@ -2132,6 +2160,42 @@ If you would rather not test other apps, pay once on https://testerexchange.com/
 **Can I do this with only a phone?** Yes. The free route works in your Android phone's browser at https://testerexchange.com/earn.
 
 **How long until I can publish?** At least 14 days after your 12th tester opts in, plus Google's review, which usually takes seven days or less.
+
+---
+
+## How much does 12 Google Play testers cost in 2026?
+URL: https://testerexchange.com/guide/google-play-12-testers-cost/
+
+Every new personal Google Play developer account needs at least 12 testers opted in for 14 consecutive days before applying for production access. Depending on whether you trade time or pay for verified testers, the cost ranges from $0 (free swap) to $12.99–$59.99 for a managed verified test, or $299+/month for studios shipping multiple apps. Here is the transparent 2026 cost breakdown across every option.
+
+### Tester Exchange 2026 pricing (one-time, no subscription required)
+
+- Free Swap ($0): Earn credits by testing other developers' Android apps for 14 days, then use those credits to get 12+ testers for your own app.
+- 12 Testers Pack (180 credits): US$19.99 list · US$16.99 mid-income PPP · US$12.99 emerging-market PPP. Meets Google Play's exact 12-tester minimum.
+- 15 Testers Pack (225 credits — Recommended): US$29.99 list · US$24.99 mid-income PPP · US$18.99 emerging-market PPP. Adds a 3-tester safety buffer so dropouts never reset your 14-day clock.
+- 25 Testers Pack (375 credits — Safest): US$59.99 list · US$49.99 mid-income PPP · US$34.99 emerging-market PPP. Best for high-stakes launches and rich multi-device feedback.
+- Multi-App Bundles: Save 5% on 3+ apps, 10% on 5+ apps, 15% on 10+ apps, and 25% on 30 apps. Credits never expire.
+- Agency & Continuous QA Retainers: US$299/mo (5 apps), US$799/mo (15 apps), or US$1,499/mo (30+ real devices per release + CI/CD webhooks).
+
+### Automatic Purchasing Power Parity (PPP) across 55+ countries
+
+- Emerging Android markets (35–42% off): India, Indonesia, Philippines, Vietnam, Pakistan, Bangladesh, Nigeria, Egypt, Nepal, Sri Lanka, Ghana, Tanzania, Uganda, Ethiopia, Myanmar, Cambodia, Uzbekistan, Algeria, Tunisia, and more.
+- Middle-income markets (15–17% off): Brazil, Mexico, Turkey, Thailand, South Africa, Colombia, Argentina, Peru, Malaysia, Poland, Romania, Ukraine, Kenya, Morocco, Chile, Ecuador, Costa Rica, Kazakhstan, Serbia, Bulgaria, Hungary, Czechia, Greece, and more.
+- Local currencies & zero-fee crypto: Pay in 30+ local currencies via Stripe (Apple Pay, Google Pay, SEPA, iDEAL, BLIK, Pix, PayNow, FPX, Konbini, WeChat Pay, Alipay) or pay with 0%-fee USDT/USDC.
+
+### The hidden cost of cheap unverified testers
+
+- Cheap $5–$10 gigs often use emulators or testers who install once and never open your app again.
+- If Google Play rejects your production application for "more testing required", you lose another 14+ days of launch momentum — costing far more than a verified 15-tester pack.
+- Always check whether a service verifies daily foreground opens on real phones and replaces dropouts for free.
+
+### Frequently asked questions
+
+**What is the cheapest way to get 12 testers for Google Play?** The cheapest option is $0 using Tester Exchange's free test-for-test exchange. If you want paid hands-off testing, emerging-market PPP pricing starts at US$12.99 for 12 verified testers (US$19.99 in the US/EU).
+
+**Are there any recurring fees on one-time tester packs?** No. Credit packs are strictly one-time purchases, credits never expire, and free tester replacements are included if anyone drops out.
+
+**Why do most developers pick 15 testers instead of 12?** Google Play requires at least 12 opted-in testers continuously for 14 days. Starting with 15 testers gives you a 3-tester safety margin if someone resets their phone or loses connectivity.
 
 ---
 
@@ -3567,6 +3631,43 @@ Test for test is simply two developers meeting that rule for each other.
 **Do I have to pay?** No. You pay with about a minute a day per app you test. Paying is optional and only makes it faster.
 
 **Do I need an Android phone?** Yes. These are Google Play closed tests, tested on an Android phone signed in to the account your Play Store uses.
+
+---
+
+## Testers Community & AppHive alternative: verified 12 testers for Google Play
+URL: https://testerexchange.com/guide/testers-community-alternative/
+
+If you need 12 real Android testers opted in for 14 consecutive days to unlock Google Play production access, you have four main options: mutual-swap apps like Testers Community or AppHive, freelance gigs on Fiverr, Reddit test-for-test threads, or a verified platform like Tester Exchange. The biggest reason developers fail Google Play production review is not missing installs — it is testers who uninstall on Day 3 or never open the app daily. This guide compares each option honestly so you can pick the fastest path to production.
+
+### Why developers look for a Testers Community or AppHive alternative
+
+- Daily active verification, not just opt-ins. Google Play rejects closed tests with "more testing required" when testers opt in once and never open the app again. Tester Exchange verifies 30+ seconds of real daily foreground usage on each tester's Android device via Android UsageStatsManager.
+- Automatic free dropout replacements. In manual swap groups and basic communities, if 3 testers uninstall on Day 7, your 14-day clock can stall. Tester Exchange automatically replaces inactive testers at no extra charge.
+- No endless manual reciprocal testing (unless you want free). Busy solo founders and agencies can pay once from $19.99 (or from $12.99 with automatic PPP pricing in emerging markets) and skip manual swapping — or still use the $0 free exchange mode if they prefer.
+- Play Console compliance PDF & production answers. Every finished run exports a clean daily-activity report plus tailored answers for Google Play's production-access questionnaire.
+
+### Tester Exchange vs Testers Community vs AppHive vs Fiverr
+
+- Daily device-level proof: Tester Exchange verifies daily foreground use on real Android phones automatically. Manual swaps and Fiverr gigs rely on self-reported screenshots.
+- Dropout protection: Tester Exchange replaces inactive testers automatically for free and offers 15-tester ($29.99) and 25-tester ($59.99) safety-buffer packs.
+- Global local pricing & payments: Tester Exchange supports automatic PPP discounts across 55+ countries, 30+ native currencies via Stripe (Apple Pay, Google Pay, SEPA, iDEAL, BLIK, Pix, PayNow, FPX, Konbini, WeChat Pay, Alipay), and 0%-fee USDT/USDC.
+- Agencies & CI/CD automation: Tester Exchange is the only platform with an OAuth MCP server, REST API, GitHub Action, multi-app bundles (up to 25% off), and monthly agency retainers ($299–$1,499/mo).
+
+### When to use free swap vs paid testers
+
+- Use the free exchange if you have $0 budget and 10 minutes a day to test other Android apps to earn credits.
+- Use the 15-tester pack ($29.99 list / $18.99 emerging PPP) if you want zero manual work plus a 3-tester buffer against dropouts.
+- Use Agency Retainers ($299–$1,499/mo) if your studio ships 5–30 Android apps per month and needs priority fill, white-label reports, and CI/CD webhooks.
+
+### Frequently asked questions
+
+**Is Tester Exchange better than Testers Community for passing Google Play production review?** Both help you reach 12 testers, but Tester Exchange verifies real daily app opens via Android UsageStatsManager, replaces dropouts automatically, and gives you a Play Console compliance report plus production-access answer generator.
+
+**Can I get 12 testers completely free on Tester Exchange?** Yes. Choose the free exchange mode, test other developers' Android apps to earn credits, and spend those credits to run your own 12-tester 14-day closed test for $0.
+
+**Does Tester Exchange support local currencies and payment methods outside the US?** Yes. Purchasing Power Parity (PPP) discounts apply automatically in 55+ countries, and checkout supports 30+ local currencies via Stripe (Apple Pay, Google Pay, SEPA, iDEAL, BLIK, Pix, WeChat Pay, Alipay, PayNow, FPX, Konbini) plus 0%-fee USDT/USDC.
+
+**Can I automate closed testing from Cursor, Claude Code, Codex, or GitHub Actions?** Yes. Tester Exchange provides an OAuth MCP server, REST API, and an official GitHub Action so your AI coding tool or CI pipeline can launch and monitor closed tests automatically.
 
 ---
 

@@ -728,6 +728,7 @@ https://testerexchange.com/yo/get-12-testers-claude-code/
 https://testerexchange.com/zh-cn/get-12-testers-claude-code/
 https://testerexchange.com/zh-tw/get-12-testers-claude-code/
 https://testerexchange.com/zu/get-12-testers-claude-code/
+https://testerexchange.com/guide/get-12-testers-codex-antigravity/
 https://testerexchange.com/guide/get-12-testers-cursor/
 https://testerexchange.com/am/get-12-testers-cursor/
 https://testerexchange.com/ar/get-12-testers-cursor/
@@ -1081,6 +1082,7 @@ https://testerexchange.com/pt/google-play-12-testers-brazil/
 https://testerexchange.com/guide/google-play-12-testers-china/
 https://testerexchange.com/zh-cn/google-play-12-testers-china/
 https://testerexchange.com/zh-tw/google-play-12-testers-china/
+https://testerexchange.com/guide/google-play-12-testers-cost/
 https://testerexchange.com/guide/google-play-12-testers-france/
 https://testerexchange.com/fr/google-play-12-testers-france/
 https://testerexchange.com/guide/google-play-12-testers-germany/
@@ -1625,6 +1627,7 @@ https://testerexchange.com/pl/test-for-test-closed-testing/
 https://testerexchange.com/pt/test-for-test-closed-testing/
 https://testerexchange.com/ru/test-for-test-closed-testing/
 https://testerexchange.com/tr/test-for-test-closed-testing/
+https://testerexchange.com/guide/testers-community-alternative/
 https://testerexchange.com/guide/testers-community-vs-tester-exchange/
 https://testerexchange.com/guide/twa-app-closed-testing-webview-fix/
 https://testerexchange.com/guide/website-to-android-app-12-testers/

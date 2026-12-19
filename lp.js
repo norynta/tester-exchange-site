@@ -1,32 +1,47 @@
-// Local price next to the USD price on the static guide pages: "$16.99 · ≈ Rp 215.000".
-// Same country guess (time zone first) and the same cached rates (localStorage tx_rates) as the app (src/currency.ts).
-// Checkout charges USD (cards convert), so this is only a guide; nothing shows for US visitors or on any failure.
+// Local price next to the USD price on the static guide pages: "$19.99 · ≈ ₹1,140".
+// Same country guess (time zone first), PPP country tiers (TIER_LOW/TIER_MID) and cached rates (localStorage tx_rates)
+// as the app (src/currency.ts), so developing-market visitors on SEO pages see their real localized price.
 (function () {
   var els = document.querySelectorAll('[data-usd]')
   if (!els.length) return
-  var TZ = { 'Asia/Kolkata': 'INR', 'Asia/Calcutta': 'INR', 'Asia/Karachi': 'PKR', 'Asia/Dhaka': 'BDT', 'Asia/Jakarta': 'IDR',
-    'Asia/Makassar': 'IDR', 'Asia/Jayapura': 'IDR', 'Asia/Pontianak': 'IDR', 'Asia/Ho_Chi_Minh': 'VND', 'Asia/Saigon': 'VND',
-    'Asia/Bangkok': 'THB', 'Asia/Manila': 'PHP', 'Asia/Kuala_Lumpur': 'MYR', 'Europe/Istanbul': 'TRY', 'Africa/Cairo': 'EGP',
-    'Africa/Lagos': 'NGN', 'Africa/Nairobi': 'KES', 'Africa/Accra': 'GHS', 'Africa/Johannesburg': 'ZAR', 'Africa/Casablanca': 'MAD',
-    'Africa/Algiers': 'DZD', 'Asia/Riyadh': 'SAR', 'Asia/Dubai': 'AED', 'Asia/Kathmandu': 'NPR', 'Asia/Colombo': 'LKR',
-    'America/Sao_Paulo': 'BRL', 'America/Fortaleza': 'BRL', 'America/Recife': 'BRL', 'America/Manaus': 'BRL', 'America/Bahia': 'BRL',
-    'America/Belem': 'BRL', 'America/Mexico_City': 'MXN', 'America/Monterrey': 'MXN', 'America/Bogota': 'COP', 'America/Lima': 'PEN',
-    'America/Argentina/Buenos_Aires': 'ARS', 'America/Santiago': 'CLP', 'Europe/Moscow': 'RUB', 'Europe/Kyiv': 'UAH', 'Europe/Kiev': 'UAH',
-    'Europe/London': 'GBP', 'Europe/Berlin': 'EUR', 'Europe/Paris': 'EUR', 'Europe/Madrid': 'EUR', 'Europe/Rome': 'EUR',
-    'Europe/Amsterdam': 'EUR', 'Europe/Warsaw': 'PLN', 'Asia/Tokyo': 'JPY', 'Asia/Seoul': 'KRW', 'Asia/Taipei': 'TWD',
-    'Asia/Shanghai': 'CNY', 'Asia/Hong_Kong': 'HKD', 'Asia/Singapore': 'SGD', 'Asia/Tashkent': 'UZS', 'Asia/Almaty': 'KZT' }
-  var cur
-  try { cur = TZ[Intl.DateTimeFormat().resolvedOptions().timeZone] } catch (e) { return }
-  if (!cur) return
+  var TZ = { 'Asia/Kolkata': ['IN', 'INR'], 'Asia/Calcutta': ['IN', 'INR'], 'Asia/Karachi': ['PK', 'PKR'], 'Asia/Dhaka': ['BD', 'BDT'],
+    'Asia/Jakarta': ['ID', 'IDR'], 'Asia/Makassar': ['ID', 'IDR'], 'Asia/Jayapura': ['ID', 'IDR'], 'Asia/Pontianak': ['ID', 'IDR'],
+    'Asia/Ho_Chi_Minh': ['VN', 'VND'], 'Asia/Saigon': ['VN', 'VND'], 'Asia/Bangkok': ['TH', 'THB'], 'Asia/Manila': ['PH', 'PHP'],
+    'Asia/Kuala_Lumpur': ['MY', 'MYR'], 'Europe/Istanbul': ['TR', 'TRY'], 'Africa/Cairo': ['EG', 'EGP'], 'Africa/Lagos': ['NG', 'NGN'],
+    'Africa/Nairobi': ['KE', 'KES'], 'Africa/Accra': ['GH', 'GHS'], 'Africa/Johannesburg': ['ZA', 'ZAR'], 'Africa/Casablanca': ['MA', 'MAD'],
+    'Africa/Algiers': ['DZ', 'DZD'], 'Asia/Riyadh': ['SA', 'SAR'], 'Asia/Dubai': ['AE', 'AED'], 'Asia/Kathmandu': ['NP', 'NPR'],
+    'Asia/Colombo': ['LK', 'LKR'], 'America/Sao_Paulo': ['BR', 'BRL'], 'America/Fortaleza': ['BR', 'BRL'], 'America/Recife': ['BR', 'BRL'],
+    'America/Manaus': ['BR', 'BRL'], 'America/Bahia': ['BR', 'BRL'], 'America/Belem': ['BR', 'BRL'], 'America/Mexico_City': ['MX', 'MXN'],
+    'America/Monterrey': ['MX', 'MXN'], 'America/Bogota': ['CO', 'COP'], 'America/Lima': ['PE', 'PEN'], 'America/Argentina/Buenos_Aires': ['AR', 'ARS'],
+    'America/Santiago': ['CL', 'CLP'], 'Europe/Moscow': ['RU', 'RUB'], 'Europe/Kyiv': ['UA', 'UAH'], 'Europe/Kiev': ['UA', 'UAH'],
+    'Europe/London': ['GB', 'GBP'], 'Europe/Berlin': ['DE', 'EUR'], 'Europe/Paris': ['FR', 'EUR'], 'Europe/Madrid': ['ES', 'EUR'],
+    'Europe/Rome': ['IT', 'EUR'], 'Europe/Amsterdam': ['NL', 'EUR'], 'Europe/Warsaw': ['PL', 'PLN'], 'Europe/Bucharest': ['RO', 'RON'],
+    'Asia/Tokyo': ['JP', 'JPY'], 'Asia/Seoul': ['KR', 'KRW'], 'Asia/Taipei': ['TW', 'TWD'], 'Asia/Shanghai': ['CN', 'CNY'],
+    'Asia/Hong_Kong': ['HK', 'HKD'], 'Asia/Singapore': ['SG', 'SGD'], 'Asia/Tashkent': ['UZ', 'UZS'], 'Asia/Almaty': ['KZ', 'KZT'] }
+  var LOW = { IN:1, PK:1, BD:1, ID:1, PH:1, VN:1, NG:1, EG:1, NP:1, LK:1, GH:1, TZ:1, UG:1, ET:1, MM:1, KH:1, UZ:1, DZ:1, TN:1, ZW:1, ZM:1, SN:1, CM:1, CI:1, RW:1 }
+  var MID = { BR:1, MX:1, TR:1, TH:1, ZA:1, CO:1, AR:1, PE:1, MY:1, PL:1, RO:1, UA:1, KE:1, MA:1, CL:1, EC:1, CR:1, DO:1, GT:1, KZ:1, AZ:1, GE:1, RS:1, BG:1, HU:1, CZ:1, SK:1, HR:1, GR:1, JO:1 }
+  var PPP = { '12.99': [11.99, 8.99], '14.99': [13.99, 11.99], '24.99': [22.99, 16.99], '19.99': [16.99, 12.99], '29.99': [24.99, 18.99], '59.99': [49.99, 34.99] }
+  var info
+  try { info = TZ[Intl.DateTimeFormat().resolvedOptions().timeZone] } catch (e) { return }
+  if (!info) return
+  var cc = info[0], cur = info[1]
+  function pppUsd(raw) {
+    var row = PPP[raw.toFixed(2)]
+    if (!row) return raw
+    return LOW[cc] ? row[1] : MID[cc] ? row[0] : raw
+  }
   function show(rates) {
     var rate = rates && rates[cur]
     if (!rate) return
     els.forEach(function (el) {
-      var v = parseFloat(el.getAttribute('data-usd')) * rate
-      if (!v) return
+      var raw = parseFloat(el.getAttribute('data-usd'))
+      if (!raw) return
+      var usd = pppUsd(raw)
+      var v = usd * rate
       var step = v >= 1000 ? Math.pow(10, Math.floor(Math.log10(v)) - 1) : v >= 100 ? 10 : 1
+      var n = (usd < raw ? Math.ceil(v / step) : Math.round(v / step)) * step
       var s
-      try { s = new Intl.NumberFormat(document.documentElement.lang || undefined, { style: 'currency', currency: cur, maximumFractionDigits: 0 }).format(Math.round(v / step) * step) } catch (e) { return }
+      try { s = new Intl.NumberFormat(document.documentElement.lang || undefined, { style: 'currency', currency: cur, maximumFractionDigits: 0 }).format(n) } catch (e) { return }
       var span = document.createElement('span')
       span.className = 'local'
       span.textContent = '≈ ' + s

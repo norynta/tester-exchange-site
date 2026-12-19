@@ -168,6 +168,7 @@ https://testerexchange.com/yo/ai-builders/
 https://testerexchange.com/zh-cn/ai-builders/
 https://testerexchange.com/zh-tw/ai-builders/
 https://testerexchange.com/zu/ai-builders/
+https://testerexchange.com/guide/android-app-testing-side-hustle/
 https://testerexchange.com/guide/app-not-available-for-testers/
 https://testerexchange.com/am/app-not-available-for-testers/
 https://testerexchange.com/ar/app-not-available-for-testers/
@@ -334,6 +335,7 @@ https://testerexchange.com/yo/become-an-android-app-tester/
 https://testerexchange.com/zh-cn/become-an-android-app-tester/
 https://testerexchange.com/zh-tw/become-an-android-app-tester/
 https://testerexchange.com/zu/become-an-android-app-tester/
+https://testerexchange.com/guide/best-apps-that-pay-to-test-apps-android/
 https://testerexchange.com/guide/best-way-to-get-12-testers/
 https://testerexchange.com/am/best-way-to-get-12-testers/
 https://testerexchange.com/ar/best-way-to-get-12-testers/
@@ -559,6 +561,7 @@ https://testerexchange.com/yo/earn-money-testing-android-apps/
 https://testerexchange.com/zh-cn/earn-money-testing-android-apps/
 https://testerexchange.com/zh-tw/earn-money-testing-android-apps/
 https://testerexchange.com/zu/earn-money-testing-android-apps/
+https://testerexchange.com/guide/earn-money-testing-apps-global/
 https://testerexchange.com/guide/fiverr-vs-tester-exchange/
 https://testerexchange.com/guide/free-closed-testing-testers/
 https://testerexchange.com/am/free-closed-testing-testers/
@@ -1010,6 +1013,7 @@ https://testerexchange.com/yo/get-free-testers-by-testing-apps/
 https://testerexchange.com/zh-cn/get-free-testers-by-testing-apps/
 https://testerexchange.com/zh-tw/get-free-testers-by-testing-apps/
 https://testerexchange.com/zu/get-free-testers-by-testing-apps/
+https://testerexchange.com/guide/get-paid-to-test-android-apps/
 https://testerexchange.com/guide/google-group-vs-email-list/
 https://testerexchange.com/am/google-group-vs-email-list/
 https://testerexchange.com/ar/google-group-vs-email-list/
@@ -1627,6 +1631,7 @@ https://testerexchange.com/pl/test-for-test-closed-testing/
 https://testerexchange.com/pt/test-for-test-closed-testing/
 https://testerexchange.com/ru/test-for-test-closed-testing/
 https://testerexchange.com/tr/test-for-test-closed-testing/
+https://testerexchange.com/guide/tester-exchange-referral-program/
 https://testerexchange.com/guide/testers-community-alternative/
 https://testerexchange.com/guide/testers-community-vs-tester-exchange/
 https://testerexchange.com/guide/twa-app-closed-testing-webview-fix/

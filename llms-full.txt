@@ -2069,7 +2069,7 @@ Every closed testing track needs a list of who may install the app. Play Console
 
 **Do group members count toward the 12 testers?** Only people who opted in through the opt-in link count, whichever list type you use.
 
-**Can I use both?** Yes. A track can have email lists and Google Groups at the same time.
+**Can I use both?** No. Play Console asks you to choose either email lists or Google Groups for each test.
 
 **Can testers stay anonymous?** With a Google Group you never need to collect emails yourself. With an email list you need each tester's Google account email.
 

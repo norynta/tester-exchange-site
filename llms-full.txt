@@ -203,8 +203,8 @@ If you have an Android phone and 5 to 10 spare minutes a day, Google Play's 14-d
 
 ### The exact monthly earnings math
 
-- Starter tier (3–5 active apps, ~3 min/day): US$0.75/app × 6–10 completions/month (US$4.50–US$7.50) + US$0.10/day (US$3.00) + Day-1 rewards = ~US$9–US$12/month.
-- Power tier (10–20 active apps, ~8 min/day): US$0.75–US$1.10/app × 20–35 completions/month (US$15–US$30) + US$0.30/day power bonus (US$9.00) + Day-1 rewards (US$3–US$5) = US$27–US$44/month.
+- Starter tier (3–5 active apps, ~3 min/day): US$0.75/app × 6–10 completions/month (US$4.50–US$7.50) + US$0.10/day (US$3.00) = ~US$7–US$10/month.
+- Power tier (10–20 active apps, ~8 min/day): US$0.75–US$1.10/app × 20–35 completions/month (US$15–US$30) + US$0.30/day power bonus (US$9.00) = US$24–US$39/month.
 - Referral multiplier: US$1.00 per friend who tests on 7 days (up to 100 friends = up to US$100 extra).
 
 ### The 5-minute daily routine that never misses a streak
@@ -393,7 +393,7 @@ For agent-to-agent setups, Tester Exchange publishes an A2A agent card at https:
 1. You upload your first .aab to the closed track in Play Console.
 2. Your agent calls get_testers for your package name and tells you to add testerexchange-testers@googlegroups.com under Google Groups on the closed track.
 3. You add the group, save, and make sure the release is published.
-4. If you lack credits, the agent gives you a checkout link. You pay ($12.99 for 12 testers, $14.99 for 15, $22.99 for 25) or earn credits free by testing other apps at https://testerexchange.com/earn.
+4. If you lack credits, the agent gives you a checkout link. You pay ($19.99 for 12 testers, $29.99 for 15, $59.99 for 25) or earn credits free by testing other apps at https://testerexchange.com/earn.
 5. Real testers install and use your app for 14 days. Your agent checks progress daily and warns you if active testers fall.
 6. On day 15, the agent pulls the campaign report and drafts your production access answers. You review them and click Apply for production.
 
@@ -443,7 +443,7 @@ Closed tests don't appear in the Play Store. You join through an opt-in link fro
 - No extra app: open https://testerexchange.com/earn in your Android phone's browser and sign in with the Google Account your Play Store uses. Your list of apps fills itself.
 - About a minute a day per app: join the test, install the app from Google Play, open it and use it for real.
 - Credits: you earn 1 credit for each day you open an app you're testing. Credits get testers for your own app, if you ever build one.
-- Cash for testing apps: earn US$0.75 per completed 14-day app, US$0.15 Day-1 proof, US$0.50 start bonus (3 apps / 48h), US$0.10/day bonus, and US$1.00/friend. Cash out from US$5 in USDC.
+- Cash for testing apps: earn US$0.75 per completed 14-day app, US$0.50 start bonus (3 apps / 48h), US$0.10/day bonus, and US$1.00/friend. Cash out from US$5 in USDC.
 
 Active testers running 10–25 apps at once earn US$10–US$30+/month in flexible side cash, plus US$1.00 per referred friend.
 
@@ -471,7 +471,7 @@ For early access and beta apps, Google Play has a “Private feedback to develop
 
 **Do I need experience to become an app tester?** No. Developers need ordinary users who open the app every day and say when something doesn't work.
 
-**Do app testers get paid?** Play Store early access and betas don't pay. On Tester Exchange, you earn US$0.75 per completed 14-day app, US$0.15 Day-1 proof, US$0.50 start bonus, US$0.10/day bonus, and US$1.00 per friend (cash out from US$5).
+**Do app testers get paid?** Play Store early access and betas don't pay. On Tester Exchange, you earn US$0.75 per completed 14-day app, US$0.50 start bonus, US$0.10/day bonus, and US$1.00 per friend (cash out from US$5).
 
 **Can I test apps on an iPhone?** Not these. Google Play tests need an Android phone with a Google Account.
 
@@ -488,7 +488,7 @@ Most app-testing platforms either reject applicants outside the US/UK, require s
 
 ### Top Android app testing platforms compared
 
-- Tester Exchange (best for steady daily global testing): US$0.75/app (up to US$1.10 on priority apps), US$0.15 Day-1 proof, US$0.50 48h start bonus (3 apps), US$0.10/day bonus (US$0.30/day at 10+ active apps), US$1.00/friend referral (up to 100 friends). US$5.00 min payout in USDC. Open worldwide, no microphone or video required.
+- Tester Exchange (best for steady daily global testing): US$0.75/app (up to US$1.10 on priority apps), US$0.50 48h start bonus (3 apps), US$0.10/day bonus (US$0.30/day at 10+ active apps), US$1.00/friend referral (up to 100 friends). US$5.00 min payout in USDC. Open worldwide, no microphone or video required.
 - UserTesting / IntelliZoom: US$10 per 20-minute video test, but requires fluent spoken English on camera and strict demographic screeners (most global users qualify for very few tests).
 - uTest (Applause): Pays per verified bug report, great for experienced QA engineers, steep learning curve for beginners.
 - PlaytestCloud: Pays for recorded gameplay sessions, mostly US/UK/CA/DE focused.
@@ -500,7 +500,7 @@ Google Play requires every new personal Android developer account to run a 14-da
 ### How to maximize your monthly earnings on Tester Exchange
 
 1. Open https://testerexchange.com/get on your Android phone and install the companion app with Usage Access enabled.
-2. Install and open 3 apps within your first 48 hours to lock in the US$0.50 start bonus + US$0.45 Day-1 proof = US$0.95+ right away.
+2. Install and open 3 apps within your first 48 hours to lock in the US$0.50 start bonus right away.
 3. Scale up to 10+ active apps to unlock the US$0.30/day power-tester bonus (US$9/month in daily bonuses alone, plus US$0.75–US$1.10 per completed app).
 4. Share your invite link in WhatsApp, Telegram, or student groups to earn US$1.00 per friend who tests for 7 days (up to US$100).
 
@@ -524,7 +524,7 @@ Short answer: if you have time and no budget, join a free tester exchange and te
 Costs are one-time per app unless noted.
 
 - Free exchange (Tester Exchange free testing, Testers Community app): $0. You test other developers' apps and earn credits toward testers for yours. Cost is your time, about a minute a day per app. Speed depends on how many developers are active.
-- Paid service (Tester Exchange, Testers Community paid plan): Tester Exchange charges $12.99 for 12 testers, $14.99 for 15 or $22.99 for 25. Testers Community lists its paid plan from $15. Start times vary and are not guaranteed: some tests wait days or weeks for all 12 testers.
+- Paid service (Tester Exchange, Testers Community paid plan): Tester Exchange charges $19.99 for 12 testers, $29.99 for 15 or $59.99 for 25. Testers Community lists its paid plan from $15. Start times vary and are not guaranteed: some tests wait days or weeks for all 12 testers.
 - Fiverr or Freelancer gig: gig pages we looked at list prices up to about $50 for 12 testers and two weeks of delivery. Quality varies by seller and is hard to verify.
 - Reddit, Discord, Telegram and "test for test" posts: $0, but you chase every tester yourself and many drop out before day 14.
 
@@ -726,7 +726,7 @@ If you need sign-in, give testers a working guest mode or clear instructions. Si
 
 ### Getting enough players
 
-Ask for 15 testers rather than 12, because some players drop out of games quickly. Tester Exchange sends real people who play on their own Android phones and shows daily use for each tester: $12.99 for 12, $14.99 for 15 or $22.99 for 25, paid once. You can also earn testers free by testing other developers' apps and games at https://testerexchange.com/earn.
+Ask for 15 testers rather than 12, because some players drop out of games quickly. Tester Exchange sends real people who play on their own Android phones and shows daily use for each tester: $19.99 for 12, $29.99 for 15 or $59.99 for 25, paid once. You can also earn testers free by testing other developers' apps and games at https://testerexchange.com/earn.
 
 ### Frequently asked questions
 
@@ -832,7 +832,7 @@ Dropouts are normal. People change phones, forget, run out of storage or lose in
 
 It also helps engagement. Google looks at how testers used the app. If three of fifteen are quiet, the other twelve still show steady use. If three of twelve are quiet, a quarter of your test looks inactive.
 
-On Tester Exchange, 15 testers cost $14.99 compared with $12.99 for 12, which is cheap insurance against an extra week of waiting.
+On Tester Exchange, 15 testers cost $29.99 compared with $19.99 for 12, which is cheap insurance against an extra week of waiting.
 
 ### What to do mid-test
 
@@ -871,7 +871,7 @@ On Tester Exchange, testers are real people on their own Android phones and you 
 ## Earn money testing Android apps: an honest guide
 URL: https://testerexchange.com/guide/earn-money-testing-android-apps/
 
-Developers with new Google Play accounts need real people to test their apps for 14 days before they can publish. You can join on your Android phone at https://testerexchange.com/earn and get paid real cash: US$0.75 per completed 14-day app, US$0.15 Day-1 verified proof, a US$0.50 48-hour start bonus for 3 apps, US$0.10/day bonus, and US$1.00 per friend you invite. Cash out from US$5 in USDC.
+Developers with new Google Play accounts need real people to test their apps for 14 days before they can publish. You can join on your Android phone at https://testerexchange.com/earn and get paid real cash: US$0.75 per completed 14-day app, a US$0.50 48-hour start bonus for 3 apps, US$0.10/day bonus, and US$1.00 per friend you invite. Cash out from US$5 in USDC.
 
 ### Why developers need testers
 
@@ -881,7 +881,7 @@ Google also checks whether testers actually used the app. That's why the work is
 
 ### What you earn
 
-- US$0.75 per completed 14-day app + US$0.15 Day-1 proof + US$0.50 48h start bonus (3 apps) + US$0.10/day bonus (3+ apps) + US$1.00/friend. Every test day also earns credits for your own app.
+- US$0.75 per completed 14-day app + US$0.50 48h start bonus (3 apps) + US$0.10/day bonus (3+ apps) + US$1.00/friend. Every test day also earns credits for your own app.
 - Cash out from US$5. Four apps kept for 14 days, with your apps opened every day, take you past US$5.
 - Payout methods: USDC, a digital dollar, sent to your crypto wallet or exchange account.
 
@@ -894,7 +894,7 @@ Each app takes only 30–60 seconds a day, so you can test 10–25 apps in paral
 3. Install the app from Google Play through the test link.
 4. Open the app and actually use it for a minute or two every day for 14 days. Try the main features, and send feedback if something breaks or confuses you.
 5. Stay in the test for all 14 days. Don't leave the test or uninstall the app early.
-6. Each completed 14-day app pays US$0.75 plus US$0.15 Day-1 proof and US$0.10/day bonuses. Cash out once you reach US$5.
+6. Each completed 14-day app pays US$0.75 plus US$0.10/day bonuses. Cash out once you reach US$5.
 
 ### The rules
 
@@ -925,7 +925,7 @@ It is flexible side cash — typically US$10–US$30+/month for active testers r
 
 ### Frequently asked questions
 
-**How much can I earn testing apps?** US$0.75 per completed 14-day app, US$0.15 Day-1 proof, US$0.50 48h start bonus (3 apps), US$0.10/day bonus, and US$1.00 per friend — typically US$10–US$30+/month for active testers.
+**How much can I earn testing apps?** US$0.75 per completed 14-day app, US$0.50 48h start bonus (3 apps), US$0.10/day bonus, and US$1.00 per friend — typically US$10–US$30+/month for active testers.
 
 **What is the minimum payout?** US$5, paid in USDC to your crypto wallet or exchange account.
 
@@ -953,9 +953,8 @@ Most app-testing platforms restrict signups to the US or UK. Tester Exchange is 
 ### How much you earn
 
 - US$0.75 per completed 14-day app
-- US$0.15 Day-1 instant proof reward per app
 - US$0.50 48-hour start bonus for your first 3 apps
-- US$0.10/day daily bonus (US$0.25/day at 20+ active apps)
+- US$0.10/day daily bonus (US$0.30/day at 10+ active apps)
 - US$1.00 per friend you refer who tests apps on 7 days
 
 You can withdraw from US$1.00 once your account passes basic anti-fraud verification (real Android phone, verified daily opens, 14-day account age).
@@ -2002,15 +2001,14 @@ Looking for a real, legitimate way to get paid to test Android apps? Every day, 
 ### Exact payout breakdown
 
 - US$0.75 per completed 14-day app: paid automatically when your 14-day test finishes.
-- US$0.15 Day-1 proof reward: credited as soon as your companion app verifies your first 30-second open.
 - US$0.50 48-hour start bonus: install and open 3 apps within 48 hours of signing up.
-- US$0.10/day daily bonus: paid every day you open 3+ active apps (US$0.25/day at 20+ active apps).
+- US$0.10/day daily bonus: paid every day you open 3+ active apps (US$0.30/day at 10+ active apps).
 - US$1.00 per friend referral: invite friends with Android phones; earn US$1.00 for each friend who tests on 7 different days (up to 20 friends = US$20 in referral bonuses alone).
 - US$5.00 minimum payout: withdraw in USDC.
 
 ### Realistic earnings example
 
-Suppose you start today and install 3 apps within 48 hours: you earn US$0.45 in Day-1 rewards + US$0.50 start bonus + US$0.10 daily bonus = US$1.05 in your first 48 hours. Keep going for 14 days and the US$0.75 for each finished app takes you to the US$5.00 cash-out minimum.
+Suppose you start today and install 3 apps within 48 hours: you earn the US$0.50 start bonus + US$0.10 daily bonus = US$0.60 in your first 48 hours. Keep going for 14 days and the US$0.75 for each finished app takes you to the US$5.00 cash-out minimum.
 
 As you unlock 10 to 20 concurrent apps (about 5–10 minutes per day), completing 15 apps every two weeks pays US$11.25 in completion rewards + ~US$1.40 in daily bonuses = US$25+/month, plus US$1.00 for every active friend you refer.
 
@@ -2031,7 +2029,7 @@ As you unlock 10 to 20 concurrent apps (about 5–10 minutes per day), completin
 
 **Is Tester Exchange legit?** Yes. Real Android developers pay for 14-day Google Play closed tests, and a share of every paid order funds tester cash payouts. All apps are installed from the official Google Play Store.
 
-**How fast can I reach the US$5.00 minimum payout?** About 14 days with four apps: 4 × US$0.75 for finished tests + 4 × US$0.15 Day-1 + US$0.50 start bonus + 14 × US$0.10 daily bonus = US$5.50.
+**How fast can I reach the US$5.00 minimum payout?** About 14 days with five apps: 5 × US$0.75 for finished tests + US$0.50 start bonus + 14 × US$0.10 daily bonus = US$5.65.
 
 **Do I have to pay anything to join?** No. Testing apps is 100% free — you never pay to join or install free closed-test apps.
 
@@ -3088,7 +3086,7 @@ If you already got a "more testing required" reply, read the guide on insufficie
 
 Google does not say where testers must come from. Friends and family work if you know enough Android users who will open your app daily for two weeks. Test-for-test communities are free but need your time. Paid services are faster.
 
-Tester Exchange does both. Pay once ($12.99 for 12 testers, $14.99 for 15, $22.99 for 25), or get testers free by testing other developers' apps at https://testerexchange.com/earn in your Android phone's browser. Every tester is a real person on their own phone, and you see daily use for each one. We recommend 15 testers so a dropout or two can't push you under 12.
+Tester Exchange does both. Pay once ($19.99 for 12 testers, $29.99 for 15, $59.99 for 25), or get testers free by testing other developers' apps at https://testerexchange.com/earn in your Android phone's browser. Every tester is a real person on their own phone, and you see daily use for each one. We recommend 15 testers so a dropout or two can't push you under 12.
 
 ### Frequently asked questions
 
@@ -3164,7 +3162,7 @@ Production access is not the same as being live. You still need to create a prod
 
 Google advises continuing to test your app before publishing production updates. Keep the closed track as a beta channel for your early testers, and consider open testing for a larger audience.
 
-If you haven't reached day 14 yet, the biggest time saver is starting with enough testers. Tester Exchange sends real people on their own Android phones: $12.99 for 12, $14.99 for 15 or $22.99 for 25, paid once, or free if you test other developers' apps at https://testerexchange.com/earn. We recommend 15 so a dropout can't push you under 12 right before you apply.
+If you haven't reached day 14 yet, the biggest time saver is starting with enough testers. Tester Exchange sends real people on their own Android phones: $19.99 for 12, $29.99 for 15 or $59.99 for 25, paid once, or free if you test other developers' apps at https://testerexchange.com/earn. We recommend 15 so a dropout can't push you under 12 right before you apply.
 
 ### Frequently asked questions
 
@@ -3339,7 +3337,7 @@ Google says you can't change an organization account back to personal, and that 
 
 ### If you stay personal
 
-You need at least 12 real testers for 14 days, and we recommend 15. Tester Exchange sends real people on their own Android phones: $12.99 for 12, $14.99 for 15, or $22.99 for 25 testers, paid once. Or get testers free by testing other developers' apps at https://testerexchange.com/earn.
+You need at least 12 real testers for 14 days, and we recommend 15. Tester Exchange sends real people on their own Android phones: $19.99 for 12, $29.99 for 15, or $59.99 for 25 testers, paid once. Or get testers free by testing other developers' apps at https://testerexchange.com/earn.
 
 ### Frequently asked questions
 
@@ -3493,7 +3491,7 @@ Treat it like a short test report. "15 testers, 13 used the app on at least 10 o
 
 If most of your first testers installed once and disappeared, a second round with the same people will look the same. Replace them with people who will open the app daily.
 
-Tester Exchange sends real people who use your app on their own Android phones and shows daily use for each tester, so you can see engagement while the test runs rather than finding out from a rejection. You can pay once ($12.99 for 12, $14.99 for 15, $22.99 for 25 testers) or earn testers free by testing other apps at https://testerexchange.com/earn. If a tester stops, a new one takes the seat.
+Tester Exchange sends real people who use your app on their own Android phones and shows daily use for each tester, so you can see engagement while the test runs rather than finding out from a rejection. You can pay once ($19.99 for 12, $29.99 for 15, $59.99 for 25 testers) or earn testers free by testing other apps at https://testerexchange.com/earn. If a tester stops, a new one takes the seat.
 
 ### Frequently asked questions
 
@@ -3529,7 +3527,7 @@ Reddit is a good free place to find other developers who need to test too. Commu
 
 ### Reddit versus Tester Exchange
 
-- Price. Reddit is free. Tester Exchange is free if you test other apps, or $12.99 for 12 and $14.99 for 15 testers if you pay.
+- Price. Reddit is free. Tester Exchange is free if you test other apps, or $19.99 for 12 and $29.99 for 15 testers if you pay.
 - Tracking. Tester Exchange counts a day when the tester opens your app on their own phone, and shows it per tester.
 - Fairness. Credits keep effort even: you earn by testing, and unused credits stay in your account.
 - Reach. Reddit has far more people than any one service. Use both: ask on Reddit, and let Tester Exchange track the days.
@@ -3800,7 +3798,7 @@ Know friends, classmates, or Android communities looking for easy side cash? Sha
 
 **How many friends can I invite?** Up to 100 paid referrals (US$100 total in cash bonuses) per account.
 
-**What does my friend get?** They get 15 bonus credits plus full access to US$0.75/app payouts, US$0.15 Day-1 rewards, a US$0.50 48-hour start bonus for 3 apps, and US$0.10–US$0.30/day daily bonuses.
+**What does my friend get?** They get 15 bonus credits plus full access to US$0.75/app payouts, a US$0.50 48-hour start bonus for 3 apps, and US$0.10–US$0.30/day daily bonuses.
 
 ---
 
@@ -3856,7 +3854,7 @@ Both services help you meet Google Play's closed-testing rule: 12 testers opted 
 
 - Model. Testers Community: free credit exchange plus paid managed testers. Tester Exchange: free credit exchange plus paid testers.
 - Size. Testers Community: its Google Play listing shows 50K+ downloads and a 4.7 rating from about 2.5K ratings (as of 24 Nov 2026), and its website says 50,000+ apps have been published through its free community app (its own figure, not independently verified). Tester Exchange: new and small.
-- Paid price (as listed). Testers Community lists $15 for 15 testers and $25 for 25 on its website (as of 24 Nov 2026). Tester Exchange lists $12.99 for 12, $14.99 for 15 and $24.99 for 25 in US dollars, with lower fixed prices in some countries. Prices change, so check both sites.
+- Paid price (as listed). Testers Community lists $15 for 15 testers and $25 for 25 on its website (as of 24 Nov 2026). Tester Exchange lists $19.99 for 12, $29.99 for 15 and $59.99 for 25 in US dollars, with lower fixed prices in some countries. Prices change, so check both sites.
 - Time cost in the free exchange. Both ask you to test other developers' apps. In any credit exchange, 12 testers for 14 days means testing roughly 12 other apps for 14 days, which is real daily work.
 - Proof of use. Tester Exchange counts a day only when the tester opened your app on their own phone, and shows each tester's days in your dashboard. Testers Community has its own checks, which we do not describe because we cannot see inside them.
 - Production answers. Testers Community says its paid plans include pre-filled answers for Google's production access form. Tester Exchange has a free answer generator at https://testerexchange.com/tools/production-answers/.

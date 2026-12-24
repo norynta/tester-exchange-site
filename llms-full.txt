@@ -1,6 +1,6 @@
 # Tester Exchange: Google Play closed testing guides (full text)
 
-> Source: https://testerexchange.com/. Updated 2026-12-23. The short index is https://testerexchange.com/llms.txt.
+> Source: https://testerexchange.com/. Updated 2026-12-24. The short index is https://testerexchange.com/llms.txt.
 
 ---
 
@@ -220,7 +220,7 @@ If you have an Android phone and 5 to 10 spare minutes a day, Google Play's 14-d
 
 **What happens if I miss a day?** Missing a single day will not immediately drop you, and we email a streak reminder after 36 hours so you never lose your pending completion payouts.
 
-**How do I withdraw my earnings?** Cash out from US$1.00 via Binance Pay (zero fee), PayPal, or Payoneer.
+**How do I withdraw my earnings?** Cash out from US$5.00 in USDC, a digital dollar, to your crypto wallet or exchange account.
 
 ---
 
@@ -443,7 +443,7 @@ Closed tests don't appear in the Play Store. You join through an opt-in link fro
 - No extra app: open https://testerexchange.com/earn in your Android phone's browser and sign in with the Google Account your Play Store uses. Your list of apps fills itself.
 - About a minute a day per app: join the test, install the app from Google Play, open it and use it for real.
 - Credits: you earn 1 credit for each day you open an app you're testing. Credits get testers for your own app, if you ever build one.
-- Cash for testing apps: earn US$0.75 per completed 14-day app, US$0.15 Day-1 proof, US$0.50 start bonus (3 apps / 48h), US$0.10/day bonus, and US$1.00/friend. Cash out from US$1 to Binance Pay, PayPal, or Payoneer.
+- Cash for testing apps: earn US$0.75 per completed 14-day app, US$0.15 Day-1 proof, US$0.50 start bonus (3 apps / 48h), US$0.10/day bonus, and US$1.00/friend. Cash out from US$5 in USDC.
 
 Active testers running 10–25 apps at once earn US$10–US$30+/month in flexible side cash, plus US$1.00 per referred friend.
 
@@ -471,7 +471,7 @@ For early access and beta apps, Google Play has a “Private feedback to develop
 
 **Do I need experience to become an app tester?** No. Developers need ordinary users who open the app every day and say when something doesn't work.
 
-**Do app testers get paid?** Play Store early access and betas don't pay. On Tester Exchange, you earn US$0.75 per completed 14-day app, US$0.15 Day-1 proof, US$0.50 start bonus, US$0.10/day bonus, and US$1.00 per friend (cash out from US$1).
+**Do app testers get paid?** Play Store early access and betas don't pay. On Tester Exchange, you earn US$0.75 per completed 14-day app, US$0.15 Day-1 proof, US$0.50 start bonus, US$0.10/day bonus, and US$1.00 per friend (cash out from US$5).
 
 **Can I test apps on an iPhone?** Not these. Google Play tests need an Android phone with a Google Account.
 
@@ -484,11 +484,11 @@ For early access and beta apps, Google Play has a “Private feedback to develop
 ## Best apps that pay you to test apps on Android (2026)
 URL: https://testerexchange.com/guide/best-apps-that-pay-to-test-apps-android/
 
-Most app-testing platforms either reject applicants outside the US/UK, require speaking English on camera, or send one test a month. If you want steady, daily Android testing work from anywhere in the world — with no camera, no interviews, and a US$1.00 minimum payout — here is how the top Android app-testing platforms compare in 2026.
+Most app-testing platforms either reject applicants outside the US/UK, require speaking English on camera, or send one test a month. If you want steady, daily Android testing work from anywhere in the world — with no camera, no interviews, and a US$5.00 minimum payout — here is how the top Android app-testing platforms compare in 2026.
 
 ### Top Android app testing platforms compared
 
-- Tester Exchange (best for steady daily global testing): US$0.75/app (up to US$1.10 on priority apps), US$0.15 Day-1 proof, US$0.50 48h start bonus (3 apps), US$0.10/day bonus (US$0.30/day at 10+ active apps), US$1.00/friend referral (up to 100 friends). US$1.00 min payout via Binance Pay, PayPal, or Payoneer. Open worldwide, no microphone or video required.
+- Tester Exchange (best for steady daily global testing): US$0.75/app (up to US$1.10 on priority apps), US$0.15 Day-1 proof, US$0.50 48h start bonus (3 apps), US$0.10/day bonus (US$0.30/day at 10+ active apps), US$1.00/friend referral (up to 100 friends). US$5.00 min payout in USDC. Open worldwide, no microphone or video required.
 - UserTesting / IntelliZoom: US$10 per 20-minute video test, but requires fluent spoken English on camera and strict demographic screeners (most global users qualify for very few tests).
 - uTest (Applause): Pays per verified bug report, great for experienced QA engineers, steep learning curve for beginners.
 - PlaytestCloud: Pays for recorded gameplay sessions, mostly US/UK/CA/DE focused.
@@ -506,7 +506,7 @@ Google Play requires every new personal Android developer account to run a 14-da
 
 ### Frequently asked questions
 
-**Which app testing site has the lowest payout threshold?** Tester Exchange has a US$1.00 minimum payout via Binance Pay (zero fee), PayPal, or Payoneer — reachable in your first 48 hours.
+**Which app testing site has the lowest payout threshold?** Tester Exchange has a US$5.00 minimum payout in USDC, which four finished apps cover.
 
 **Do I need a microphone or webcam to test Android apps?** No. On Tester Exchange you simply install pre-release apps from Google Play, open them for 30+ seconds daily for 14 days, and optionally send written bug notes.
 
@@ -871,7 +871,7 @@ On Tester Exchange, testers are real people on their own Android phones and you 
 ## Earn money testing Android apps: an honest guide
 URL: https://testerexchange.com/guide/earn-money-testing-android-apps/
 
-Developers with new Google Play accounts need real people to test their apps for 14 days before they can publish. You can join on your Android phone at https://testerexchange.com/earn and get paid real cash: US$0.75 per completed 14-day app, US$0.15 Day-1 verified proof, a US$0.50 48-hour start bonus for 3 apps, US$0.10/day bonus, and US$1.00 per friend you invite. Cash out from US$1 via Binance Pay, PayPal, or Payoneer.
+Developers with new Google Play accounts need real people to test their apps for 14 days before they can publish. You can join on your Android phone at https://testerexchange.com/earn and get paid real cash: US$0.75 per completed 14-day app, US$0.15 Day-1 verified proof, a US$0.50 48-hour start bonus for 3 apps, US$0.10/day bonus, and US$1.00 per friend you invite. Cash out from US$5 in USDC.
 
 ### Why developers need testers
 
@@ -882,8 +882,8 @@ Google also checks whether testers actually used the app. That's why the work is
 ### What you earn
 
 - US$0.75 per completed 14-day app + US$0.15 Day-1 proof + US$0.50 48h start bonus (3 apps) + US$0.10/day bonus (3+ apps) + US$1.00/friend. Every test day also earns credits for your own app.
-- Cash out from US$1. You can reach US$1 in your first 48 hours with 3 apps.
-- Payout methods: Binance Pay (zero fee), PayPal, or Payoneer.
+- Cash out from US$5. Four apps kept for 14 days, with your apps opened every day, take you past US$5.
+- Payout methods: USDC, a digital dollar, sent to your crypto wallet or exchange account.
 
 Each app takes only 30–60 seconds a day, so you can test 10–25 apps in parallel and earn US$10–US$30+/month in flexible side cash.
 
@@ -894,7 +894,7 @@ Each app takes only 30–60 seconds a day, so you can test 10–25 apps in paral
 3. Install the app from Google Play through the test link.
 4. Open the app and actually use it for a minute or two every day for 14 days. Try the main features, and send feedback if something breaks or confuses you.
 5. Stay in the test for all 14 days. Don't leave the test or uninstall the app early.
-6. Each completed 14-day app pays US$0.75 plus US$0.15 Day-1 proof and US$0.10/day bonuses. Cash out once you reach US$1.
+6. Each completed 14-day app pays US$0.75 plus US$0.15 Day-1 proof and US$0.10/day bonuses. Cash out once you reach US$5.
 
 ### The rules
 
@@ -927,7 +927,7 @@ It is flexible side cash — typically US$10–US$30+/month for active testers r
 
 **How much can I earn testing apps?** US$0.75 per completed 14-day app, US$0.15 Day-1 proof, US$0.50 48h start bonus (3 apps), US$0.10/day bonus, and US$1.00 per friend — typically US$10–US$30+/month for active testers.
 
-**What is the minimum payout?** US$1, paid to Binance Pay, PayPal, or Payoneer.
+**What is the minimum payout?** US$5, paid in USDC to your crypto wallet or exchange account.
 
 **Do I need to install a Tester Exchange app?** No. You use https://testerexchange.com/earn in your Android phone's browser. You only install the apps you test, from Google Play.
 
@@ -942,13 +942,13 @@ It is flexible side cash — typically US$10–US$30+/month for active testers r
 ## Earn money testing Android apps worldwide
 URL: https://testerexchange.com/guide/earn-money-testing-apps-global/
 
-Most app-testing platforms restrict signups to the US or UK. Tester Exchange is open to real Android users worldwide — including India, the Philippines, Brazil, Indonesia, Nigeria, Pakistan, Bangladesh, Kenya, Vietnam, Mexico, and Europe — with low US$1.00 minimum payouts via Binance Pay, PayPal, or Payoneer.
+Most app-testing platforms restrict signups to the US or UK. Tester Exchange is open to real Android users worldwide — including India, the Philippines, Brazil, Indonesia, Nigeria, Kenya, Vietnam, Mexico, and Europe — with low US$5.00 minimum payouts in USDC.
 
 ### Payout methods by region
 
-- India, Pakistan, Bangladesh, Nigeria, Kenya, Ghana: Binance Pay (zero fee) or Payoneer — no PayPal account needed.
-- Philippines, Brazil, Mexico, Vietnam, Thailand: Binance Pay, PayPal, or Payoneer.
-- Indonesia, Japan, Australia, Canada, US, UK, EU: PayPal or Payoneer (plus Binance Pay where supported).
+- India, Nigeria, Kenya, Ghana and 150+ other countries: USDC to your crypto wallet or exchange account — no PayPal account needed.
+- Philippines, Brazil, Mexico, Vietnam, Thailand: USDC, the same way.
+- Pakistan and Bangladesh: USDC payouts are not available yet. You can still test for credits, and your cash balance stays in your account.
 
 ### How much you earn
 
@@ -969,7 +969,7 @@ You can withdraw from US$1.00 once your account passes basic anti-fraud verifica
 
 ### Frequently asked questions
 
-**Can I get paid without PayPal in Pakistan, Bangladesh, or Nigeria?** Yes. Choose Binance Pay (enter your numeric Binance Pay ID) or Payoneer when requesting a payout from US$1.00.
+**Can I get paid without PayPal?** Yes. Payouts from US$5.00 are sent in USDC, a digital dollar, to your crypto wallet or exchange account. USDC payouts are not available in Pakistan or Bangladesh yet.
 
 **Why do developers want testers from different countries?** Google Play apps launch globally and need real Android devices across different regions, screen sizes, and Android versions to pass 14-day closed testing.
 
@@ -1997,7 +1997,7 @@ Every app has a share page. Post its link where you already ask for testers. Eac
 ## Get paid to test Android apps from your phone
 URL: https://testerexchange.com/guide/get-paid-to-test-android-apps/
 
-Looking for a real, legitimate way to get paid to test Android apps? Every day, indie Android developers need 12 real testers to keep their app installed and open it for 14 days so they can pass Google Play's closed testing requirement. Tester Exchange matches your Android phone with those apps and pays you in cash — starting from a US$1.00 minimum payout.
+Looking for a real, legitimate way to get paid to test Android apps? Every day, indie Android developers need 12 real testers to keep their app installed and open it for 14 days so they can pass Google Play's closed testing requirement. Tester Exchange matches your Android phone with those apps and pays you in cash — starting from a US$5.00 minimum payout.
 
 ### Exact payout breakdown
 
@@ -2006,11 +2006,11 @@ Looking for a real, legitimate way to get paid to test Android apps? Every day, 
 - US$0.50 48-hour start bonus: install and open 3 apps within 48 hours of signing up.
 - US$0.10/day daily bonus: paid every day you open 3+ active apps (US$0.25/day at 20+ active apps).
 - US$1.00 per friend referral: invite friends with Android phones; earn US$1.00 for each friend who tests on 7 different days (up to 20 friends = US$20 in referral bonuses alone).
-- US$1.00 minimum payout: withdraw to Binance Pay, PayPal, or Payoneer.
+- US$5.00 minimum payout: withdraw in USDC.
 
 ### Realistic earnings example
 
-Suppose you start today and install 3 apps within 48 hours: you earn US$0.45 in Day-1 rewards + US$0.50 start bonus + US$0.10 daily bonus = US$1.05 in your first 48 hours, already above the US$1.00 cash-out minimum.
+Suppose you start today and install 3 apps within 48 hours: you earn US$0.45 in Day-1 rewards + US$0.50 start bonus + US$0.10 daily bonus = US$1.05 in your first 48 hours. Keep going for 14 days and the US$0.75 for each finished app takes you to the US$5.00 cash-out minimum.
 
 As you unlock 10 to 20 concurrent apps (about 5–10 minutes per day), completing 15 apps every two weeks pays US$11.25 in completion rewards + ~US$1.40 in daily bonuses = US$25+/month, plus US$1.00 for every active friend you refer.
 
@@ -2023,15 +2023,15 @@ As you unlock 10 to 20 concurrent apps (about 5–10 minutes per day), completin
 
 ### Supported payout methods worldwide
 
-- Binance Pay: zero transfer fee, fast global settlement (ideal in India, Pakistan, Bangladesh, Nigeria, Kenya, Brazil, Vietnam, Philippines, and Europe).
-- PayPal: available in the US, Europe, Canada, Australia, Japan, Indonesia, Philippines, and most regions.
-- Payoneer: global bank-connected payouts.
+- USDC: a digital dollar sent to your crypto wallet or exchange account, usually within minutes of sending.
+- Countries: 150+, including India, Nigeria, Kenya, Brazil, Vietnam, Indonesia, the Philippines, the US, and Europe. Pakistan and Bangladesh are not available yet.
+- Set-up: once, on Stripe's secure form, with your name, address and wallet.
 
 ### Frequently asked questions
 
 **Is Tester Exchange legit?** Yes. Real Android developers pay for 14-day Google Play closed tests, and a share of every paid order funds tester cash payouts. All apps are installed from the official Google Play Store.
 
-**How fast can I reach the US$1.00 minimum payout?** You can earn over US$1.00 in your first 48 hours by installing and opening 3 apps (3 × US$0.15 Day-1 + US$0.50 start bonus + US$0.10 daily bonus).
+**How fast can I reach the US$5.00 minimum payout?** About 14 days with four apps: 4 × US$0.75 for finished tests + 4 × US$0.15 Day-1 + US$0.50 start bonus + 14 × US$0.10 daily bonus = US$5.50.
 
 **Do I have to pay anything to join?** No. Testing apps is 100% free — you never pay to join or install free closed-test apps.
 
@@ -2128,7 +2128,7 @@ If you would rather not test other apps, pay once on https://testerexchange.com/
 
 **Can I do this with only a phone?** Yes. The free route works in your Android phone's browser at https://testerexchange.com/earn.
 
-**Can I earn money testing apps?** Some apps on Tester Exchange pay cash to testers who finish all 14 days. You can cash out to PayPal, Binance Pay or Payoneer.
+**Can I earn money testing apps?** Some apps on Tester Exchange pay cash to testers who finish all 14 days. You can cash out in USDC.
 
 **How long until I can publish?** At least 14 days after your 12th tester opts in, plus Google's review, which usually takes seven days or less.
 
@@ -3792,7 +3792,7 @@ Know friends, classmates, or Android communities looking for easy side cash? Sha
 
 - Each referred friend must use their own real Android phone and unique Google Account.
 - Self-referrals, emulators, and duplicate accounts are automatically excluded.
-- You can earn up to 100 paid referrals (US$100 cash) per account, with payouts starting from US$1.00 via Binance Pay, PayPal, or Payoneer.
+- You can earn up to 100 paid referrals (US$100 cash) per account, with payouts starting from US$5.00 in USDC.
 
 ### Frequently asked questions
 

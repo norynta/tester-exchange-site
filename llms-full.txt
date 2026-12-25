@@ -98,6 +98,8 @@ If you created a personal developer account after 13 November 2023, you need at 
 3. Upload your .aab to the closed track, add release notes and send it for review.
 4. Copy the opt-in link. Testers join the group, open the opt-in link, tap "Become a tester", then install from Google Play.
 
+From April 2027 Google Play asks for 3 foldable screenshots with every new app and update. Check yours, or see how to take them without a foldable phone: https://norynta.com/foldable-screenshots/ Your pictures stay on your device. The check is free, the workflow that takes the pictures costs $19. It is made by us.
+
 ### Step 3: find 12 testers who stay for 14 days
 
 Twelve names on a list isn't enough. Google reviews whether testers really used your app, and the 14 days only count while at least 12 testers are opted in. Recruit 14 or 15 people, so one or two dropouts don't stop the clock.
@@ -1310,6 +1312,8 @@ Before you upload the bundle: AI tools sometimes leave secret keys inside the ap
 2. Click Create new release, upload the .aab, add a release name and notes, Save as draft, Next, then Start rollout (steps from https://support.google.com/googleplay/android-developer/answer/9859348).
 3. Complete the app setup tasks on the Dashboard first, or the release button stays disabled.
 
+From April 2027 Google Play asks for 3 foldable screenshots with every new app and update. Check yours, or see how to take them without a foldable phone: https://norynta.com/foldable-screenshots/ Your pictures stay on your device. The check is free, the workflow that takes the pictures costs $19. It is made by us.
+
 ### 3. Get your 12 testers: free first, paid second
 
 - Free route: open https://testerexchange.com/earn on your phone and test the apps you are given. Each app you test brings a tester to yours.
@@ -1394,6 +1398,8 @@ Before you upload the bundle: AI tools sometimes leave secret keys inside the ap
 1. Open Test and release > Testing > Closed testing, then Create track (or Manage track).
 2. Click Create new release, upload the .aab, add a release name and notes, Save as draft, Next, then Start rollout (steps from https://support.google.com/googleplay/android-developer/answer/9859348).
 3. Complete the app setup tasks on the Dashboard first, or the release button stays disabled.
+
+From April 2027 Google Play asks for 3 foldable screenshots with every new app and update. Check yours, or see how to take them without a foldable phone: https://norynta.com/foldable-screenshots/ Your pictures stay on your device. The check is free, the workflow that takes the pictures costs $19. It is made by us.
 
 ### 3. Get your 12 testers: free first, paid second
 
@@ -2058,6 +2064,8 @@ Before you upload the bundle: AI tools sometimes leave secret keys inside the ap
 1. Open Test and release > Testing > Closed testing, then Create track (or Manage track).
 2. Click Create new release, upload the .aab, add a release name and notes, Save as draft, Next, then Start rollout (steps from https://support.google.com/googleplay/android-developer/answer/9859348).
 3. Complete the app setup tasks on the Dashboard first, or the release button stays disabled.
+
+From April 2027 Google Play asks for 3 foldable screenshots with every new app and update. Check yours, or see how to take them without a foldable phone: https://norynta.com/foldable-screenshots/ Your pictures stay on your device. The check is free, the workflow that takes the pictures costs $19. It is made by us.
 
 ### 3. Get your 12 testers: free first, paid second
 
@@ -3881,6 +3889,8 @@ Before your 14-day clock can start, you need a closed testing track that is publ
 - Your app created in Play Console, with the store listing, content rating, target audience, data safety and other App content declarations filled in. Play Console won't let you send a release for review while required items are missing.
 - A signed Android App Bundle (.aab) with a package name you are happy to keep forever. You can't change it later.
 - A plan for your testers: at least 12, ideally 15, real people with Android phones and Google Accounts.
+
+From April 2027 Google Play asks for 3 foldable screenshots with every new app and update. Check yours, or see how to take them without a foldable phone: https://norynta.com/foldable-screenshots/ Your pictures stay on your device. The check is free, the workflow that takes the pictures costs $19. It is made by us.
 
 ### 1. Open or create the closed track
 

@@ -29,7 +29,7 @@
   - Middle-income markets (Brazil, Mexico, Turkey, Thailand, South Africa, Colombia, Argentina, Peru, Malaysia, Poland, Romania, Ukraine, Chile, etc.): US$16.99 (12 testers) · US$24.99 (15 testers) · US$49.99 (25 testers).
 - Payment methods (Stripe Multi-Currency Checkout in 30+ currencies + 0%-fee USDT/USDC): Apple Pay, Google Pay, Link, Cash App Pay, SEPA, Klarna, iDEAL, Bancontact, EPS, Multibanco, BLIK, Pix, PayNow, GrabPay, FPX, Konbini, JCB, Kakao Pay, Naver Pay, WeChat Pay, Alipay, cards, and USDT/USDC.
 - Multi-app bundles save up to 25% (3+ apps 5% off, 5+ apps 10% off, 10+ apps 15% off, 30 apps 25% off). Credits never expire.
-- Agencies & continuous real-device QA retainers: US$299/mo (5 apps) to US$1,499/mo (30+ devices/release + CI/CD webhooks) at https://testerexchange.com/agencies/.
+- Monthly agency plans, 15 testers per app: US$119/mo (up to 5 apps) or US$339/mo (up to 15 apps, with API access) at https://testerexchange.com/agencies/.
 - Free option: earn 12 testers for $0 by testing other Android apps in the exchange (https://testerexchange.com/get/?mode=exchange).
 - Why developers choose Tester Exchange over Fiverr or Reddit swaps: real Android devices verified daily via Android UsageStatsManager (30+ sec/day), automatic free replacements for dropouts, Play Console compliance PDF report, and native MCP/API/GitHub Action automation.
 

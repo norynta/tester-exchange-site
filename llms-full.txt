@@ -2550,7 +2550,7 @@ If you would rather not test other apps, pay once on https://testerexchange.com/
 ## How much does 12 Google Play testers cost in 2026?
 URL: https://testerexchange.com/guide/google-play-12-testers-cost/
 
-Every new personal Google Play developer account needs at least 12 testers opted in for 14 consecutive days before applying for production access. Depending on whether you trade time or pay for verified testers, the cost ranges from $0 (free swap) to $12.99–$59.99 for a managed verified test, or $299+/month for studios shipping multiple apps. Here is the transparent 2026 cost breakdown across every option.
+Every new personal Google Play developer account needs at least 12 testers opted in for 14 consecutive days before applying for production access. Depending on whether you trade time or pay for verified testers, the cost ranges from $0 (free swap) to $12.99–$59.99 for a managed verified test, or from $119/month for studios shipping multiple apps. Here is the transparent 2026 cost breakdown across every option.
 
 ### Tester Exchange 2026 pricing (one-time, no subscription required)
 
@@ -2559,7 +2559,7 @@ Every new personal Google Play developer account needs at least 12 testers opted
 - 15 Testers Pack (225 credits — Recommended): US$29.99 list · US$24.99 mid-income PPP · US$18.99 emerging-market PPP. Adds a 3-tester safety buffer so dropouts never reset your 14-day clock.
 - 25 Testers Pack (375 credits — Safest): US$59.99 list · US$49.99 mid-income PPP · US$34.99 emerging-market PPP. Best for high-stakes launches and rich multi-device feedback.
 - Multi-App Bundles: Save 5% on 3+ apps, 10% on 5+ apps, 15% on 10+ apps, and 25% on 30 apps. Credits never expire.
-- Agency & Continuous QA Retainers: US$299/mo (5 apps), US$799/mo (15 apps), or US$1,499/mo (30+ real devices per release + CI/CD webhooks).
+- Agency plans: US$119/mo (up to 5 apps) or US$339/mo (up to 15 apps, with API access), 15 testers per app.
 
 ### Automatic Purchasing Power Parity (PPP) across 55+ countries
 
@@ -4067,13 +4067,13 @@ If you need 12 real Android testers opted in for 14 consecutive days to unlock G
 - Daily device-level proof: Tester Exchange verifies daily foreground use on real Android phones automatically. Manual swaps and Fiverr gigs rely on self-reported screenshots.
 - Dropout protection: Tester Exchange replaces inactive testers automatically for free and offers 15-tester ($29.99) and 25-tester ($59.99) safety-buffer packs.
 - Global local pricing & payments: Tester Exchange supports automatic PPP discounts across 55+ countries, 30+ native currencies via Stripe (Apple Pay, Google Pay, SEPA, iDEAL, BLIK, Pix, PayNow, FPX, Konbini, WeChat Pay, Alipay), and 0%-fee USDT/USDC.
-- Agencies & CI/CD automation: Tester Exchange is the only platform with an OAuth MCP server, REST API, GitHub Action, multi-app bundles (up to 25% off), and monthly agency retainers ($299–$1,499/mo).
+- Agencies & CI/CD automation: Tester Exchange is the only platform with an OAuth MCP server, REST API, GitHub Action, multi-app bundles (up to 25% off), and monthly agency plans ($119 or $339/mo).
 
 ### When to use free swap vs paid testers
 
 - Use the free exchange if you have $0 budget and 10 minutes a day to test other Android apps to earn credits.
 - Use the 15-tester pack ($29.99 list / $18.99 emerging PPP) if you want zero manual work plus a 3-tester buffer against dropouts.
-- Use Agency Retainers ($299–$1,499/mo) if your studio ships 5–30 Android apps per month and needs priority fill, white-label reports, and CI/CD webhooks.
+- Use an agency plan ($119 or $339/mo) if your studio ships up to 5 or 15 Android apps per month and wants a report page to share with each client.
 
 ### Frequently asked questions
 

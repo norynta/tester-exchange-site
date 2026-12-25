@@ -1796,22 +1796,53 @@ POST https://vvrlxzbngxfxddywidoq.supabase.co/rest/v1/rpc/agent_call with the pu
 
 ---
 
-## Google AI Studio: publish on Google Play and get your 12 testers
+## Google AI Studio to Google Play: from Publish to production
 URL: https://testerexchange.com/guide/get-12-testers-google-ai-studio/
 
-Short answer: Google AI Studio does not skip Google's rule. AI Studio builds web apps. Download the code or send it to GitHub, then wrap it with Capacitor to get an Android App Bundle for Google Play. Then your account needs 12 testers opted in for 14 days in a row before you can apply for production. This guide covers the path in order and includes a prompt you can paste into your AI assistant.
+Short answer: Google AI Studio can build a native Android app, sign it and upload it to Google Play for you. But its Publish button stops at internal testing, which does not count toward the 12-tester rule. If your personal developer account was created after 13 November 2023, you still need a closed test with 12 testers opted in for 14 days in a row before you can apply for production. This guide covers both kinds of AI Studio project, Android apps and web apps.
 
-### From Google AI Studio to Google Play
+### What AI Studio does, and what is left for you
 
-AI Studio builds web apps. Download the code or send it to GitHub, then wrap it with Capacitor to get an Android App Bundle for Google Play.
+AI Studio builds two kinds of project: web apps and native Android apps. Check which one you have first, because the route to Google Play is different.
 
-What Google AI Studio gives you is a web app you can download or send to GitHub. Google Play only takes a signed Android App Bundle (.aab), so the work is getting from one to the other. Features and export options of any builder change often, so check Google AI Studio's current documentation for your plan.
+- Android app. AI Studio writes it in Kotlin, signs it, creates the app in Play Console and uploads it to internal testing. You do not need Capacitor, Android Studio or your own signing key.
+- Web app. AI Studio gives you a website, not an Android file. See the web app section below.
+- Left for you either way. The store listing, the App content forms, the closed test, the production application and the final release all happen in Play Console.
 
-### Wrap the web app with Capacitor
+### Publish an AI Studio Android app to internal testing
 
-Capacitor is an open-source runtime that loads your built web files inside an Android app. The AI prompt below asks your builder (or any coding assistant) to set it up.
+You need a Google Play developer account (US$25, paid once) with a completed profile before you start.
 
-1. Get the project code out of Google AI Studio (GitHub sync or download) and open it on your computer. Install Node.js and Android Studio.
+1. In AI Studio, open Build mode, choose Android in the platform picker and describe your app.
+2. Try the app on a real phone with Install on Device. This needs Chrome or Edge, a USB cable and USB debugging turned on. The browser emulator has no camera, Bluetooth or Google Play services, so Google sign-in and Maps can only be tested on a phone.
+3. Ask the AI Studio chat for the package name and make sure you are happy with it. It can never change after the first upload.
+4. Open Settings, then Publish, and click Publish to Play Store. Sign in with your Play developer account.
+5. AI Studio signs the app, creates it in Play Console and gives you a link for up to 100 internal testers. Your app is not public yet.
+6. Download the project as a ZIP file and keep it as a backup.
+
+If your app calls Gemini, let AI Studio set up Firebase AI Logic and App Check. Google's documentation says this keeps the raw API key out of the app.
+
+### Run the closed test: 12 testers for 14 days
+
+Google requires personal developer accounts created after 13 November 2023 to run a closed test with at least 12 testers who stay opted in for 14 days in a row before they can apply for production access. The rule is the same whatever tool built the app. Organization accounts do not have this requirement.
+
+1. In Play Console, open the app that AI Studio created. Fill in the store listing and answer every item under App content, including the privacy policy and Data safety. Data safety must cover anything your app sends to Gemini or Firebase.
+2. Open Test and release, then Testing, then Closed testing. Choose Manage track and select the countries your testers live in.
+3. On the Testers tab, add an email list or a Google Group. If you use Tester Exchange, follow the setup steps in your dashboard, which show the group to add.
+4. Create a release. For an AI Studio Android app, choose Add from library and pick the bundle that AI Studio already uploaded. For a wrapped web app, upload your signed .aab file.
+5. Send the release for review. When it is live, copy the opt-in link and send it to your testers. Each one must open it and accept.
+6. Keep at least 12 testers opted in for 14 days in a row. Ask them to use the app and tell you what they find. Write down what you change.
+7. When the Dashboard shows Apply for production, apply and answer the questions using what your testers really said. After approval, create the production release.
+
+No friends with Android phones? Tester Exchange recruits people who test on their own phones and shows you which days they opened your app. Pay once, or earn testers for free by testing other developers' apps at https://testerexchange.com/earn. Recruiting takes time: we cannot guarantee a start date or Google's approval.
+
+### If you built a web app instead
+
+Web app is the default choice in AI Studio, and the Publish to Play Store button is for Android projects only. You have two options. If the app needs no server, describe it again in a new project with Android selected. Otherwise keep the web app and wrap it with Capacitor, an open-source runtime that loads your built web files inside an Android app. Anything that runs on AI Studio's server side must stay online at its own address, because Capacitor packages only the web files.
+
+Here is the Capacitor route. The prompt below asks a coding assistant to set it up.
+
+1. Download the project code from AI Studio or send it to GitHub, then open it on your computer. Install Node.js and Android Studio.
 2. Choose an application ID like com.yourname.yourapp. It must be unique and it can never be changed after you upload to Google Play.
 3. Run npx cap add android once, then npx cap sync android after every web build.
 4. Open the Android project (npx cap open android) and create a signing key in Android Studio: Build, Generate Signed Bundle / APK, Android App Bundle. Keep the key file and passwords safe; you need them for every update.
@@ -1819,37 +1850,30 @@ Capacitor is an open-source runtime that loads your built web files inside an An
 
 Give the app something a plain website does not: working offline pages, native share, notifications or at least a good mobile layout and a real purpose. Google can reject apps that only repackage a website without added value.
 
-### Run the closed test: 12 testers for 14 days
-
-Google requires personal developer accounts created after 13 November 2023 to run a closed test with at least 12 testers who stay opted in for 14 days in a row before they can apply for production access. The requirement is the same whatever tool built Google AI Studio app.
-
-1. In Play Console, create the app (name, default language, app or game, free or paid) and fill in the declarations Google asks for.
-2. Open Test and release, then Testing, then Closed testing. Create a release and upload your signed .aab file.
-3. Under Testers, add an email list or a Google Group. If you use Tester Exchange, the group to add is testerexchange-testers@googlegroups.com and we add our testers to it.
-4. Check Countries / regions includes the countries your testers live in.
-5. Send the release for review. When the app status is Published, share the opt-in link; each tester must open it and accept.
-6. Keep at least 12 testers opted in for 14 consecutive days. Aim for 15 so one dropout does not move your date.
-7. When the Dashboard shows the Apply for production button, apply and answer the three parts of the form.
-
-No friends with Android phones? Tester Exchange gives you real people on their own phones, each day they open your app is recorded, and dropouts are replaced. You can also test other developers' apps free at https://testerexchange.com/earn and each app you test brings a tester to yours.
-
 ### Common mistakes
 
-- Do not use the Play Console "internal testing" track for the 12-tester requirement. It has to be a closed (or equivalent) test with 12 testers opted in.
-- Do not change the application ID after the first upload. A new ID is a new app and restarts the 14 days.
-- Do not hand testers a debug build or an .apk. Upload a signed .aab to the track so testers install from Google Play.
-- Make sure the app does real work on first launch. Testers who see a blank page or login wall they cannot pass will not keep using it.
-- Plan for 15 testers, not 12: dropouts before day 14 push the date back.
+- Thinking the Publish button makes the app public. It uploads to internal testing only.
+- Counting internal testers. The people who use the link from AI Studio do not count toward the 12. They must opt in to your closed test.
+- Google sign-in works over USB but fails in the version from Google Play. Google Play signs the app with its own key, so add the SHA fingerprints shown on the Play app signing page to your Firebase project.
+- Changing the package name after the first upload. A new name is a new app and restarts the 14 days.
+- Leaving a login wall with no test account. Reviewers and testers need a way in.
+- Stopping at exactly 12 testers. If one leaves early, you fall below the minimum. Aim for 15 or more.
 
 ### Frequently asked questions
 
-**Can I publish a Google AI Studio app on Google Play?** Yes, once you have a signed Android App Bundle (.aab). AI Studio builds web apps. Download the code or send it to GitHub, then wrap it with Capacitor to get an Android App Bundle for Google Play.
+**Can I publish a Google AI Studio app on Google Play?** Yes. If you built an Android app, AI Studio signs it and uploads it to internal testing in Play Console. If you built a web app, rebuild it as an Android app or wrap it with Capacitor first.
 
-**Does Google AI Studio get me the 12 testers?** No. The 12 testers are a Google Play requirement for new personal developer accounts, so you recruit them yourself or use a service. Tester Exchange provides real people on their own phones, or you can swap tests for free.
+**Does AI Studio make my app public on Google Play?** No. Google's documentation says publishing from AI Studio is limited to the internal testing track. You release to production yourself in Play Console.
 
-**Do I need a new Play Console account for an AI-built app?** No. Google Play does not care which tool wrote the code. What matters is the account type: personal accounts created after 13 November 2023 need the 12-tester, 14-day closed test; organization accounts are not subject to that requirement.
+**Do internal testers from AI Studio count toward the 12 testers?** No. The rule asks for a closed test with at least 12 testers opted in for 14 days in a row. Internal testing is a separate track.
 
-**Can the testers be the same for several apps?** Testers opt in per app. A person can test several of your apps, but each person has to opt in to each app separately.
+**Do I need Android Studio or a signing key?** Not for an AI Studio Android app: AI Studio signs it with a key it manages. You do need both if you wrap a web app with Capacitor.
+
+**Does Google AI Studio find the 12 testers for me?** No. You recruit them yourself, swap tests with other developers for free, or pay a service such as Tester Exchange.
+
+**How do I update the app during the closed test?** Change it in the same AI Studio project and publish again. The new version goes to internal testing, so create a new closed testing release in Play Console and add that bundle from the library. An update does not restart the 14 days.
+
+**Can the same testers test several of my apps?** Yes, but each person has to opt in to each app separately.
 
 ---
 
@@ -4144,14 +4168,14 @@ If you need 12 real Android testers opted in for 14 consecutive days to unlock G
 ### Why developers look for a Testers Community or AppHive alternative
 
 - Daily active verification, not just opt-ins. Google Play rejects closed tests with "more testing required" when testers opt in once and never open the app again. Tester Exchange verifies 30+ seconds of real daily foreground usage on each tester's Android device via Android UsageStatsManager.
-- Automatic free dropout replacements. In manual swap groups and basic communities, if 3 testers uninstall on Day 7, your 14-day clock can stall. Tester Exchange automatically replaces inactive testers at no extra charge.
+- Free dropout replacements. In manual swap groups and basic communities, if 3 testers uninstall on Day 7, your 14-day clock can stall. Tester Exchange looks for a replacement at no extra charge, but finding one can take time.
 - No endless manual reciprocal testing (unless you want free). Busy solo founders and agencies can pay once from $19.99 (or from $12.99 with automatic PPP pricing in emerging markets) and skip manual swapping — or still use the $0 free exchange mode if they prefer.
 - Play Console compliance PDF & production answers. Every finished run exports a clean daily-activity report plus tailored answers for Google Play's production-access questionnaire.
 
 ### Tester Exchange vs Testers Community vs AppHive vs Fiverr
 
 - Daily device-level proof: Tester Exchange verifies daily foreground use on real Android phones automatically. Manual swaps and Fiverr gigs rely on self-reported screenshots.
-- Dropout protection: Tester Exchange replaces inactive testers automatically for free and offers 15-tester ($29.99) and 25-tester ($59.99) safety-buffer packs.
+- Dropout protection: Tester Exchange recruits replacements for inactive testers at no extra charge and offers 15-tester ($29.99) and 25-tester ($59.99) safety-buffer packs.
 - Global local pricing & payments: Tester Exchange supports automatic PPP discounts across 55+ countries, 30+ native currencies via Stripe (Apple Pay, Google Pay, SEPA, iDEAL, BLIK, Pix, PayNow, FPX, Konbini, WeChat Pay, Alipay), and 0%-fee USDT/USDC.
 - Agencies & CI/CD automation: Tester Exchange has an OAuth MCP server, REST API, GitHub Action, multi-app bundles (up to 25% off), and monthly agency plans ($119 or $339/mo).
 
@@ -4163,7 +4187,7 @@ If you need 12 real Android testers opted in for 14 consecutive days to unlock G
 
 ### Frequently asked questions
 
-**Is Tester Exchange better than Testers Community for passing Google Play production review?** Both help you reach 12 testers, but Tester Exchange verifies real daily app opens via Android UsageStatsManager, replaces dropouts automatically, and gives you a Play Console compliance report plus production-access answer generator.
+**Is Tester Exchange better than Testers Community for passing Google Play production review?** Neither can promise approval. Testers Community costs less per tester for 15 or 25 and offers a refund if Google refuses, which we do not. Tester Exchange verifies real daily app opens via Android UsageStatsManager, recruits replacements for dropouts at no extra charge, and gives you a Play Console compliance report plus production-access answer generator.
 
 **Can I get 12 testers completely free on Tester Exchange?** Yes. Choose the free exchange mode, test other developers' Android apps to earn credits, and spend those credits to run your own 12-tester 14-day closed test for $0.
 
@@ -4176,19 +4200,22 @@ If you need 12 real Android testers opted in for 14 consecutive days to unlock G
 ## Testers Community vs Tester Exchange
 URL: https://testerexchange.com/guide/testers-community-vs-tester-exchange/
 
-Both services help you meet Google Play's closed-testing rule: 12 testers opted in for at least 14 days in a row. Testers Community is the more established service: its website says it has run Google Play closed tests since February 2024. Tester Exchange is newer. This page compares how they work so you can choose. "Tester exchange" is also a plain phrase for swapping tests; Tester Exchange here means our service at testerexchange.com. Competitor details on this page come from their public listings and websites as we read them in October and November 2026 (figures re-checked on 24 November 2026), and may have changed. Check their current pages before you decide.
+Both services help you meet Google Play's closed-testing rule: 12 testers opted in for at least 14 days in a row. Testers Community is the more established service: its website says it has run Google Play closed tests since February 2024. Tester Exchange is newer. This page compares how they work so you can choose. "Tester exchange" is also a plain phrase for swapping tests; Tester Exchange here means our service at testerexchange.com. Competitor details on this page come from their public listings and websites as we read them on 25 December 2026, and may have changed. Check their current pages before you decide.
 
 ### The short version
 
-- Testers Community is a free app on Google Play built around a credit exchange: you test other people's apps and earn credits for testers on yours. It also sells managed testers, and its Google Play listing shows 50K+ downloads as of 24 Nov 2026.
-- Tester Exchange works the same way (earn credits by testing, or pay once), and checks each tester's daily use on the phone before credits are paid. It is newer and has fewer users, so expect fewer apps and testers on the platform.
+- Testers Community is a free app on Google Play built around a credit exchange: you test other people's apps and earn credits for testers on yours. It also sells managed testers, and its Google Play listing shows 50K+ downloads as of 25 Dec 2026. It advertises your money back if Google refuses production access.
+- Tester Exchange works the same way (earn credits by testing, or pay once), and checks each tester's daily use on the phone before credits are paid. It is newer and has fewer users, so expect fewer apps and testers on the platform. It does not offer refunds.
 - If you do not mind spending time every day in an exchange, either can cost you nothing. If your time matters more, the paid options on both save hours.
 
 ### Side by side
 
 - Model. Testers Community: free credit exchange plus paid managed testers. Tester Exchange: free credit exchange plus paid testers.
-- Size. Testers Community: its Google Play listing shows 50K+ downloads and a 4.7 rating from about 2.5K ratings (as of 24 Nov 2026), and its website says 50,000+ apps have been published through its free community app (its own figure, not independently verified). Tester Exchange: new and small.
-- Paid price (as listed). Testers Community lists $15 for 15 testers and $25 for 25 on its website (as of 24 Nov 2026). Tester Exchange lists $19.99 for 12, $29.99 for 15 and $59.99 for 25 in US dollars, with lower fixed prices in some countries. Prices change, so check both sites.
+- Size. Testers Community: its Google Play listing shows 50K+ downloads and a 4.7 rating from more than 2.7K reviews (as of 25 Dec 2026), and its website says 50,000+ apps have been published through its free community app (its own figure, not independently verified). Tester Exchange: new and small.
+- Paid price (as listed). Testers Community lists $15 for 15 testers and $25 for 25 on its website (as of 25 Dec 2026), so it is cheaper per tester. Tester Exchange lists $19.99 for 12, $29.99 for 15 and $59.99 for 25 in US dollars, with lower fixed prices in some countries. Prices change, so check both sites.
+- If Google says no. Testers Community's refund policy offers your money back or 14 more days of testing for free. You must send Google's rejection email within 14 days. Tester Exchange does not offer refunds.
+- Start time. Testers Community advertises testers within 6 hours. Tester Exchange recruits testers for each app and does not guarantee a start date.
+- Feedback. Testers Community says its paid plans include a feedback report. Tester Exchange shows each tester's days of use and any feedback testers send.
 - Time cost in the free exchange. Both ask you to test other developers' apps. In any credit exchange, 12 testers for 14 days means testing roughly 12 other apps for 14 days, which is real daily work.
 - Proof of use. Tester Exchange counts a day only when the tester opened your app on their own phone, and shows each tester's days in your dashboard. Testers Community has its own checks, which we do not describe because we cannot see inside them.
 - Production answers. Testers Community says its paid plans include pre-filled answers for Google's production access form. Tester Exchange has a free answer generator at https://testerexchange.com/tools/production-answers/.
@@ -4196,8 +4223,8 @@ Both services help you meet Google Play's closed-testing rule: 12 testers opted 
 
 ### Which should you choose?
 
-- Choose Testers Community if you want the more established pool, are fine with a daily routine, and want the free route on the best-known platform.
-- Choose Tester Exchange if you want each day verified and visible per tester, a clear day-by-day timeline, and a free replacement if a tester stops.
+- Choose Testers Community if you want the more established pool, are fine with a daily routine, want the lower price for 15 or 25 testers, or want a refund if Google refuses.
+- Choose Tester Exchange if you want each day verified on the phone and visible per tester, lower prices in some countries, or a closed test you can run from an API or an AI coding tool.
 - Use both. Nothing stops you from asking friends and other exchanges to join your test too. Just keep 15 or more testers opted in so dropouts cannot take you under 12.
 
 ### The rule both are solving
@@ -4214,7 +4241,7 @@ Google's Help Center says personal developer accounts created after 13 November 
 
 **Can I use both at once?** Yes. Your closed test can include testers from several sources, as long as at least 12 stay opted in for 14 days in a row.
 
-**Will either guarantee production access?** No. Google decides. Real daily use and good answers improve your chances.
+**Will either guarantee production access?** No. Google decides. Testers Community offers a refund or a free retry if Google refuses, but that is money back, not approval. Tester Exchange does not offer refunds. Real daily use and good answers improve your chances.
 
 ---
 

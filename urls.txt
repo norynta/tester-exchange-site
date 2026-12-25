@@ -337,6 +337,7 @@ https://testerexchange.com/zh-cn/become-an-android-app-tester/
 https://testerexchange.com/zh-tw/become-an-android-app-tester/
 https://testerexchange.com/zu/become-an-android-app-tester/
 https://testerexchange.com/guide/best-apps-that-pay-to-test-apps-android/
+https://testerexchange.com/guide/best-google-play-closed-testing-services/
 https://testerexchange.com/guide/best-way-to-get-12-testers/
 https://testerexchange.com/am/best-way-to-get-12-testers/
 https://testerexchange.com/ar/best-way-to-get-12-testers/

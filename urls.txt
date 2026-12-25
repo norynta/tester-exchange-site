@@ -790,6 +790,7 @@ https://testerexchange.com/zh-tw/get-12-testers-cursor/
 https://testerexchange.com/zu/get-12-testers-cursor/
 https://testerexchange.com/guide/get-12-testers-emergent/
 https://testerexchange.com/guide/get-12-testers-expo/
+https://testerexchange.com/guide/get-12-testers-flutter/
 https://testerexchange.com/guide/get-12-testers-flutterflow/
 https://testerexchange.com/guide/get-12-testers-gemini-cli/
 https://testerexchange.com/am/get-12-testers-gemini-cli/
@@ -847,8 +848,11 @@ https://testerexchange.com/zh-cn/get-12-testers-gemini-cli/
 https://testerexchange.com/zh-tw/get-12-testers-gemini-cli/
 https://testerexchange.com/zu/get-12-testers-gemini-cli/
 https://testerexchange.com/guide/get-12-testers-google-ai-studio/
+https://testerexchange.com/guide/get-12-testers-kotlin-android-studio/
 https://testerexchange.com/guide/get-12-testers-lovable/
+https://testerexchange.com/guide/get-12-testers-react-native/
 https://testerexchange.com/guide/get-12-testers-replit/
+https://testerexchange.com/guide/get-12-testers-unity/
 https://testerexchange.com/guide/get-12-testers-vscode-copilot/
 https://testerexchange.com/am/get-12-testers-vscode-copilot/
 https://testerexchange.com/ar/get-12-testers-vscode-copilot/

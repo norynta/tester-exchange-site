@@ -1159,6 +1159,8 @@ Google requires personal developer accounts created after 13 November 2023 to ru
 
 No friends with Android phones? Tester Exchange gives you real people on their own phones, each day they open your app is recorded, and dropouts are replaced. You can also test other developers' apps free at https://testerexchange.com/earn and each app you test brings a tester to yours.
 
+People find an app by the words in its store page. Once your app is live, Play Console shows the search terms they used. Check your title and descriptions against those terms and Google’s limits: https://norynta.com/play-listing-rewrite/ Your text stays on your device. The check is free, the rewrite help costs $19 once. It cannot promise a higher rank. It is made by us.
+
 ### Common mistakes
 
 - Do not use the Play Console "internal testing" track for the 12-tester requirement. It has to be a closed (or equivalent) test with 12 testers opted in.
@@ -1215,6 +1217,8 @@ Google requires personal developer accounts created after 13 November 2023 to ru
 7. When the Dashboard shows the Apply for production button, apply and answer the three parts of the form.
 
 No friends with Android phones? Tester Exchange gives you real people on their own phones, each day they open your app is recorded, and dropouts are replaced. You can also test other developers' apps free at https://testerexchange.com/earn and each app you test brings a tester to yours.
+
+People find an app by the words in its store page. Once your app is live, Play Console shows the search terms they used. Check your title and descriptions against those terms and Google’s limits: https://norynta.com/play-listing-rewrite/ Your text stays on your device. The check is free, the rewrite help costs $19 once. It cannot promise a higher rank. It is made by us.
 
 ### Common mistakes
 
@@ -1475,6 +1479,8 @@ Google requires personal developer accounts created after 13 November 2023 to ru
 7. When the Dashboard shows the Apply for production button, apply and answer the three parts of the form.
 
 No friends with Android phones? Tester Exchange gives you real people on their own phones, each day they open your app is recorded, and dropouts are replaced. You can also test other developers' apps free at https://testerexchange.com/earn and each app you test brings a tester to yours.
+
+People find an app by the words in its store page. Once your app is live, Play Console shows the search terms they used. Check your title and descriptions against those terms and Google’s limits: https://norynta.com/play-listing-rewrite/ Your text stays on your device. The check is free, the rewrite help costs $19 once. It cannot promise a higher rank. It is made by us.
 
 ### Common mistakes
 
@@ -1863,6 +1869,8 @@ Google requires personal developer accounts created after 13 November 2023 to ru
 
 No friends with Android phones? Tester Exchange gives you real people on their own phones, each day they open your app is recorded, and dropouts are replaced. You can also test other developers' apps free at https://testerexchange.com/earn and each app you test brings a tester to yours.
 
+People find an app by the words in its store page. Once your app is live, Play Console shows the search terms they used. Check your title and descriptions against those terms and Google’s limits: https://norynta.com/play-listing-rewrite/ Your text stays on your device. The check is free, the rewrite help costs $19 once. It cannot promise a higher rank. It is made by us.
+
 ### Common mistakes
 
 - Do not use the Play Console "internal testing" track for the 12-tester requirement. It has to be a closed (or equivalent) test with 12 testers opted in.
@@ -1972,6 +1980,8 @@ Google requires personal developer accounts created after 13 November 2023 to ru
 7. When the Dashboard shows the Apply for production button, apply and answer the three parts of the form.
 
 No friends with Android phones? Tester Exchange gives you real people on their own phones, each day they open your app is recorded, and dropouts are replaced. You can also test other developers' apps free at https://testerexchange.com/earn and each app you test brings a tester to yours.
+
+People find an app by the words in its store page. Once your app is live, Play Console shows the search terms they used. Check your title and descriptions against those terms and Google’s limits: https://norynta.com/play-listing-rewrite/ Your text stays on your device. The check is free, the rewrite help costs $19 once. It cannot promise a higher rank. It is made by us.
 
 ### Common mistakes
 
@@ -3398,6 +3408,8 @@ Google advises continuing to test your app before publishing production updates.
 
 If you haven't reached day 14 yet, the biggest time saver is starting with enough testers. Tester Exchange sends real people on their own Android phones: $19.99 for 12, $29.99 for 15 or $59.99 for 25, paid once, or free if you test other developers' apps at https://testerexchange.com/earn. We recommend 15 so a dropout can't push you under 12 right before you apply.
 
+People find an app by the words in its store page. Once your app is live, Play Console shows the search terms they used. Check your title and descriptions against those terms and Google’s limits: https://norynta.com/play-listing-rewrite/ Your text stays on your device. The check is free, the rewrite help costs $19 once. It cannot promise a higher rank. It is made by us.
+
 ### Frequently asked questions
 
 **How long does Google take to approve production access?** Google says the review usually takes seven days or less, but can occasionally take longer.
@@ -4204,6 +4216,8 @@ Google requires personal developer accounts created after 13 November 2023 to ru
 7. When the Dashboard shows the Apply for production button, apply and answer the three parts of the form.
 
 No friends with Android phones? Tester Exchange gives you real people on their own phones, each day they open your app is recorded, and dropouts are replaced. You can also test other developers' apps free at https://testerexchange.com/earn and each app you test brings a tester to yours.
+
+People find an app by the words in its store page. Once your app is live, Play Console shows the search terms they used. Check your title and descriptions against those terms and Google’s limits: https://norynta.com/play-listing-rewrite/ Your text stays on your device. The check is free, the rewrite help costs $19 once. It cannot promise a higher rank. It is made by us.
 
 ### Common mistakes
 

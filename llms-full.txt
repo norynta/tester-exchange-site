@@ -750,6 +750,8 @@ The risks that hit games more than other apps:
 
 After uploading, open the Device catalog in Play Console to see how many devices your build supports. If a big share is excluded, fix it before testers arrive.
 
+From 1 February 2027 Google Play refuses updates that target Android 15 or higher and do not support 16 KB memory pages. One old package with a native library is enough to fail. Check your AAB or APK for 16 KB support: https://norynta.com/play-16kb-fix/ The file stays on your device. The check is free, the fix plan costs $19. It is made by us.
+
 ### Set up the test
 
 1. Create or open the closed track: Test and release, then Testing, then Closed testing.
@@ -759,6 +761,8 @@ After uploading, open the Device catalog in Play Console to see how many devices
 5. Share the opt-in link. The first time, it can take several hours to start working.
 
 If testers report "app not available", see the guide on fixing that. It covers wrong accounts, countries and unpublished tracks.
+
+If your app shows ads, look for test ad IDs, a wrong AdMob app ID and missing consent before you launch. Check your AAB or APK for AdMob problems: https://norynta.com/admob-ready-check/ The file stays on your device. The check is free, the full report costs $19 once. It cannot promise approval by Google. It is made by us.
 
 ### What to ask testers to play
 
@@ -1335,6 +1339,8 @@ Google requires personal developer accounts created after 13 November 2023 to ru
 
 No friends with Android phones? Tester Exchange gives you real people on their own phones, each day they open your app is recorded, and dropouts are replaced. You can also test other developers' apps free at https://testerexchange.com/earn and each app you test brings a tester to yours.
 
+If your app shows ads, look for test ad IDs, a wrong AdMob app ID and missing consent before you launch. Check your AAB or APK for AdMob problems: https://norynta.com/admob-ready-check/ The file stays on your device. The check is free, the full report costs $19 once. It cannot promise approval by Google. It is made by us.
+
 ### Common mistakes
 
 - Do not use the Play Console "internal testing" track for the 12-tester requirement. It has to be a closed (or equivalent) test with 12 testers opted in.
@@ -1342,6 +1348,8 @@ No friends with Android phones? Tester Exchange gives you real people on their o
 - Do not hand testers a debug build or an .apk. Upload a signed .aab to the track so testers install from Google Play.
 - Make sure the app does real work on first launch. Testers who see a blank page or login wall they cannot pass will not keep using it.
 - Plan for 15 testers, not 12: dropouts before day 14 push the date back.
+
+From 1 February 2027 Google Play refuses updates that target Android 15 or higher and do not support 16 KB memory pages. One old package with a native library is enough to fail. Check your AAB or APK for 16 KB support: https://norynta.com/play-16kb-fix/ The file stays on your device. The check is free, the fix plan costs $19. It is made by us.
 
 ### Frequently asked questions
 
@@ -1603,6 +1611,8 @@ No friends with Android phones? Tester Exchange gives you real people on their o
 - Make sure the app does real work on first launch. Testers who see a blank page or login wall they cannot pass will not keep using it.
 - Plan for 15 testers, not 12: dropouts before day 14 push the date back.
 
+From 1 February 2027 Google Play refuses updates that target Android 15 or higher and do not support 16 KB memory pages. One old package with a native library is enough to fail. Check your AAB or APK for 16 KB support: https://norynta.com/play-16kb-fix/ The file stays on your device. The check is free, the fix plan costs $19. It is made by us.
+
 ### Frequently asked questions
 
 **Can I publish a Expo app on Google Play?** Yes, once you have a signed Android App Bundle (.aab). Expo apps are built into an Android App Bundle with EAS Build. Expo says to create the first release in Play Console yourself; later builds can be submitted from the command line.
@@ -1648,6 +1658,8 @@ Google requires personal developer accounts created after 13 November 2023 to ru
 
 Need 12 real testers on their own Android phones? Tester Exchange matches your app with verified daily opens and replaces dropouts automatically. You can also test other developers' apps free at https://testerexchange.com/earn to earn tester credits.
 
+Google Play can reject an update when a library in your app sends data that your Data safety form does not mention. Check your Data safety form against your AAB or APK: https://norynta.com/data-safety-match/ Your files stay on your device. The check is free, the full version with the corrected form costs $19 once. It cannot promise that Google accepts the form. It is made by us.
+
 ### Common Flutter Play Console mistakes
 
 - Uploading a debug-signed APK or using internal testing instead of a signed .aab on the closed testing track.
@@ -1655,6 +1667,8 @@ Need 12 real testers on their own Android phones? Tester Exchange matches your a
 - Committing key.properties or your .jks keystore to Git.
 - Leaving minSdk/targetSdk below Google Play's current minimum API level.
 - Recruiting only 12 testers with zero buffer for uninstalls during the 14-day window.
+
+From 1 February 2027 Google Play refuses updates that target Android 15 or higher and do not support 16 KB memory pages. One old package with a native library is enough to fail. Check your AAB or APK for 16 KB support: https://norynta.com/play-16kb-fix/ The file stays on your device. The check is free, the fix plan costs $19. It is made by us.
 
 ### Frequently asked questions
 
@@ -1710,6 +1724,8 @@ No friends with Android phones? Tester Exchange gives you real people on their o
 - Do not hand testers a debug build or an .apk. Upload a signed .aab to the track so testers install from Google Play.
 - Make sure the app does real work on first launch. Testers who see a blank page or login wall they cannot pass will not keep using it.
 - Plan for 15 testers, not 12: dropouts before day 14 push the date back.
+
+From 1 February 2027 Google Play refuses updates that target Android 15 or higher and do not support 16 KB memory pages. One old package with a native library is enough to fail. Check your AAB or APK for 16 KB support: https://norynta.com/play-16kb-fix/ The file stays on your device. The check is free, the fix plan costs $19. It is made by us.
 
 ### Frequently asked questions
 
@@ -1870,6 +1886,8 @@ Google requires personal developer accounts created after 13 November 2023 to ru
 
 Need 12 real testers on their own Android devices? Tester Exchange records verified daily opens and automatically replaces dropouts. You can also test other apps for free at https://testerexchange.com/earn.
 
+Google Play can reject an update when a library in your app sends data that your Data safety form does not mention. Check your Data safety form against your AAB or APK: https://norynta.com/data-safety-match/ Your files stay on your device. The check is free, the full version with the corrected form costs $19 once. It cannot promise that Google accepts the form. It is made by us.
+
 ### Common Android Studio Play Console mistakes
 
 - Uploading a debug build or APK instead of a release-signed Android App Bundle (.aab).
@@ -1877,6 +1895,8 @@ Need 12 real testers on their own Android devices? Tester Exchange records verif
 - Enabling R8 minification (isMinifyEnabled = true) without testing the release build for stripped serialization classes.
 - Keeping your upload keystore inside the repo or losing it without enrolling in Play App Signing.
 - Using internal testing instead of closed testing to count the 14 days.
+
+From 1 February 2027 Google Play refuses updates that target Android 15 or higher and do not support 16 KB memory pages. One old package with a native library is enough to fail. Check your AAB or APK for 16 KB support: https://norynta.com/play-16kb-fix/ The file stays on your device. The check is free, the fix plan costs $19. It is made by us.
 
 ### Frequently asked questions
 
@@ -1982,6 +2002,8 @@ Personal Google Play developer accounts created after 13 November 2023 must comp
 
 Don't have 12 Android users ready to test daily? Tester Exchange connects you with real people on their own phones, tracks verified daily opens, and replaces dropouts. You can also trade tests free at https://testerexchange.com/earn.
 
+Google Play can reject an update when a library in your app sends data that your Data safety form does not mention. Check your Data safety form against your AAB or APK: https://norynta.com/data-safety-match/ Your files stay on your device. The check is free, the full version with the corrected form costs $19 once. It cannot promise that Google accepts the form. It is made by us.
+
 ### Common bare React Native mistakes
 
 - Hardcoding keystore passwords in android/app/build.gradle or committing *.keystore to Git.
@@ -1989,6 +2011,8 @@ Don't have 12 Android users ready to test daily? Tester Exchange connects you wi
 - Forgetting to bump versionCode on each new Play Console upload.
 - Using internal testing instead of closed testing to satisfy the 12-tester requirement.
 - Assuming 12 opted-in emails with zero opens is enough: testers need to install from Play and actually open the app.
+
+From 1 February 2027 Google Play refuses updates that target Android 15 or higher and do not support 16 KB memory pages. One old package with a native library is enough to fail. Check your AAB or APK for 16 KB support: https://norynta.com/play-16kb-fix/ The file stays on your device. The check is free, the fix plan costs $19. It is made by us.
 
 ### Frequently asked questions
 
@@ -2094,6 +2118,8 @@ Personal Play Console accounts created after 13 November 2023 must keep at least
 
 Need real players on real Android phones to finish your 14-day closed test? Tester Exchange verifies daily opens and replaces dropouts automatically. You can also test other developers' apps free at https://testerexchange.com/earn.
 
+Google Play can reject an update when a library in your app sends data that your Data safety form does not mention. Check your Data safety form against your AAB or APK: https://norynta.com/data-safety-match/ Your files stay on your device. The check is free, the full version with the corrected form costs $19 once. It cannot promise that Google accepts the form. It is made by us.
+
 ### Common Unity Google Play mistakes
 
 - Leaving Scripting Backend on Mono (32-bit only), which Play Console rejects because ARM64 is required.
@@ -2101,6 +2127,8 @@ Need real players on real Android phones to finish your 14-day closed test? Test
 - Uploading a huge game without Split Application Binary or Play Asset Delivery.
 - Forgetting to update Bundle Version Code before uploading a bug-fix build during closed testing.
 - Using internal testing instead of closed testing for the 14-day countdown.
+
+From 1 February 2027 Google Play refuses updates that target Android 15 or higher and do not support 16 KB memory pages. One old package with a native library is enough to fail. Check your AAB or APK for 16 KB support: https://norynta.com/play-16kb-fix/ The file stays on your device. The check is free, the fix plan costs $19. It is made by us.
 
 ### Frequently asked questions
 

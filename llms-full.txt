@@ -240,11 +240,11 @@ Your testers open the link and Google Play says the app isn't available, can't b
 - Is the tester's country selected for the app?
 - Does the tester's phone meet your minimum Android version and device requirements?
 - Has it been a few hours since the first publish?
-- Is the tester also opted into your internal test?
+- Did you send the closed test link, not the internal one, and has the tester left your internal test?
 
-### 1. The track isn't published yet
+### 1. "A testing version of this app hasn't been published yet or isn't available for this account"
 
-Google says the opt-in link displays only when the app status is Published. If your first closed release is still in review, or saved but never sent for review, testers will see nothing useful.
+This message names two possible causes: the release isn't published yet, or this Google Account isn't on the test. Check publishing first. Google says the opt-in link displays only when the app status is Published. If your first closed release is still in review, or saved but never sent for review, testers will see nothing useful. If it is published, go to steps 3 and 4.
 
 Open Publishing overview. If there are changes waiting to be sent, send them. If managed publishing is on, approved changes wait until you click Publish. Also check the Inbox and Policy status pages for rejections.
 
@@ -252,9 +252,9 @@ Open Publishing overview. If there are changes waiting to be sent, send them. If
 
 Google notes that after the first publish the test link can take several hours to become available, and later changes can also take several hours. If everything else is right, wait half a day before changing anything. Changing settings repeatedly can trigger new reviews and add delay.
 
-### 3. The tester isn't on the track
+### 3. "Your account isn't currently eligible for this app's testing program"
 
-Being invited is not the same as being on the track. Open Test and release, then Testing, then Closed testing, then Manage track, then Testers. Make sure the email list with the tester's address is ticked for this track and saved, or that your Google Group address is entered under Google Groups.
+Start with the tester list: being invited is not the same as being on the track. Open Test and release, then Testing, then Closed testing, then Manage track, then Testers. Make sure the email list with the tester's address is ticked for this track and saved, or that your Google Group address is entered under Google Groups.
 
 With a Google Group, the tester also has to be a member of the group before opting in. Google says only members of the specified groups can join the test. If you use Tester Exchange, the group to add is testerexchange-testers@googlegroups.com, and we add our testers to it.
 
@@ -272,11 +272,11 @@ Each tester must open the opt-in link and accept, one by one. Sending them the P
 
 If the tester's country isn't in your Countries / regions list, the app won't be available to them. Add the country; Google says country changes apply across all tracks.
 
-"Your device isn't compatible" usually means your minimum SDK, required features (for example a camera or specific CPU architecture) or device exclusions rule out that phone. Check the Device catalog in Play Console. Games built only for 64-bit ARM, or with high minimum Android versions, often hit this.
+"Your device isn't compatible" usually means your minimum SDK, required features (for example a camera or specific CPU architecture) or device exclusions rule out that phone. Check the Device catalog in Play Console. Games built only for 64-bit ARM, or with high minimum Android versions, often hit this. If Play Console warns that "Required hardware feature declarations are restricting your app's availability", a permission or a fixed screen orientation may have added a requirement you never wrote. For each feature your app can work without, add a line such as <uses-feature android:name="android.hardware.screen.portrait" android:required="false" /> to the manifest and upload a new release. The Device catalog shows which declaration excludes a phone.
 
-### 7. They're in your internal test
+### 7. "Your account hasn't yet been invited to participate in this app's internal testing program"
 
-Google says users who opt into internal testing aren't eligible for open and closed testing. If a tester joined your internal test earlier, they must leave it first (open the internal opt-in link and leave the program), then opt into the closed test.
+This message is about internal testing, so the tester probably opened your internal test link. Send them the closed test opt-in link instead. The opposite also happens: Google says users who opt into internal testing aren't eligible for open and closed testing. If a tester joined your internal test earlier, they must leave it first (open the internal opt-in link and leave the program), then opt into the closed test.
 
 ### 8. Play Store is showing an old state
 

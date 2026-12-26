@@ -96,6 +96,7 @@
 
 <ol><li>Gemini CLI ਦੇ ਏਜੰਟ ਨੂੰ ਆਪਣੇ ਮਾਡਿਊਲ ਦੀ build.gradle.kts ਵਿੱਚ ਰਿਲੀਜ਼ ਸਾਈਨਿੰਗ ਸੰਰਚਿਤ ਕਰਨ ਲਈ ਕਹੋ (storeFile, storePassword, keyAlias ਅਤੇ keyPassword ਵਾਲਾ signingConfigs ਬਲਾਕ, release build type ਉੱਤੇ ਲਾਗੂ)। ਪਾਸਵਰਡ git ਤੋਂ ਬਾਹਰ ਰੱਖੋ (Android ਦੇ build ਦਸਤਾਵੇਜ਼: https://developer.android.com/build/building-cmdline)।</li><li>ਟਰਮੀਨਲ ਵਿੱਚ ./gradlew bundleRelease ਚਲਾਓ। Gradle ਬੰਡਲ ਬਣਾਉਂਦਾ ਅਤੇ ਸਾਈਨ ਕਰਦਾ ਹੈ; .aab ਆਮ ਤੌਰ ਉੱਤੇ app/build/outputs/bundle/release/ ਹੇਠ ਦਿਸਦਾ ਹੈ, ਪਰ ਆਪਣੇ build ਆਊਟਪੁੱਟ ਦੀ ਜਾਂਚ ਕਰੋ।</li><li>ਜੇ ਤੁਹਾਡੇ ਕੋਲ keystore ਨਹੀਂ ਹੈ ਤਾਂ keytool ਨਾਲ ਬਣਾਓ ਅਤੇ ਉਸਦਾ ਬੈਕਅੱਪ ਰੱਖੋ। ਜਦੋਂ ਤੁਸੀਂ ਪਹਿਲੀ ਰਿਲੀਜ਼ ਅੱਪਲੋਡ ਕਰਦੇ ਹੋ ਤਾਂ Google Play App Signing ਦੀ ਪੇਸ਼ਕਸ਼ ਹੁੰਦੀ ਹੈ।</li></ol>
 
+
 </section>
 
 <section id="track">
@@ -104,12 +105,14 @@
 
 <ol><li>Test and release &gt; Testing &gt; Closed testing ਖੋਲ੍ਹੋ, ਫਿਰ Create track (ਜਾਂ Manage track) ਚੁਣੋ।</li><li>Create new release ਉੱਤੇ ਕਲਿੱਕ ਕਰੋ, .aab ਅੱਪਲੋਡ ਕਰੋ, ਰਿਲੀਜ਼ ਦਾ ਨਾਮ ਅਤੇ ਨੋਟ ਜੋੜੋ, Save as draft, Next, ਫਿਰ Start rollout (ਕਦਮ https://support.google.com/googleplay/android-developer/answer/9859348 ਤੋਂ)।</li><li>ਪਹਿਲਾਂ Dashboard ਉੱਤੇ ਐਪ ਸੈੱਟਅੱਪ ਦੇ ਕੰਮ ਪੂਰੇ ਕਰੋ, ਨਹੀਂ ਤਾਂ ਰਿਲੀਜ਼ ਬਟਨ ਅਸਮਰੱਥ ਰਹਿੰਦਾ ਹੈ।</li></ol>
 
+
 </section>
 
 <section id="testers">
 <h2>3. ਆਪਣੇ 12 ਟੈਸਟਰ ਪ੍ਰਾਪਤ ਕਰੋ: ਪਹਿਲਾਂ ਮੁਫ਼ਤ, ਫਿਰ ਭੁਗਤਾਨ ਨਾਲ</h2>
 
 <ul><li><b>ਮੁਫ਼ਤ ਰਾਹ:</b> ਆਪਣੇ ਫ਼ੋਨ ਉੱਤੇ https://testerexchange.com/earn ਖੋਲ੍ਹੋ ਅਤੇ ਤੁਹਾਨੂੰ ਦਿੱਤੀਆਂ ਐਪਾਂ ਟੈਸਟ ਕਰੋ। ਤੁਹਾਡੀ ਟੈਸਟ ਕੀਤੀ ਹਰ ਐਪ ਤੁਹਾਡੀ ਐਪ ਲਈ ਇੱਕ ਟੈਸਟਰ ਲਿਆਉਂਦੀ ਹੈ।</li><li><b>ਭੁਗਤਾਨ ਵਾਲਾ ਰਾਹ:</b> ਇੱਕ ਵਾਰ ਭੁਗਤਾਨ ਕਰੋ ਅਤੇ ਟੈਸਟਰ ਆਪਣੇ ਆਪ ਦਿੱਤੇ ਜਾਂਦੇ ਹਨ। ਮੌਜੂਦਾ ਕੀਮਤਾਂ https://testerexchange.com/llms.txt ਉੱਤੇ ਦਿੱਤੀਆਂ ਹਨ।</li><li>12 ਦੀ ਥਾਂ 15 ਟੈਸਟਰ ਮੰਗੋ, ਤਾਂ ਜੋ ਇੱਕ ਦੇ ਛੱਡ ਜਾਣ ਨਾਲ ਤੁਸੀਂ Google ਦੀ ਘੱਟੋ-ਘੱਟ ਹੱਦ ਤੋਂ ਹੇਠਾਂ ਨਾ ਆ ਜਾਓ।</li></ul>
+
 
 
 </section>
@@ -122,6 +125,7 @@
 
 
 
+
 </section>
 
 <section id="ask">
@@ -130,11 +134,13 @@
 <ul><li>&quot;Tester Exchange ਵਰਤ ਕੇ com.example.app ਲਈ 15 ਟੈਸਟਰ ਲੈ ਅਤੇ ਦੱਸ ਕਿ ਮੈਨੂੰ Play Console ਵਿੱਚ ਕੀ ਕਰਨਾ ਹੈ।&quot;</li><li>&quot;com.example.app ਲਈ ਮੇਰੀ Tester Exchange ਮੁਹਿੰਮ ਦੇਖ ਅਤੇ ਦੱਸ ਕਿ ਕੱਲ੍ਹ ਕਿੰਨੇ ਟੈਸਟਰ ਸਰਗਰਮ ਸਨ।&quot;</li><li>&quot;ਮੁਹਿੰਮ ਦੀ ਰਿਪੋਰਟ ਕੱਢ ਅਤੇ ਅਸਲੀ ਅੰਕੜਿਆਂ ਤੋਂ ਮੇਰੇ ਪ੍ਰੋਡਕਸ਼ਨ ਐਕਸੈਸ ਦੇ ਜਵਾਬਾਂ ਦਾ ਖਰੜਾ ਬਣਾ।&quot;</li></ul>
 
 <p>ਮੁੱਖ ਟੂਲ get_testers ਹੈ: ਇਹ ਐਪ ਜੋੜਦਾ ਹੈ, ਉਸਦਾ ਟੈਸਟ ਖੋਲ੍ਹਦਾ ਹੈ ਅਤੇ ਸਿਰਫ਼ ਇਨਸਾਨ ਵੱਲੋਂ ਹੋਣ ਵਾਲੇ ਕਦਮ ਵਾਪਸ ਦਿੰਦਾ ਹੈ, ਜਿਵੇਂ Play Console ਵਿੱਚ ਟੈਸਟਰਾਂ ਦਾ Google Group ਜੋੜਨਾ। ਏਜੰਟ ਤੁਹਾਡੇ ਲਈ ਭੁਗਤਾਨ ਨਹੀਂ ਕਰ ਸਕਦਾ ਜਾਂ Apply for production ਉੱਤੇ ਕਲਿੱਕ ਨਹੀਂ ਕਰ ਸਕਦਾ।</p>
+
 </section>
 
 <section id="rest">
 <h2>MCP ਨਹੀਂ? HTTP API ਵਰਤੋ</h2>
 <p>https://testerexchange.com/agents/ ਉੱਤੇ ਦਿੱਤੇ ਜਨਤਕ apikey ਹੈਡਰ ਅਤੇ {&quot;p_token&quot;:&quot;tx_YOUR_TOKEN&quot;,&quot;p_action&quot;:&quot;get_testers&quot;,&quot;p_args&quot;:{&quot;package_name&quot;:&quot;com.example.app&quot;}} ਬਾਡੀ ਨਾਲ https://vvrlxzbngxfxddywidoq.supabase.co/rest/v1/rpc/agent_call ਉੱਤੇ POST ਕਰੋ। ਸਕੀਮਾ https://testerexchange.com/openapi.json ਉੱਤੇ ਹੈ। ਹੋਰ ਟੂਲ: https://testerexchange.com/guide/ai-builders/ ।</p>
+
 
 
 

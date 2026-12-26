@@ -96,6 +96,7 @@
 <ul><li><b>An agent can:</b> add your app, open a tester campaign, apply your credits, check how many testers are active, pause or close a campaign, fetch the daily-activity report and help draft production access answers from it.</li><li><b>A human must:</b> add the testers' Google Group to the closed track in Play Console, publish the release, pay for credits (checkout always happens in a person's browser) and click Apply for production.</li><li><b>Nobody can automate:</b> the 14 days of real use. That is done by real people on their own Android phones, which is the whole point of Google's rule.</li></ul>
 
 <div class="cta pitch"><span>Recruit Android testers and follow their progress. Pay once or earn credits by testing other apps.</span><a class="btn" href="https://testerexchange.com/?lang=en&amp;testers=12#buy">Get 12 testers</a></div>
+
 </section>
 
 <section id="token">
@@ -103,6 +104,7 @@
 
 
 <ol><li>Sign in at https://testerexchange.com/api.</li><li>Create a personal token. It starts with tx_. Copy it now and store it like a password.</li><li>Tokens can be revoked at any time. A token can spend credits on campaigns, but it can't pay, withdraw money or delete your account.</li></ol>
+
 
 </section>
 
@@ -116,12 +118,14 @@
 
 
 
+
 </section>
 
 <section id="tool">
 <h2>3. The one tool to start with: get_testers</h2>
 <p>You don't need to learn the whole tool list. The main tool is <b>get_testers(package_name, name?)</b>. One call adds your app, opens its test, applies your credits and returns your progress plus the steps only a human can do, such as adding the Google Group in Play Console. Call it again any time to check progress.</p>
 <p>Other tools cover the details: my_apps, campaign_report (testers, daily activity, feedback and production-access data), add_testers, set_campaign_status (pause, resume or close; unused credits go back to your balance), share_kit and buy_credits_links, which returns checkout links for a human to pay.</p>
+
 
 
 
@@ -133,12 +137,14 @@
 <ul><li>&quot;Get 15 testers for com.example.app and tell me what I need to do in Play Console.&quot;</li><li>&quot;Check my Tester Exchange campaign for com.example.app. How many testers were active each day this week?&quot;</li><li>&quot;Pull the campaign report and draft my production access answers. Use only the real numbers.&quot;</li><li>&quot;Close the campaign for com.example.app now that production access is approved.&quot;</li></ul>
 
 <p>Ask for 15 testers rather than 12, so a dropout can't take you under Google's minimum.</p>
+
 </section>
 
 <section id="http">
 <h2>HTTP API for scripts and CI</h2>
 <p>If your tool doesn't speak MCP, use the HTTP endpoint: POST https://vvrlxzbngxfxddywidoq.supabase.co/rest/v1/rpc/agent_call. The body is JSON with p_token (your tx_ token), p_action (for example help, my_apps or start_campaign) and p_args (for example a package_name and a tester count). Send the public apikey header shown in the docs.</p>
 <p>Call the help action first: it returns every action and its arguments. The full schema is at https://testerexchange.com/openapi.json, which works with ChatGPT custom GPT actions and other OpenAPI tools.</p>
+
 
 
 
@@ -150,6 +156,7 @@
 
 
 
+
 </section>
 
 <section id="flow">
@@ -158,12 +165,14 @@
 
 <ol><li>You upload your first .aab to the closed track in Play Console.</li><li>Your agent calls get_testers for your package name and tells you to add testerexchange-testers@googlegroups.com under Google Groups on the closed track.</li><li>You add the group, save, and make sure the release is published.</li><li>If you lack credits, the agent gives you a checkout link. You pay ($19.99 for 12 testers, $29.99 for 15, $59.99 for 25) or earn credits free by testing other apps at https://testerexchange.com/earn.</li><li>Real testers install and use your app for 14 days. Your agent checks progress daily and warns you if active testers fall.</li><li>On day 15, the agent pulls the campaign report and drafts your production access answers. You review them and click Apply for production.</li></ol>
 
+
 </section>
 
 <section id="safety">
 <h2>Safety notes</h2>
 
 <ul><li>Keep tokens out of git. Put them in your client's secret store or an environment variable.</li><li>Tokens are stored only as hashes on our side and are limited to 10 per account. Revoke any token you no longer use.</li><li>Read what the agent writes in your production form before you submit. Google asks you to describe your test truthfully.</li></ul>
+
 
 
 </section>

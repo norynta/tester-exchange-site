@@ -97,6 +97,7 @@
 <ul><li><b>Tương thích thiết bị:</b> người thử nghiệm thấy &quot;your device isn't compatible&quot; và không cài được.</li><li><b>Dung lượng tải:</b> lượt tải đầu tiên lớn qua dữ liệu di động khiến người thử nghiệm nản.</li><li><b>Độ dài phiên chơi:</b> không ai chơi một màn 20 phút mỗi ngày trong hai tuần.</li><li><b>Thiếu nội dung:</b> một bản vertical slice chỉ có một màn sẽ hết thứ để làm vào ngày thứ ba.</li></ul>
 
 
+
 </section>
 
 <section id="build">
@@ -105,6 +106,7 @@
 <ul><li><b>Unity:</b> build Android App Bundle (.aab), dùng IL2CPP với ARM64 được bật (Google Play yêu cầu hỗ trợ 64-bit), và đặt mức API tối thiểu sao cho không loại bỏ nhiều điện thoại hơn mức cần thiết. Nếu build của bạn lớn, hãy dùng Play Asset Delivery thay vì một lượt tải khổng lồ.</li><li><b>Unreal Engine:</b> đóng gói cho Android dưới dạng App Bundle với arm64, kiểm tra mức SDK mục tiêu và tối thiểu trong Project Settings, và giữ lượt tải đầu tiên nhỏ bằng cách chuyển nội dung tùy chọn vào các asset pack.</li><li><b>Godot:</b> dùng Android export template với Gradle build được bật và xuất ra AAB. Đảm bảo có arm64-v8a, và thử renderer trên một điện thoại cấu hình thấp, vì một số thiết bị xử lý renderer Compatibility tốt hơn Forward+ hoặc Mobile.</li><li><b>Mọi engine:</b> nhắm đến mức API mà Google Play hiện yêu cầu cho ứng dụng mới, và ký bằng Play App Signing.</li></ul>
 
 <p>Sau khi tải lên, mở Device catalog trong Play Console để xem bản build của bạn hỗ trợ bao nhiêu thiết bị. Nếu một phần lớn bị loại trừ, hãy sửa trước khi người thử nghiệm đến.</p>
+
 </section>
 
 <section id="setup">
@@ -113,6 +115,7 @@
 
 <ol><li>Tạo hoặc mở track thử nghiệm kín: Test and release, rồi Testing, rồi Closed testing.</li><li>Thêm các quốc gia nơi người thử nghiệm của bạn sinh sống.</li><li>Thêm người thử nghiệm bằng danh sách email hoặc Google Group. Với Tester Exchange, hãy thêm testerexchange-testers@googlegroups.com.</li><li>Tải lên tệp .aab, gửi bản phát hành đi duyệt và chờ đến khi nó hiển thị Published.</li><li>Chia sẻ liên kết tham gia. Lần đầu tiên, liên kết có thể mất vài giờ mới hoạt động.</li></ol>
 <p>Nếu người thử nghiệm báo &quot;app not available&quot;, hãy xem hướng dẫn cách sửa lỗi đó. Hướng dẫn nói về sai tài khoản, quốc gia và track chưa xuất bản.</p>
+
 </section>
 
 <section id="players">
@@ -121,12 +124,14 @@
 <ul><li><b>Ngày 1 đến 3:</b> hoàn thành phần hướng dẫn và màn đầu tiên. Báo cáo bất cứ điều gì gây khó hiểu.</li><li><b>Ngày 4 đến 7:</b> chơi một phiên ngắn mỗi ngày; thử cài đặt, âm thanh, điều khiển và tạm dừng.</li><li><b>Ngày 8 đến 11:</b> thử bản build mới đã sửa lỗi; chơi lại một màn xem có cảm thấy tốt hơn không.</li><li><b>Ngày 12 đến 14:</b> chơi nội dung khó nhất hiện có và báo cáo crash, giật lag hoặc hao pin.</li></ul>
 
 <p>Nếu game của bạn có phần thưởng hằng ngày, thử thách ngắn mỗi ngày hoặc chế độ chơi nhanh, hãy hướng người thử nghiệm đến đó. Nó rất hợp với nhịp chơi hằng ngày.</p>
+
 </section>
 
 <section id="engage">
 <h2>Thể hiện mức độ tương tác</h2>
 
 <ul><li>Phát hành ít nhất một bản cập nhật trong lúc thử nghiệm, tốt nhất là hai. Sửa một lỗi crash đã được báo cáo là câu chuyện hay nhất cho biểu mẫu production.</li><li>Dùng Android vitals và pre-launch report trong Play Console để tìm crash và ANR trên thiết bị thật.</li><li>Thu thập phản hồi bằng văn bản qua một biểu mẫu đơn giản: mẫu thiết bị, họ đã làm gì, điều gì đã xảy ra.</li><li>Ghi nhật ký số người thử nghiệm hoạt động mỗi ngày, số phiên chơi, lỗi tìm được và số bản build đã phát hành.</li></ul>
+
 
 
 </section>
@@ -138,11 +143,13 @@
 
 
 
+
 </section>
 
 <section id="testers">
 <h2>Có đủ người chơi</h2>
 <p>Hãy yêu cầu 15 người thử nghiệm thay vì 12, vì một số người chơi bỏ game rất nhanh. Tester Exchange gửi người thật chơi trên điện thoại Android của chính họ và hiển thị mức sử dụng hằng ngày của từng người thử nghiệm: $19.99 cho 12, $29.99 cho 15 hoặc $59.99 cho 25, trả một lần. Bạn cũng có thể kiếm người thử nghiệm miễn phí bằng cách thử nghiệm ứng dụng và game của các nhà phát triển khác tại https://testerexchange.com/earn.</p>
+
 
 
 

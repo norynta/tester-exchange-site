@@ -96,6 +96,7 @@
 
 <ol><li>اطلب من وكيل Gemini CLI إعداد توقيع الإصدار في ملف build.gradle.kts الخاص بوحدتك (كتلة signingConfigs تتضمن storeFile وstorePassword وkeyAlias وkeyPassword، وتُطبَّق على نوع البناء release). أبقِ كلمات المرور خارج git (وثائق البناء في أندرويد: https://developer.android.com/build/building-cmdline).</li><li>شغّل ./gradlew bundleRelease في الطرفية. يبني Gradle الحزمة ويوقّعها؛ يظهر ملف .aab عادةً ضمن app/build/outputs/bundle/release/، لكن تحقق من مخرجات البناء لديك.</li><li>أنشئ مخزن مفاتيح (keystore) باستخدام keytool إذا لم يكن لديك واحد، واحتفظ بنسخة احتياطية منه. تُعرض خدمة Google Play App Signing عند رفع أول إصدار.</li></ol>
 
+
 </section>
 
 <section id="track">
@@ -104,12 +105,14 @@
 
 <ol><li>افتح «الاختبار والإصدار» &gt; «الاختبار» &gt; «الاختبار المغلق»، ثم «إنشاء مسار» (أو «إدارة المسار»).</li><li>انقر على «إنشاء إصدار جديد»، وارفع ملف .aab، وأضف اسم الإصدار وملاحظاته، ثم «حفظ كمسودة»، ثم «التالي»، ثم «بدء الطرح» (الخطوات من https://support.google.com/googleplay/android-developer/answer/9859348).</li><li>أكمل مهام إعداد التطبيق في لوحة المعلومات أولًا، وإلا سيبقى زر الإصدار معطّلًا.</li></ol>
 
+
 </section>
 
 <section id="testers">
 <h2>3. احصل على 12 مختبرًا: مجانًا أولًا ثم بالدفع</h2>
 
 <ul><li><b>الطريق المجاني:</b> افتح https://testerexchange.com/earn على هاتفك واختبر التطبيقات التي تُمنح لك. كل تطبيق تختبره يجلب مختبرًا إلى تطبيقك.</li><li><b>الطريق المدفوع:</b> ادفع مرة واحدة ويُعيَّن المختبرون تلقائيًا. الأسعار الحالية مدرجة على https://testerexchange.com/llms.txt.</li><li>اطلب 15 مختبرًا بدلًا من 12 حتى لا يتركك انسحاب مختبر واحد أقل من الحد الأدنى لدى Google.</li></ul>
+
 
 
 </section>
@@ -122,6 +125,7 @@
 
 
 
+
 </section>
 
 <section id="ask">
@@ -130,11 +134,13 @@
 <ul><li>«استخدم Tester Exchange للحصول على 15 مختبرًا للتطبيق com.example.app وأخبرني بما يجب أن أفعله في Play Console.»</li><li>«تحقق من حملتي في Tester Exchange للتطبيق com.example.app وأخبرني كم مختبرًا كان نشطًا أمس.»</li><li>«اسحب تقرير الحملة وصُغ مسودة إجاباتي لطلب الوصول إلى الإنتاج من الأرقام الحقيقية.»</li></ul>
 
 <p>الأداة الرئيسية هي get_testers: تضيف التطبيق، وتفتح اختباره، وتُرجع الخطوات التي لا يستطيع تنفيذها إلا إنسان، مثل إضافة مجموعة Google الخاصة بالمختبرين في Play Console. لا يستطيع الوكيل الدفع أو النقر على «التقدّم بطلب الوصول إلى الإنتاج» نيابةً عنك.</p>
+
 </section>
 
 <section id="rest">
 <h2>لا يوجد MCP؟ استخدم واجهة HTTP API</h2>
 <p>أرسل طلب POST إلى https://vvrlxzbngxfxddywidoq.supabase.co/rest/v1/rpc/agent_call مع ترويسة apikey العامة المدرجة على https://testerexchange.com/agents/ وبالمحتوى {&quot;p_token&quot;:&quot;tx_YOUR_TOKEN&quot;,&quot;p_action&quot;:&quot;get_testers&quot;,&quot;p_args&quot;:{&quot;package_name&quot;:&quot;com.example.app&quot;}}. المخطط على https://testerexchange.com/openapi.json. المزيد من الأدوات: https://testerexchange.com/guide/ai-builders/.</p>
+
 
 
 

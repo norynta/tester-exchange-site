@@ -96,6 +96,7 @@
 
 <ol><li>Zamolite agenta alata Cursor da postavi potpisivanje izdanja u build.gradle.kts vašeg modula (blok signingConfigs s storeFile, storePassword, keyAlias i keyPassword, postavljen na tip izgradnje release). Lozinke držite izvan gita (dokumentacija za Android build: https://developer.android.com/build/building-cmdline).</li><li>Pokrenite ./gradlew bundleRelease u terminalu. Gradle gradi i potpisuje paket; .aab se obično pojavljuje u app/build/outputs/bundle/release/, ali provjerite izlaz vlastite izgradnje.</li><li>Ako nemate keystore, izradite ga pomoću keytoola i napravite sigurnosnu kopiju. Google Play App Signing nudi se kad učitate prvo izdanje.</li></ol>
 
+
 </section>
 
 <section id="track">
@@ -104,12 +105,14 @@
 
 <ol><li>Otvorite Testiranje i izdavanje &gt; Testiranje &gt; Zatvoreno testiranje, zatim Izradi kanal (ili Upravljaj kanalom).</li><li>Kliknite Izradi novo izdanje, učitajte .aab, dodajte naziv izdanja i bilješke, Spremi kao skicu, Dalje, zatim Pokreni uvođenje (koraci s https://support.google.com/googleplay/android-developer/answer/9859348).</li><li>Prvo dovršite zadatke postavljanja aplikacije na nadzornoj ploči, inače gumb za izdanje ostaje onemogućen.</li></ol>
 
+
 </section>
 
 <section id="testers">
 <h2>3. Nabavite svojih 12 testera: prvo besplatno, zatim plaćeno</h2>
 
 <ul><li><b>Besplatni put:</b> otvorite https://testerexchange.com/earn na telefonu i testirajte dodijeljene aplikacije. Svaka aplikacija koju testirate dovodi testera vašoj.</li><li><b>Plaćeni put:</b> platite jednom i testeri se dodjeljuju automatski. Trenutne cijene navedene su na https://testerexchange.com/llms.txt.</li><li>Zatražite 15 testera umjesto 12 kako vas jedan odustali ne bi ostavio ispod Googleova minimuma.</li></ul>
+
 
 
 </section>
@@ -122,6 +125,7 @@
 
 
 
+
 </section>
 
 <section id="ask">
@@ -130,11 +134,13 @@
 <ul><li>„Upotrijebi Tester Exchange da dobiješ 15 testera za com.example.app i reci mi što moram učiniti u Play Consoleu.”</li><li>„Provjeri moju Tester Exchange kampanju za com.example.app i reci mi koliko je testera jučer bilo aktivno.”</li><li>„Povuci izvješće kampanje i napiši nacrt mojih odgovora za pristup produkciji na temelju stvarnih brojki.”</li></ul>
 
 <p>Glavni alat je get_testers: dodaje aplikaciju, otvara njezino testiranje i vraća korake koje može obaviti samo čovjek, poput dodavanja Google grupe testera u Play Consoleu. Agent ne može platiti niti kliknuti Prijavi se za produkciju umjesto vas.</p>
+
 </section>
 
 <section id="rest">
 <h2>Nemate MCP? Koristite HTTP API</h2>
 <p>POST na https://vvrlxzbngxfxddywidoq.supabase.co/rest/v1/rpc/agent_call s javnim zaglavljem apikey navedenim na https://testerexchange.com/agents/ i tijelom {&quot;p_token&quot;:&quot;tx_YOUR_TOKEN&quot;,&quot;p_action&quot;:&quot;get_testers&quot;,&quot;p_args&quot;:{&quot;package_name&quot;:&quot;com.example.app&quot;}}. Shema je na https://testerexchange.com/openapi.json. Više alata: https://testerexchange.com/guide/ai-builders/.</p>
+
 
 
 

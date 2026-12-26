@@ -96,6 +96,7 @@
 
 <ol><li>Cursor کے ایجنٹ سے کہیں کہ آپ کے ماڈیول کی build.gradle.kts میں ریلیز سائننگ ترتیب دے (storeFile، storePassword، keyAlias اور keyPassword والا signingConfigs بلاک، release build type پر لاگو)۔ پاس ورڈز کو git سے باہر رکھیں (Android کی build دستاویزات: https://developer.android.com/build/building-cmdline)۔</li><li>ٹرمینل میں ./gradlew bundleRelease چلائیں۔ Gradle بنڈل بناتا اور سائن کرتا ہے؛ .aab عموماً app/build/outputs/bundle/release/ کے تحت ظاہر ہوتا ہے، لیکن اپنے build آؤٹ پٹ کی جانچ کریں۔</li><li>اگر آپ کے پاس keystore نہیں ہے تو keytool سے بنائیں اور اس کا بیک اپ رکھیں۔ Google Play App Signing پہلی ریلیز اپ لوڈ کرتے وقت پیش کی جاتی ہے۔</li></ol>
 
+
 </section>
 
 <section id="track">
@@ -104,12 +105,14 @@
 
 <ol><li>Test and release &gt; Testing &gt; Closed testing کھولیں، پھر Create track (یا Manage track) منتخب کریں۔</li><li>Create new release پر کلک کریں، .aab اپ لوڈ کریں، ریلیز کا نام اور نوٹس شامل کریں، Save as draft، Next، پھر Start rollout (اقدامات https://support.google.com/googleplay/android-developer/answer/9859348 سے)۔</li><li>پہلے Dashboard پر ایپ سیٹ اپ کے کام مکمل کریں، ورنہ ریلیز بٹن غیر فعال رہتا ہے۔</li></ol>
 
+
 </section>
 
 <section id="testers">
 <h2>3. اپنے 12 ٹیسٹرز حاصل کریں: پہلے مفت، پھر ادائیگی سے</h2>
 
 <ul><li><b>مفت راستہ:</b> اپنے فون پر https://testerexchange.com/earn کھولیں اور جو ایپس آپ کو دی جائیں انہیں ٹیسٹ کریں۔ آپ جو بھی ایپ ٹیسٹ کرتے ہیں وہ آپ کی ایپ کے لیے ایک ٹیسٹر لاتی ہے۔</li><li><b>ادائیگی کا راستہ:</b> ایک بار ادائیگی کریں اور ٹیسٹرز خود بخود تفویض ہو جاتے ہیں۔ موجودہ قیمتیں https://testerexchange.com/llms.txt پر درج ہیں۔</li><li>12 کے بجائے 15 ٹیسٹرز مانگیں تاکہ ایک کے چھوڑ دینے سے آپ Google کی کم از کم حد سے نیچے نہ آ جائیں۔</li></ul>
+
 
 
 </section>
@@ -122,6 +125,7 @@
 
 
 
+
 </section>
 
 <section id="ask">
@@ -130,11 +134,13 @@
 <ul><li>&quot;Tester Exchange استعمال کر کے com.example.app کے لیے 15 ٹیسٹرز حاصل کرو اور بتاؤ کہ مجھے Play Console میں کیا کرنا ہے۔&quot;</li><li>&quot;com.example.app کے لیے میری Tester Exchange مہم چیک کرو اور بتاؤ کہ کل کتنے ٹیسٹرز فعال تھے۔&quot;</li><li>&quot;مہم کی رپورٹ نکالو اور اصل اعداد و شمار کی بنیاد پر میرے پروڈکشن ایکسیس کے جوابات کا مسودہ بناؤ۔&quot;</li></ul>
 
 <p>بنیادی ٹول get_testers ہے: یہ ایپ شامل کرتا ہے، اس کا ٹیسٹ کھولتا ہے اور وہ اقدامات واپس کرتا ہے جو صرف انسان کر سکتا ہے، جیسے Play Console میں ٹیسٹرز کا Google Group شامل کرنا۔ ایجنٹ آپ کی جگہ ادائیگی نہیں کر سکتا اور نہ Apply for production پر کلک کر سکتا ہے۔</p>
+
 </section>
 
 <section id="rest">
 <h2>MCP نہیں ہے؟ HTTP API استعمال کریں</h2>
 <p>https://testerexchange.com/agents/ پر درج عوامی apikey ہیڈر اور {&quot;p_token&quot;:&quot;tx_YOUR_TOKEN&quot;,&quot;p_action&quot;:&quot;get_testers&quot;,&quot;p_args&quot;:{&quot;package_name&quot;:&quot;com.example.app&quot;}} باڈی کے ساتھ https://vvrlxzbngxfxddywidoq.supabase.co/rest/v1/rpc/agent_call پر POST کریں۔ اسکیما https://testerexchange.com/openapi.json پر ہے۔ مزید ٹولز: https://testerexchange.com/guide/ai-builders/ ۔</p>
+
 
 
 

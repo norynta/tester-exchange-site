@@ -43,6 +43,7 @@
 
 
 
+
 </section>
 
 <section id="build">
@@ -51,6 +52,7 @@
 
 <ol><li>Choose a permanent applicationId (for example com.yourname.yourapp) in android/app/build.gradle.kts or build.gradle. It cannot change after your first upload.</li><li>Create an upload keystore with keytool and save the path and passwords in android/key.properties (add key.properties and *.jks to .gitignore so you never commit signing keys).</li><li>Point the release buildType to your upload signingConfig and confirm version: 1.0.0+1 in pubspec.yaml (the number after + is versionCode).</li><li>Run flutter build appbundle --release. Your signed bundle is written to build/app/outputs/bundle/release/app-release.aab.</li><li>Upload app-release.aab to Play Console under Closed testing. Opt into Play App Signing so Google manages the final store key.</li></ol>
 <pre class="prompt" tabindex="0">My project uses Flutter. Audit android/app/build.gradle (or build.gradle.kts) and pubspec.yaml for a Google Play release build. Make sure applicationId is unique and lowercase, release signing reads from android/key.properties without committing secrets, and .gitignore ignores *.jks and key.properties. Give me the exact keytool command and flutter build appbundle --release command. Do not change app features.</pre><p><button type="button" class="ghost" data-copy="My project uses Flutter. Audit android/app/build.gradle (or build.gradle.kts) and pubspec.yaml for a Google Play release build. Make sure applicationId is unique and lowercase, release signing reads from android/key.properties without committing secrets, and .gitignore ignores *.jks and key.properties. Give me the exact keytool command and flutter build appbundle --release command. Do not change app features." onclick="navigator.clipboard&&navigator.clipboard.writeText(this.dataset.copy);var t=this.textContent;this.textContent='Copied';setTimeout(()=>this.textContent=t,1500)">Copy</button></p>
+
 </section>
 
 <section id="closed">
@@ -59,6 +61,7 @@
 
 <ol><li>In Play Console, create the app and complete the required declarations (Data safety, content rating, privacy policy, target audience, and app access).</li><li>Open Test and release, then Testing, then Closed testing. Create a release and upload build/app/outputs/bundle/release/app-release.aab.</li><li>Under Testers, add an email list or a Google Group. If you use Tester Exchange, add testerexchange-testers@googlegroups.com and our testers join through the group.</li><li>Under Countries / regions, include the countries where your testers live.</li><li>Send the release for review. Once published, share the opt-in link so every tester accepts and installs from Google Play.</li><li>Keep at least 12 testers opted in for 14 days in a row. Aim for 15 so a single dropout does not reset your timeline.</li><li>When Apply for production unlocks on your Dashboard, submit your answers to the three review sections.</li></ol>
 <p>Need 12 real testers on their own Android phones? Tester Exchange matches your app with verified daily opens and replaces dropouts automatically. You can also test other developers' apps free at https://testerexchange.com/earn to earn tester credits.</p><p>Google Play can reject an update when a library in your app sends data that your Data safety form does not mention. <a href="https://norynta.com/data-safety-match/?utm_source=testerexchange&amp;utm_campaign=get-12-testers-flutter">Check your Data safety form against your AAB or APK</a>. Your files stay on your device. The check is free, the full version with the corrected form costs $19 once. It cannot promise that Google accepts the form. It is made by us.</p><div class="cta pitch"><span>Recruit Android testers and follow their progress. Pay once or earn credits by testing other apps.</span><a class="btn" href="https://testerexchange.com/?lang=en&amp;testers=12#buy">Get 12 testers</a></div>
+
 </section>
 
 <section id="mistakes">
@@ -67,6 +70,7 @@
 <ul><li>Uploading a debug-signed APK or using internal testing instead of a signed .aab on the closed testing track.</li><li>Forgetting android.permission.INTERNET in android/app/src/main/AndroidManifest.xml (Flutter adds it to debug/profile manifests, not always release).</li><li>Committing key.properties or your .jks keystore to Git.</li><li>Leaving minSdk/targetSdk below Google Play's current minimum API level.</li><li>Recruiting only 12 testers with zero buffer for uninstalls during the 14-day window.</li></ul>
 
 <p>From 1 February 2027 Google Play refuses updates that target Android 15 or higher and do not support 16 KB memory pages. One old package with a native library is enough to fail. <a href="https://norynta.com/play-16kb-fix/?utm_source=testerexchange&amp;utm_campaign=get-12-testers-flutter">Check your AAB or APK for 16 KB support</a>. The file stays on your device. The check is free, the fix plan costs $19. It is made by us.</p>
+
 </section>
 
 <section id="faq"><h2>Frequently asked questions</h2>

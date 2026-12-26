@@ -96,6 +96,7 @@
 <ul><li><b>Agent zai iya:</b> ƙara manhajarka, buɗe kamfen na testers, yin amfani da kiredit ɗinka, duba testers nawa ke aiki, dakatarwa ko rufe kamfen, ɗauko rahoton aikin yau da kullum da taimakawa wajen rubuta amsoshin production access daga gare shi.</li><li><b>Mutum dole ya yi:</b> ƙara Google Group na testers a closed track a Play Console, wallafa release, biyan kiredit (biyan kuɗi koyaushe yana faruwa a browser na mutum) da danna Apply for production.</li><li><b>Babu wanda zai iya sarrafawa:</b> kwanaki 14 na amfani na gaske. Mutane na gaske ne ke yin hakan a wayoyinsu na Android, kuma shi ne ainihin manufar dokar Google.</li></ul>
 
 
+
 </section>
 
 <section id="token">
@@ -103,6 +104,7 @@
 
 
 <ol><li>Shiga a https://testerexchange.com/api.</li><li>Ƙirƙiri token na kanka. Yana farawa da tx_. Kwafe shi yanzu ka adana shi kamar kalmar sirri.</li><li>Za a iya soke tokens a kowane lokaci. Token zai iya kashe kiredit a kan kamfen, amma ba zai iya biyan kuɗi ba, cire kuɗi ko share asusunka.</li></ol>
+
 
 </section>
 
@@ -116,12 +118,14 @@
 
 
 
+
 </section>
 
 <section id="tool">
 <h2>3. Kayan aiki ɗaya na farawa: get_testers</h2>
 <p>Ba sai ka koyi dukkan jerin kayan aiki ba. Babban kayan aikin shi ne <b>get_testers(package_name, name?)</b>. Kira ɗaya yana ƙara manhajarka, yana buɗe gwajinta, yana amfani da kiredit ɗinka kuma yana dawo da ci gabanka tare da matakan da mutum ne kaɗai zai iya yi, kamar ƙara Google Group a Play Console. Kira shi kuma a kowane lokaci don duba ci gaba.</p>
 <p>Sauran kayan aikin suna rufe cikakkun bayanai: my_apps, campaign_report (testers, aikin yau da kullum, ra'ayoyi da bayanan production-access), add_testers, set_campaign_status (dakatarwa, ci gaba ko rufewa; kiredit da ba a yi amfani da su ba suna komawa balance ɗinka), share_kit da buy_credits_links, wanda ke dawo da links na biyan kuɗi don mutum ya biya.</p>
+
 
 
 
@@ -133,12 +137,14 @@
 <ul><li>&quot;Samo mini testers 15 don com.example.app ka gaya mini abin da zan yi a Play Console.&quot;</li><li>&quot;Duba kamfen na Tester Exchange don com.example.app. Testers nawa ne suka yi aiki kowace rana a wannan makon?&quot;</li><li>&quot;Ɗauko rahoton kamfen ka rubuta amsoshin production access na. Yi amfani da ainihin lambobi kawai.&quot;</li><li>&quot;Rufe kamfen na com.example.app yanzu da aka amince da production access.&quot;</li></ul>
 
 <p>Nemi testers 15 maimakon 12, don mai tafiya ɗaya kada ya kai ka ƙasa da mafi ƙarancin Google.</p>
+
 </section>
 
 <section id="http">
 <h2>HTTP API don scripts da CI</h2>
 <p>Idan kayan aikinka ba sa magana da MCP, yi amfani da HTTP endpoint: POST https://vvrlxzbngxfxddywidoq.supabase.co/rest/v1/rpc/agent_call. Jikin saƙon JSON ne mai p_token (token ɗinka na tx_), p_action (misali help, my_apps ko start_campaign) da p_args (misali package_name da adadin testers). Aika public apikey header da aka nuna a takardun.</p>
 <p>Kira action na help da farko: yana dawo da kowane action da hujjojinsa. Cikakken schema yana a https://testerexchange.com/openapi.json, wanda ke aiki da ChatGPT custom GPT actions da sauran kayan aikin OpenAPI.</p>
+
 
 
 
@@ -150,6 +156,7 @@
 
 
 
+
 </section>
 
 <section id="flow">
@@ -158,12 +165,14 @@
 
 <ol><li>Ka ɗora .aab ɗinka na farko a closed track a Play Console.</li><li>Agent ɗinka yana kiran get_testers don package name ɗinka ya gaya maka ka ƙara testerexchange-testers@googlegroups.com a ƙarƙashin Google Groups a closed track.</li><li>Ka ƙara group ɗin, ka adana, ka tabbatar an wallafa release ɗin.</li><li>Idan ba ka da kiredit, agent ya ba ka link na biyan kuɗi. Ka biya ($19.99 don testers 12, $29.99 don 15, $59.99 don 25) ko ka samu kiredit kyauta ta gwada wasu manhajoji a https://testerexchange.com/earn.</li><li>Testers na gaske suna sauke manhajarka su yi amfani da ita na kwana 14. Agent ɗinka yana duba ci gaba kowace rana kuma yana gargaɗinka idan testers masu aiki sun ragu.</li><li>A rana ta 15, agent yana ɗauko rahoton kamfen ya rubuta amsoshin production access ɗinka. Ka duba su ka danna Apply for production.</li></ol>
 
+
 </section>
 
 <section id="safety">
 <h2>Bayanan tsaro</h2>
 
 <ul><li>Ka nisanta tokens daga git. Saka su a wurin adana sirri na client ɗinka ko environment variable.</li><li>Ana adana tokens ne kawai a matsayin hashes a gefenmu kuma an iyakance su zuwa 10 ga kowane asusu. Soke duk token da ba ka amfani da shi.</li><li>Karanta abin da agent ya rubuta a fom ɗin production kafin ka aika. Google yana neman ka bayyana gwajin da gaskiya.</li></ul>
+
 
 
 </section>

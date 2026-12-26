@@ -96,6 +96,7 @@
 
 <ol><li>Ipakiusap sa agent ng Cursor na i-configure ang release signing sa build.gradle.kts ng module mo (isang signingConfigs block na may storeFile, storePassword, keyAlias at keyPassword, itinakda sa release build type). Huwag isama ang mga password sa git (build docs ng Android: https://developer.android.com/build/building-cmdline ).</li><li>Patakbuhin ang ./gradlew bundleRelease sa terminal. Bina-build at sina-sign ng Gradle ang bundle; karaniwang lumalabas ang .aab sa app/build/outputs/bundle/release/, pero tingnan ang sarili mong build output.</li><li>Gumawa ng keystore gamit ang keytool kung wala ka pa, at i-back up ito. Iniaalok ang Google Play App Signing kapag ina-upload mo ang una mong release.</li></ol>
 
+
 </section>
 
 <section id="track">
@@ -104,12 +105,14 @@
 
 <ol><li>Buksan ang Test and release &gt; Testing &gt; Closed testing, tapos Create track (o Manage track).</li><li>I-click ang Create new release, i-upload ang .aab, maglagay ng release name at notes, Save as draft, Next, tapos Start rollout (mga hakbang mula sa https://support.google.com/googleplay/android-developer/answer/9859348 ).</li><li>Tapusin muna ang app setup tasks sa Dashboard, kung hindi ay mananatiling naka-disable ang release button.</li></ol>
 
+
 </section>
 
 <section id="testers">
 <h2>3. Kunin ang 12 testers mo: libre muna, bayad pangalawa</h2>
 
 <ul><li><b>Libreng paraan:</b> buksan ang https://testerexchange.com/earn sa phone mo at i-test ang mga app na ibibigay sa iyo. Bawat app na ite-test mo ay nagdadala ng tester sa app mo.</li><li><b>Bayad na paraan:</b> magbayad nang isang beses at awtomatikong itatalaga ang testers. Nakalista ang kasalukuyang presyo sa https://testerexchange.com/llms.txt .</li><li>Humingi ng 15 testers sa halip na 12 para hindi ka mapababa sa minimum ng Google kapag may umalis.</li></ul>
+
 
 
 </section>
@@ -122,6 +125,7 @@
 
 
 
+
 </section>
 
 <section id="ask">
@@ -130,11 +134,13 @@
 <ul><li>“Gamitin ang Tester Exchange para kumuha ng 15 testers para sa com.example.app at sabihin sa akin kung ano ang dapat kong gawin sa Play Console.”</li><li>“Tingnan ang Tester Exchange campaign ko para sa com.example.app at sabihin kung ilang testers ang aktibo kahapon.”</li><li>“Kunin ang campaign report at i-draft ang mga sagot ko para sa production access mula sa totoong numero.”</li></ul>
 
 <p>Ang pangunahing tool ay get_testers: idinaragdag nito ang app, binubuksan ang test nito at ibinabalik ang mga hakbang na tao lang ang makakagawa, tulad ng pagdaragdag ng Google Group ng testers sa Play Console. Hindi makakapagbayad o makakapag-click ng Apply for production ang agent para sa iyo.</p>
+
 </section>
 
 <section id="rest">
 <h2>Walang MCP? Gamitin ang HTTP API</h2>
 <p>Mag-POST sa https://vvrlxzbngxfxddywidoq.supabase.co/rest/v1/rpc/agent_call gamit ang pampublikong apikey header na nakalista sa https://testerexchange.com/agents/ at ang body na {&quot;p_token&quot;:&quot;tx_YOUR_TOKEN&quot;,&quot;p_action&quot;:&quot;get_testers&quot;,&quot;p_args&quot;:{&quot;package_name&quot;:&quot;com.example.app&quot;}} . Nasa https://testerexchange.com/openapi.json ang schema. Iba pang tool: https://testerexchange.com/guide/ai-builders/ .</p>
+
 
 
 

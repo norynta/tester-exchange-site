@@ -97,6 +97,7 @@
 
 
 
+
 </section>
 
 <section id="export">
@@ -104,6 +105,7 @@
 
 
 <ol><li><b>Android App Bundle (.aab) එකක් export කරන්න.</b> නව ඇප් සඳහා Google Play ට .aab එකක් අවශ්‍යයි. බොහෝ builders සහ engines වලට එය export කළ හැකියි; ඔබේ එක APK පමණක් දෙනවා නම්, App Bundle විකල්පය සඳහා එහි documentation බලන්න.</li><li><b>ඔබේ signing key එක ආරක්ෂිතව තබාගන්න.</b> App Inventor සහ Kodular වැනි builders ඔබ වෙනුවෙන් keystore එකක් සාදයි. එහි backup එකක් බාගන්න. සෑම update එකකටම ඔබට එකම key එක අවශ්‍යයි.</li><li><b>Package name එක පරිස්සමෙන් තෝරන්න.</b> ඇප් එක Google Play වෙත ගිය පසු එය කිසිදා වෙනස් කළ නොහැකියි.</li><li><b>Target API level එකට ගැළපෙන්න.</b> Google Play පිළිගන්නේ මෑත Android version එකක් target කරන builds පමණයි. Target API level නිසා upload එක ප්‍රතික්ෂේප වුණොත්, ඔබේ builder හෝ engine එක update කර නැවත export කරන්න.</li></ol>
+
 
 </section>
 
@@ -113,12 +115,14 @@
 
 <ol><li>Play Console හි <b>Test and release → Testing → Closed testing</b> විවෘත කර track එකක් සාදන්න.</li><li>Email list එකක් වෙනුවට <b>Google Group</b> එකකින් testers එකතු කරන්න: testers තනිවම group එකට එක්වන අතර, ඔබට නැවත emails paste කිරීමට සිදු නොවේ.</li><li>ඔබේ .aab එක closed track එකට upload කර, release notes එකතු කර, සමාලෝචනයට යවන්න.</li><li><b>Opt-in link</b> එක copy කරන්න. Testers group එකට එක්වී, opt-in link එක විවෘත කර, &quot;Become a tester&quot; තට්ටු කර, ඉන්පසු Google Play වෙතින් install කරයි.</li></ol>
 
+
 </section>
 
 <section id="testers">
 <h2>පියවර 3: දින 14ක් රැඳී සිටින testers 12ක් සොයාගන්න</h2>
 <p>ලැයිස්තුවක නම් දොළහක් ප්‍රමාණවත් නැහැ. Testers ඇත්තටම ඔබේ ඇප් එක භාවිත කළාද කියා Google සමාලෝචනය කරන අතර, දින 14 ගණන් වන්නේ අවම වශයෙන් testers 12ක් opt-in වී සිටින තාක් පමණයි. කෙනෙක් දෙන්නෙක් ඉවත් වුවත් ගණන් කිරීම නතර නොවීමට 14 හෝ 15 දෙනෙක් බඳවාගන්න.</p>
 <ul><li>Android දුරකථන ඇති <b>මිතුරන් සහ පවුලේ අය</b>: නොමිලේ, නමුත් ඔවුන් බොහෝ විට දින කිහිපයකට පසු ඇප් එක විවෘත කිරීම නවත්වනවා.</li><li><b>Builder ප්‍රජාවන් සහ forums:</b> අනෙක් builders නීතිය තේරුම් ගන්නා අතර, බොහෝ දෙනා tests swap කරනවා.</li><li><b>Test exchange එකක්:</b> Tester Exchange හි ඔබ ඔබේ දුරකථනයේ browser එකේ වෙනත් developersලාගේ ඇප් විවෘත කරයි, දිනකට විනාඩියක් පමණ, ඔබ ටෙස්ට් කරන සෑම දිනයක්ම ඔබේම ඇප් එකට testers ලබාගැනීමට ක්‍රෙඩිට් උපයා දෙයි.</li></ul>
+
 
 
 </section>
@@ -129,11 +133,13 @@
 <ul><li>ඇප් එක විවෘත කිරීමට හේතුවක් ලැබෙන ලෙස testersලාට දිනකට එක් කුඩා කාර්යයක් දෙන්න.</li><li>දින 7 පමණ වන විට නිවැරදි කිරීම් සහිත නව build එකක් upload කර වෙනස් වූ දේ කියන්න. Builders මෙය ඉක්මන් කරයි: export කරන්න, එකම closed track එකට upload කරන්න, හරි.</li><li>ලිඛිත feedback ඉල්ලා, හැකි දේ නිවැරදි කරන්න. එය production ප්‍රශ්නවලට සැබෑ පිළිතුරුද ලබාදෙයි.</li></ul>
 
 
+
 </section>
 
 <section id="production">
 <h2>පියවර 5: production සඳහා අයදුම් කරන්න</h2>
 <p>දින 14කට පසු, Play Console dashboard එකේ production access සඳහා අයදුම් කරන්න. ඔබ testers බඳවාගත් ආකාරය, ඔවුන් ඇප් එක භාවිත කළ ආකාරය සහ ඔවුන්ගේ feedback අනුව ඔබ වෙනස් කළ දේ Google අහනවා. ඔබේ ටෙස්ට් එකේ සැබෑ සංඛ්‍යා සමඟ පිළිතුරු දෙන්න. Google සාමාන්‍යයෙන් සතියක් පමණ ඇතුළත පිළිතුරු දෙයි.</p>
+
 
 
 

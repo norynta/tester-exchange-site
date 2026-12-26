@@ -96,6 +96,7 @@
 <ul><li><b>En agent kan:</b> lägga till din app, öppna en testarkampanj, använda dina krediter, kontrollera hur många testare som är aktiva, pausa eller avsluta en kampanj, hämta rapporten över daglig aktivitet och hjälpa till att skriva utkast till svar för produktionsåtkomst utifrån den.</li><li><b>En människa måste:</b> lägga till testarnas Google Group i det slutna spåret i Play Console, publicera utgåvan, betala för krediter (betalningen sker alltid i en persons webbläsare) och klicka på Ansök om produktion.</li><li><b>Ingen kan automatisera:</b> de 14 dagarnas riktiga användning. Den görs av riktiga människor på sina egna Android-telefoner, vilket är hela poängen med Googles regel.</li></ul>
 
 
+
 </section>
 
 <section id="token">
@@ -103,6 +104,7 @@
 
 
 <ol><li>Logga in på https://testerexchange.com/api.</li><li>Skapa en personlig token. Den börjar med tx_. Kopiera den nu och förvara den som ett lösenord.</li><li>Tokens kan återkallas när som helst. En token kan använda krediter i kampanjer, men den kan inte betala, ta ut pengar eller radera ditt konto.</li></ol>
+
 
 </section>
 
@@ -116,12 +118,14 @@
 
 
 
+
 </section>
 
 <section id="tool">
 <h2>3. Verktyget att börja med: get_testers</h2>
 <p>Du behöver inte lära dig hela verktygslistan. Huvudverktyget är <b>get_testers(package_name, name?)</b>. Ett enda anrop lägger till din app, öppnar dess test, använder dina krediter och returnerar dina framsteg samt de steg som bara en människa kan ta, till exempel att lägga till Google Group i Play Console. Anropa det igen när som helst för att se hur det går.</p>
 <p>Andra verktyg täcker detaljerna: my_apps, campaign_report (testare, daglig aktivitet, feedback och data för produktionsåtkomst), add_testers, set_campaign_status (pausa, återuppta eller avsluta; oanvända krediter går tillbaka till ditt saldo), share_kit och buy_credits_links, som returnerar betallänkar som en människa betalar via.</p>
+
 
 
 
@@ -133,12 +137,14 @@
 <ul><li>”Skaffa 15 testare till com.example.app och berätta vad jag behöver göra i Play Console.”</li><li>”Kontrollera min Tester Exchange-kampanj för com.example.app. Hur många testare var aktiva varje dag den här veckan?”</li><li>”Hämta kampanjrapporten och skriv utkast till mina svar för produktionsåtkomst. Använd bara de riktiga siffrorna.”</li><li>”Avsluta kampanjen för com.example.app nu när produktionsåtkomsten är godkänd.”</li></ul>
 
 <p>Be om 15 testare i stället för 12, så att ett avhopp inte tar dig under Googles minimum.</p>
+
 </section>
 
 <section id="http">
 <h2>HTTP-API för skript och CI</h2>
 <p>Om ditt verktyg inte pratar MCP, använd HTTP-ändpunkten: POST https://vvrlxzbngxfxddywidoq.supabase.co/rest/v1/rpc/agent_call. Bodyn är JSON med p_token (din tx_-token), p_action (till exempel help, my_apps eller start_campaign) och p_args (till exempel en package_name och ett antal testare). Skicka den publika apikey-headern som visas i dokumentationen.</p>
 <p>Anropa åtgärden help först: den returnerar alla åtgärder och deras argument. Hela schemat finns på https://testerexchange.com/openapi.json, som fungerar med åtgärder i anpassade ChatGPT-GPT:er och andra OpenAPI-verktyg.</p>
+
 
 
 
@@ -150,6 +156,7 @@
 
 
 
+
 </section>
 
 <section id="flow">
@@ -158,12 +165,14 @@
 
 <ol><li>Du laddar upp din första .aab till det slutna spåret i Play Console.</li><li>Din agent anropar get_testers med ditt paketnamn och säger åt dig att lägga till testerexchange-testers@googlegroups.com under Google Groups i det slutna spåret.</li><li>Du lägger till gruppen, sparar och ser till att utgåvan är publicerad.</li><li>Om du saknar krediter ger agenten dig en betallänk. Du betalar (19,99 USD för 12 testare, 29,99 USD för 15, 59,99 USD för 25) eller tjänar krediter gratis genom att testa andra appar på https://testerexchange.com/earn.</li><li>Riktiga testare installerar och använder din app i 14 dagar. Din agent kontrollerar framstegen varje dag och varnar dig om antalet aktiva testare sjunker.</li><li>Dag 15 hämtar agenten kampanjrapporten och skriver utkast till dina svar för produktionsåtkomst. Du granskar dem och klickar på Ansök om produktion.</li></ol>
 
+
 </section>
 
 <section id="safety">
 <h2>Säkerhetsanmärkningar</h2>
 
 <ul><li>Håll tokens utanför git. Lägg dem i din klients hemlighetslager eller i en miljövariabel.</li><li>Tokens lagras bara som hashar hos oss och är begränsade till 10 per konto. Återkalla varje token du inte längre använder.</li><li>Läs vad agenten skriver i ditt produktionsformulär innan du skickar in det. Google ber dig beskriva ditt test sanningsenligt.</li></ul>
+
 
 
 </section>

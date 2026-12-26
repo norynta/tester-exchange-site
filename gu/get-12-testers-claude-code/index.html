@@ -96,6 +96,7 @@
 
 <ol><li>Claude Code ના એજન્ટને તમારા મોડ્યુલની build.gradle.kts માં રિલીઝ સાઇનિંગ ગોઠવવા કહો (storeFile, storePassword, keyAlias અને keyPassword સાથેનો signingConfigs બ્લોક, release build type પર લાગુ). પાસવર્ડ્સ git થી બહાર રાખો (Android ના build ડૉક્સ: https://developer.android.com/build/building-cmdline).</li><li>ટર્મિનલમાં ./gradlew bundleRelease ચલાવો. Gradle બંડલ બનાવે છે અને સાઇન કરે છે; .aab સામાન્ય રીતે app/build/outputs/bundle/release/ હેઠળ દેખાય છે, પણ તમારા પોતાના build આઉટપુટને તપાસો.</li><li>જો તમારી પાસે keystore ન હોય તો keytool વડે બનાવો અને તેનો બેકઅપ રાખો. તમે પહેલી રિલીઝ અપલોડ કરો ત્યારે Google Play App Signing ઓફર થાય છે.</li></ol>
 
+
 </section>
 
 <section id="track">
@@ -104,12 +105,14 @@
 
 <ol><li>Test and release &gt; Testing &gt; Closed testing ખોલો, પછી Create track (અથવા Manage track) પસંદ કરો.</li><li>Create new release પર ક્લિક કરો, .aab અપલોડ કરો, રિલીઝનું નામ અને નોંધો ઉમેરો, Save as draft, Next, પછી Start rollout (પગલાં https://support.google.com/googleplay/android-developer/answer/9859348 પરથી).</li><li>પહેલા Dashboard પરના એપ સેટઅપ કાર્યો પૂરાં કરો, નહિતર રિલીઝ બટન નિષ્ક્રિય રહે છે.</li></ol>
 
+
 </section>
 
 <section id="testers">
 <h2>3. તમારા 12 ટેસ્ટર્સ મેળવો: પહેલા મફત, પછી ચૂકવણી સાથે</h2>
 
 <ul><li><b>મફત રસ્તો:</b> તમારા ફોન પર https://testerexchange.com/earn ખોલો અને તમને અપાયેલી એપ્સ ટેસ્ટ કરો. તમે ટેસ્ટ કરેલી દરેક એપ તમારી એપ માટે એક ટેસ્ટર લાવે છે.</li><li><b>ચૂકવણીનો રસ્તો:</b> એકવાર ચૂકવણી કરો અને ટેસ્ટર્સ આપમેળે સોંપાય છે. હાલની કિંમતો https://testerexchange.com/llms.txt પર આપેલી છે.</li><li>12 ને બદલે 15 ટેસ્ટર્સ માંગો, જેથી એક જણ છોડી દે તો પણ તમે Google ના લઘુત્તમથી નીચે ન રહો.</li></ul>
+
 
 
 </section>
@@ -122,6 +125,7 @@
 
 
 
+
 </section>
 
 <section id="ask">
@@ -130,11 +134,13 @@
 <ul><li>&quot;com.example.app માટે 15 ટેસ્ટર્સ મેળવવા Tester Exchange વાપર અને Play Console માં મારે શું કરવું પડશે તે કહે.&quot;</li><li>&quot;com.example.app માટે મારું Tester Exchange કેમ્પેઇન તપાસ અને ગઈકાલે કેટલા ટેસ્ટર્સ સક્રિય હતા તે કહે.&quot;</li><li>&quot;કેમ્પેઇન રિપોર્ટ કાઢ અને અસલી આંકડાઓના આધારે મારા પ્રોડક્શન એક્સેસના જવાબોનો ડ્રાફ્ટ બનાવ.&quot;</li></ul>
 
 <p>મુખ્ય ટૂલ get_testers છે: તે એપ ઉમેરે છે, તેનો ટેસ્ટ ખોલે છે અને ફક્ત માણસ જ કરી શકે તેવાં પગલાં પરત આપે છે, જેમ કે Play Console માં ટેસ્ટર્સનું Google Group ઉમેરવું. એજન્ટ તમારા વતી ચૂકવણી કરી શકતો નથી કે Apply for production પર ક્લિક કરી શકતો નથી.</p>
+
 </section>
 
 <section id="rest">
 <h2>MCP નથી? HTTP API વાપરો</h2>
 <p>https://testerexchange.com/agents/ પર આપેલ જાહેર apikey હેડર સાથે અને {&quot;p_token&quot;:&quot;tx_YOUR_TOKEN&quot;,&quot;p_action&quot;:&quot;get_testers&quot;,&quot;p_args&quot;:{&quot;package_name&quot;:&quot;com.example.app&quot;}} બોડી સાથે https://vvrlxzbngxfxddywidoq.supabase.co/rest/v1/rpc/agent_call પર POST કરો. સ્કીમા https://testerexchange.com/openapi.json પર છે. વધુ ટૂલ્સ: https://testerexchange.com/guide/ai-builders/.</p>
+
 
 
 

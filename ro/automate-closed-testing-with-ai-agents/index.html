@@ -96,6 +96,7 @@
 <ul><li><b>Un agent poate:</b> să îți adauge aplicația, să deschidă o campanie de testeri, să aplice creditele, să verifice câți testeri sunt activi, să pună pe pauză sau să închidă o campanie, să ia raportul de activitate zilnică și să te ajute să redactezi răspunsurile pentru accesul la producție pe baza lui.</li><li><b>Un om trebuie:</b> să adauge Google Group-ul testerilor în canalul de testare închisă din Play Console, să publice versiunea, să plătească creditele (plata se face mereu în browserul unei persoane) și să apese pe Solicită acces la producție.</li><li><b>Nimeni nu poate automatiza:</b> cele 14 zile de utilizare reală. Ele sunt făcute de oameni reali, pe propriile telefoane Android, iar asta este chiar rostul regulii Google.</li></ul>
 
 
+
 </section>
 
 <section id="token">
@@ -103,6 +104,7 @@
 
 
 <ol><li>Conectează-te la https://testerexchange.com/api.</li><li>Creează un token personal. Începe cu tx_. Copiază-l acum și păstrează-l ca pe o parolă.</li><li>Tokenurile pot fi revocate oricând. Un token poate cheltui credite pe campanii, dar nu poate plăti, retrage bani sau șterge contul tău.</li></ol>
+
 
 </section>
 
@@ -116,12 +118,14 @@
 
 
 
+
 </section>
 
 <section id="tool">
 <h2>3. Unealta cu care începi: get_testers</h2>
 <p>Nu trebuie să înveți toată lista de unelte. Unealta principală este <b>get_testers(package_name, name?)</b>. Un singur apel îți adaugă aplicația, îi deschide testul, aplică creditele și returnează progresul plus pașii pe care îi poate face doar un om, cum ar fi adăugarea Google Group-ului în Play Console. Apeleaz-o din nou oricând pentru a verifica progresul.</p>
 <p>Alte unelte acoperă detaliile: my_apps, campaign_report (testeri, activitate zilnică, feedback și date pentru accesul la producție), add_testers, set_campaign_status (pauză, reluare sau închidere; creditele nefolosite revin în sold), share_kit și buy_credits_links, care returnează linkuri de plată pe care le deschide un om.</p>
+
 
 
 
@@ -133,12 +137,14 @@
 <ul><li>„Obține 15 testeri pentru com.example.app și spune-mi ce trebuie să fac în Play Console.”</li><li>„Verifică campania mea Tester Exchange pentru com.example.app. Câți testeri au fost activi în fiecare zi săptămâna aceasta?”</li><li>„Ia raportul campaniei și redactează-mi răspunsurile pentru accesul la producție. Folosește doar cifrele reale.”</li><li>„Închide campania pentru com.example.app acum că accesul la producție a fost aprobat.”</li></ul>
 
 <p>Cere 15 testeri, nu 12, ca o renunțare să nu te coboare sub minimul Google.</p>
+
 </section>
 
 <section id="http">
 <h2>API HTTP pentru scripturi și CI</h2>
 <p>Dacă unealta ta nu vorbește MCP, folosește endpointul HTTP: POST https://vvrlxzbngxfxddywidoq.supabase.co/rest/v1/rpc/agent_call. Corpul este JSON cu p_token (tokenul tău tx_), p_action (de exemplu help, my_apps sau start_campaign) și p_args (de exemplu un package_name și un număr de testeri). Trimite antetul public apikey afișat în documentație.</p>
 <p>Apelează mai întâi acțiunea help: returnează toate acțiunile și argumentele lor. Schema completă se află la https://testerexchange.com/openapi.json și funcționează cu acțiunile custom GPT din ChatGPT și cu alte unelte OpenAPI.</p>
+
 
 
 
@@ -150,6 +156,7 @@
 
 
 
+
 </section>
 
 <section id="flow">
@@ -158,12 +165,14 @@
 
 <ol><li>Încarci primul .aab în canalul de testare închisă din Play Console.</li><li>Agentul tău apelează get_testers pentru numele pachetului tău și îți spune să adaugi testerexchange-testers@googlegroups.com la Google Groups în canalul de testare închisă.</li><li>Adaugi grupul, salvezi și te asiguri că versiunea este publicată.</li><li>Dacă nu ai credite, agentul îți dă un link de plată. Plătești (19,99 USD pentru 12 testeri, 29,99 USD pentru 15, 59,99 USD pentru 25) sau câștigi credite gratuit testând alte aplicații la https://testerexchange.com/earn.</li><li>Testeri reali îți instalează și folosesc aplicația 14 zile. Agentul verifică zilnic progresul și te avertizează dacă numărul de testeri activi scade.</li><li>În ziua 15, agentul extrage raportul campaniei și redactează răspunsurile pentru accesul la producție. Le verifici și apeși pe Solicită acces la producție.</li></ol>
 
+
 </section>
 
 <section id="safety">
 <h2>Note de siguranță</h2>
 
 <ul><li>Ține tokenurile departe de git. Pune-le în depozitul de secrete al clientului sau într-o variabilă de mediu.</li><li>Tokenurile sunt stocate la noi doar ca hash-uri și sunt limitate la 10 per cont. Revocă orice token pe care nu îl mai folosești.</li><li>Citește ce scrie agentul în formularul tău de producție înainte să îl trimiți. Google îți cere să descrii testul sincer.</li></ul>
+
 
 
 </section>

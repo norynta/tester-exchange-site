@@ -96,6 +96,7 @@
 <ul><li><b>Agen bisa:</b> menambahkan aplikasi Anda, membuka kampanye tester, menerapkan kredit Anda, memeriksa berapa tester yang aktif, menjeda atau menutup kampanye, mengambil laporan aktivitas harian, dan membantu menyusun draf jawaban akses produksi dari laporan tersebut.</li><li><b>Manusia harus:</b> menambahkan Google Group tester ke track uji tertutup di Play Console, mempublikasikan rilis, membayar kredit (checkout selalu dilakukan di browser seseorang), dan mengklik Apply for production.</li><li><b>Tidak ada yang bisa mengotomatiskan:</b> 14 hari penggunaan nyata. Itu dilakukan oleh orang sungguhan di ponsel Android mereka sendiri, dan itulah inti aturan Google.</li></ul>
 
 
+
 </section>
 
 <section id="token">
@@ -103,6 +104,7 @@
 
 
 <ol><li>Masuk di https://testerexchange.com/api.</li><li>Buat token pribadi. Token diawali dengan tx_. Salin sekarang dan simpan seperti kata sandi.</li><li>Token bisa dicabut kapan saja. Token bisa dipakai untuk membelanjakan kredit pada kampanye, tetapi tidak bisa membayar, menarik uang, atau menghapus akun Anda.</li></ol>
+
 
 </section>
 
@@ -116,12 +118,14 @@
 
 
 
+
 </section>
 
 <section id="tool">
 <h2>3. Satu alat untuk memulai: get_testers</h2>
 <p>Anda tidak perlu mempelajari seluruh daftar alat. Alat utamanya adalah <b>get_testers(package_name, name?)</b>. Satu panggilan menambahkan aplikasi Anda, membuka pengujiannya, menerapkan kredit Anda, dan mengembalikan progres beserta langkah yang hanya bisa dilakukan manusia, seperti menambahkan Google Group di Play Console. Panggil lagi kapan saja untuk memeriksa progres.</p>
 <p>Alat lain mencakup detailnya: my_apps, campaign_report (tester, aktivitas harian, umpan balik, dan data akses produksi), add_testers, set_campaign_status (jeda, lanjutkan, atau tutup; kredit yang tidak terpakai kembali ke saldo Anda), share_kit, dan buy_credits_links, yang mengembalikan tautan checkout untuk dibayar oleh manusia.</p>
+
 
 
 
@@ -133,12 +137,14 @@
 <ul><li>&quot;Get 15 testers for com.example.app and tell me what I need to do in Play Console.&quot;</li><li>&quot;Check my Tester Exchange campaign for com.example.app. How many testers were active each day this week?&quot;</li><li>&quot;Pull the campaign report and draft my production access answers. Use only the real numbers.&quot;</li><li>&quot;Close the campaign for com.example.app now that production access is approved.&quot;</li></ul>
 
 <p>Minta 15 tester, bukan 12, agar satu tester yang berhenti tidak membuat Anda di bawah batas minimum Google.</p>
+
 </section>
 
 <section id="http">
 <h2>API HTTP untuk skrip dan CI</h2>
 <p>Jika alat Anda tidak mendukung MCP, gunakan endpoint HTTP: POST https://vvrlxzbngxfxddywidoq.supabase.co/rest/v1/rpc/agent_call. Isinya JSON dengan p_token (token tx_ Anda), p_action (misalnya help, my_apps, atau start_campaign), dan p_args (misalnya package_name dan jumlah tester). Kirim header apikey publik yang tercantum di dokumentasi.</p>
 <p>Panggil action help terlebih dahulu: ia mengembalikan semua action beserta argumennya. Skema lengkapnya ada di https://testerexchange.com/openapi.json, yang bisa dipakai dengan action GPT kustom ChatGPT dan alat OpenAPI lainnya.</p>
+
 
 
 
@@ -150,6 +156,7 @@
 
 
 
+
 </section>
 
 <section id="flow">
@@ -158,12 +165,14 @@
 
 <ol><li>Anda mengunggah .aab pertama ke track uji tertutup di Play Console.</li><li>Agen Anda memanggil get_testers untuk nama paket Anda dan memberi tahu Anda untuk menambahkan testerexchange-testers@googlegroups.com di Google Groups pada track uji tertutup.</li><li>Anda menambahkan grup, menyimpan, dan memastikan rilis sudah dipublikasikan.</li><li>Jika kredit Anda kurang, agen memberi Anda tautan checkout. Anda membayar ($19.99 untuk 12 tester, $29.99 untuk 15, $59.99 untuk 25) atau mendapatkan kredit gratis dengan menguji aplikasi lain di https://testerexchange.com/earn.</li><li>Tester sungguhan menginstal dan memakai aplikasi Anda selama 14 hari. Agen Anda memeriksa progres setiap hari dan memperingatkan Anda jika jumlah tester aktif turun.</li><li>Pada hari ke-15, agen mengambil laporan kampanye dan menyusun draf jawaban akses produksi Anda. Anda memeriksanya lalu mengklik Apply for production.</li></ol>
 
+
 </section>
 
 <section id="safety">
 <h2>Catatan keamanan</h2>
 
 <ul><li>Jauhkan token dari git. Simpan di penyimpanan rahasia klien Anda atau di variabel lingkungan.</li><li>Di sisi kami, token hanya disimpan dalam bentuk hash dan dibatasi 10 per akun. Cabut token yang tidak lagi Anda pakai.</li><li>Baca apa yang ditulis agen di formulir produksi Anda sebelum mengirim. Google meminta Anda menjelaskan pengujian Anda dengan jujur.</li></ul>
+
 
 
 </section>

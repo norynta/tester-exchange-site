@@ -96,6 +96,7 @@
 
 <ol><li>ให้เอเจนต์ของ Windsurf ตั้งค่าการเซ็นชื่อรุ่น release ใน build.gradle.kts ของโมดูล (บล็อก signingConfigs ที่มี storeFile, storePassword, keyAlias และ keyPassword กำหนดให้กับ build type แบบ release) อย่าเก็บรหัสผ่านไว้ใน git (เอกสารการ build ของ Android: https://developer.android.com/build/building-cmdline)</li><li>รัน ./gradlew bundleRelease ในเทอร์มินัล Gradle จะ build และเซ็นบันเดิลให้ ไฟล์ .aab มักอยู่ใต้ app/build/outputs/bundle/release/ แต่ควรตรวจผลลัพธ์การ build ของคุณเอง</li><li>สร้าง keystore ด้วย keytool หากยังไม่มี และสำรองข้อมูลไว้ Google Play App Signing จะถูกเสนอให้เมื่อคุณอัปโหลดรุ่นแรก</li></ol>
 
+
 </section>
 
 <section id="track">
@@ -104,12 +105,14 @@
 
 <ol><li>เปิด Test and release &gt; Testing &gt; Closed testing แล้วเลือก Create track (หรือ Manage track)</li><li>คลิก Create new release อัปโหลดไฟล์ .aab ใส่ชื่อรุ่นและบันทึกประจำรุ่น แล้ว Save as draft, Next และ Start rollout (ขั้นตอนจาก https://support.google.com/googleplay/android-developer/answer/9859348)</li><li>ทำงานตั้งค่าแอปบน Dashboard ให้เสร็จก่อน ไม่เช่นนั้นปุ่มเผยแพร่รุ่นจะยังกดไม่ได้</li></ol>
 
+
 </section>
 
 <section id="testers">
 <h2>3. รับเทสเตอร์ 12 คน: ฟรีก่อน จ่ายเงินทีหลัง</h2>
 
 <ul><li><b>ทางฟรี:</b> เปิด https://testerexchange.com/earn บนโทรศัพท์แล้วทดสอบแอปที่ได้รับมอบหมาย ทุกแอปที่คุณทดสอบจะนำเทสเตอร์หนึ่งคนมาให้แอปของคุณ</li><li><b>ทางจ่ายเงิน:</b> จ่ายครั้งเดียวแล้วระบบจะกำหนดเทสเตอร์ให้อัตโนมัติ ราคาปัจจุบันอยู่ที่ https://testerexchange.com/llms.txt</li><li>ขอเทสเตอร์ 15 คนแทนที่จะเป็น 12 คน เพื่อไม่ให้มีคนหลุดแล้วทำให้คุณต่ำกว่าขั้นต่ำของ Google</li></ul>
+
 
 
 </section>
@@ -122,6 +125,7 @@
 
 
 
+
 </section>
 
 <section id="ask">
@@ -130,11 +134,13 @@
 <ul><li>“ใช้ Tester Exchange รับเทสเตอร์ 15 คนให้ com.example.app และบอกฉันว่าต้องทำอะไรใน Play Console”</li><li>“ตรวจแคมเปญ Tester Exchange ของฉันสำหรับ com.example.app และบอกว่าเมื่อวานมีเทสเตอร์ที่ใช้งานอยู่กี่คน”</li><li>“ดึงรายงานแคมเปญ แล้วร่างคำตอบสำหรับการขอสิทธิ์เข้าถึง production จากตัวเลขจริง”</li></ul>
 
 <p>เครื่องมือหลักคือ get_testers: มันเพิ่มแอป เปิดการทดสอบ และส่งคืนขั้นตอนที่มีแต่คนเท่านั้นที่ทำได้ เช่น การเพิ่ม Google Group ของเทสเตอร์ใน Play Console เอเจนต์ไม่สามารถจ่ายเงินหรือกด Apply for production แทนคุณได้</p>
+
 </section>
 
 <section id="rest">
 <h2>ไม่ใช้ MCP? ใช้ HTTP API</h2>
 <p>ส่ง POST ไปที่ https://vvrlxzbngxfxddywidoq.supabase.co/rest/v1/rpc/agent_call พร้อมส่วนหัว apikey สาธารณะที่ระบุไว้ที่ https://testerexchange.com/agents/ และเนื้อหา {&quot;p_token&quot;:&quot;tx_YOUR_TOKEN&quot;,&quot;p_action&quot;:&quot;get_testers&quot;,&quot;p_args&quot;:{&quot;package_name&quot;:&quot;com.example.app&quot;}} สคีมาอยู่ที่ https://testerexchange.com/openapi.json เครื่องมืออื่น ๆ: https://testerexchange.com/guide/ai-builders/</p>
+
 
 
 

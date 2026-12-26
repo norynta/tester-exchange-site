@@ -96,6 +96,7 @@
 <ul><li><b>agent ทำได้:</b> เพิ่มแอปของคุณ เปิดแคมเปญหาผู้ทดสอบ ใช้เครดิตของคุณ ตรวจว่ามีผู้ทดสอบที่ใช้งานอยู่กี่คน หยุดหรือปิดแคมเปญ ดึงรายงานการใช้งานรายวัน และช่วยร่างคำตอบสำหรับขอสิทธิ์ Production จากรายงานนั้น</li><li><b>คนต้องทำเอง:</b> เพิ่ม Google Group ของผู้ทดสอบเข้าแทร็กการทดสอบแบบปิดใน Play Console, เผยแพร่รุ่น, จ่ายเงินซื้อเครดิต (การชำระเงินเกิดในเบราว์เซอร์ของคนเสมอ) และกดขอสิทธิ์ Production</li><li><b>ไม่มีใครทำอัตโนมัติได้:</b> การใช้งานจริง 14 วัน ซึ่งทำโดยคนจริงบนโทรศัพท์ Android ของตัวเอง และนั่นคือเจตนารมณ์ของกฎของ Google</li></ul>
 
 
+
 </section>
 
 <section id="token">
@@ -103,6 +104,7 @@
 
 
 <ol><li>ลงชื่อเข้าใช้ที่ https://testerexchange.com/api</li><li>สร้างโทเค็นส่วนตัว โทเค็นจะขึ้นต้นด้วย tx_ คัดลอกไว้ทันทีและเก็บเหมือนรหัสผ่าน</li><li>เพิกถอนโทเค็นได้ทุกเมื่อ โทเค็นใช้เครดิตกับแคมเปญได้ แต่ชำระเงิน ถอนเงิน หรือลบบัญชีของคุณไม่ได้</li></ol>
+
 
 </section>
 
@@ -116,12 +118,14 @@
 
 
 
+
 </section>
 
 <section id="tool">
 <h2>3. เครื่องมือเดียวที่ควรเริ่มด้วย: get_testers</h2>
 <p>คุณไม่ต้องเรียนรู้รายการเครื่องมือทั้งหมด เครื่องมือหลักคือ <b>get_testers(package_name, name?)</b> เรียกครั้งเดียวก็เพิ่มแอปของคุณ เปิดการทดสอบ ใช้เครดิตของคุณ และส่งคืนความคืบหน้าพร้อมขั้นตอนที่มีแต่คนทำได้ เช่น การเพิ่ม Google Group ใน Play Console เรียกซ้ำเมื่อไรก็ได้เพื่อตรวจความคืบหน้า</p>
 <p>เครื่องมืออื่นครอบคลุมรายละเอียด ได้แก่ my_apps, campaign_report (ผู้ทดสอบ การใช้งานรายวัน ฟีดแบ็ก และข้อมูลสำหรับขอสิทธิ์ Production), add_testers, set_campaign_status (หยุด ทำต่อ หรือปิด เครดิตที่ไม่ได้ใช้จะกลับเข้ายอดคงเหลือ), share_kit และ buy_credits_links ซึ่งส่งลิงก์ชำระเงินให้คนเป็นผู้จ่าย</p>
+
 
 
 
@@ -133,12 +137,14 @@
 <ul><li>&quot;Get 15 testers for com.example.app and tell me what I need to do in Play Console.&quot;</li><li>&quot;Check my Tester Exchange campaign for com.example.app. How many testers were active each day this week?&quot;</li><li>&quot;Pull the campaign report and draft my production access answers. Use only the real numbers.&quot;</li><li>&quot;Close the campaign for com.example.app now that production access is approved.&quot;</li></ul>
 
 <p>ขอผู้ทดสอบ 15 คนแทนที่จะเป็น 12 คน เพื่อไม่ให้คนที่ออกไปทำให้คุณต่ำกว่าขั้นต่ำของ Google</p>
+
 </section>
 
 <section id="http">
 <h2>HTTP API สำหรับสคริปต์และ CI</h2>
 <p>ถ้าเครื่องมือของคุณไม่รองรับ MCP ให้ใช้ HTTP endpoint: POST https://vvrlxzbngxfxddywidoq.supabase.co/rest/v1/rpc/agent_call เนื้อหาเป็น JSON ที่มี p_token (โทเค็น tx_ ของคุณ), p_action (เช่น help, my_apps หรือ start_campaign) และ p_args (เช่น package_name และจำนวนผู้ทดสอบ) ส่ง header apikey สาธารณะตามที่แสดงในเอกสาร</p>
 <p>เรียก action ชื่อ help ก่อน มันจะส่งคืน action ทั้งหมดพร้อมอาร์กิวเมนต์ สคีมาฉบับเต็มอยู่ที่ https://testerexchange.com/openapi.json ใช้ได้กับ action ของ custom GPT บน ChatGPT และเครื่องมือ OpenAPI อื่น ๆ</p>
+
 
 
 
@@ -150,6 +156,7 @@
 
 
 
+
 </section>
 
 <section id="flow">
@@ -158,12 +165,14 @@
 
 <ol><li>คุณอัปโหลดไฟล์ .aab แรกไปยังแทร็กการทดสอบแบบปิดใน Play Console</li><li>agent ของคุณเรียก get_testers ด้วย package name ของคุณ แล้วบอกให้คุณเพิ่ม testerexchange-testers@googlegroups.com ในส่วน Google Groups ของแทร็กการทดสอบแบบปิด</li><li>คุณเพิ่มกลุ่ม บันทึก และตรวจว่าเผยแพร่รุ่นแล้ว</li><li>ถ้าเครดิตไม่พอ agent จะส่งลิงก์ชำระเงินให้ คุณจ่าย ($19.99 สำหรับ 12 คน, $29.99 สำหรับ 15 คน, $59.99 สำหรับ 25 คน) หรือหาเครดิตฟรีด้วยการทดสอบแอปอื่นที่ https://testerexchange.com/earn</li><li>ผู้ทดสอบตัวจริงติดตั้งและใช้แอปของคุณเป็นเวลา 14 วัน agent ของคุณตรวจความคืบหน้าทุกวันและเตือนคุณถ้าผู้ทดสอบที่ใช้งานอยู่ลดลง</li><li>วันที่ 15 agent ดึงรายงานแคมเปญและร่างคำตอบสำหรับขอสิทธิ์ Production คุณตรวจทาน แล้วกดขอสิทธิ์ Production</li></ol>
 
+
 </section>
 
 <section id="safety">
 <h2>ข้อควรระวังด้านความปลอดภัย</h2>
 
 <ul><li>อย่าเก็บโทเค็นใน git ให้เก็บไว้ในที่เก็บความลับของไคลเอนต์หรือในตัวแปรสภาพแวดล้อม</li><li>ฝั่งเราเก็บโทเค็นเป็นค่าแฮชเท่านั้น และจำกัดไว้ที่ 10 โทเค็นต่อบัญชี เพิกถอนโทเค็นที่ไม่ได้ใช้แล้ว</li><li>อ่านสิ่งที่ agent เขียนในแบบฟอร์ม Production ของคุณก่อนส่ง Google ให้คุณอธิบายการทดสอบตามความจริง</li></ul>
+
 
 
 </section>

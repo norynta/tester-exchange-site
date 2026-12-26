@@ -104,12 +104,14 @@
 <ul><li>Qapalı test trekinizə ən azı 12 tester qoşulub (opt-in)</li><li>Onlar ən azı 14 ardıcıl gün qoşulu qalır</li><li>Bundan sonra Play Console-da production üçün müraciət edir və testiniz barədə suallara cavab verirsiniz</li><li>Təşkilat hesabları (D-U-N-S nömrəsi ilə) bu tələbdən azaddır</li></ul>
 
 <p>Dekabr 2024-ə qədər bu rəqəm 20 tester idi, sonra Google onu 12-yə endirdi. 14 günlük sayğac yalnız 12 və ya daha çox testerin qoşulu olduğu günləri sayır, ona görə testerlər çıxıb 11-ə düşsəniz, irəliləyişi itirirsiniz.</p>
+
 </section>
 
 <section id="rejected">
 <h2>Tətbiqlər 14 gündən sonra niyə rədd edilir</h2>
 <p>Bir çox developer 14 günə çatır və yenə də kifayət etməyən test və ya aktivlik barədə mesajla rədd edilir. Google yalnız testerlərin qoşulub-qoşulmadığına deyil, tətbiqi həqiqətən açıb istifadə etdiklərinə baxır.</p>
 <p>Tətbiqi heç açmayan insanların quraşdırmaları və ya bir telefonda çoxlu hesab real test sayılmır. Kömək edən: 14 gün ərzində tətbiqi müntəzəm açan testerlər, təsvir edə biləcəyiniz rəylər və onlara əsasən hərəkət etdiyinizi göstərən yeni buildlər.</p>
+
 
 
 
@@ -121,12 +123,14 @@
 
 <ol><li>Play Console → tətbiqiniz → Test and release → Testing → Closed testing bölməsini açın və trek yaradın (və ya standart Alpha trekindən istifadə edin).</li><li>Testers bölməsində Google Group və ya e-poçt siyahısı seçin. Google Group ən asandır: qrupa qoşulan hər kəs opt-in edə bilər.</li><li>Trekə app bundle yükləyin, ölkələri seçin və buraxılışı yoxlamaya göndərin.</li><li>Təsdiqləndikdən sonra opt-in linkini kopyalayın (https://play.google.com/apps/testing/your.package.name). Testerlər onu açır, Become a tester düyməsinə toxunur, sonra Google Play-dən quraşdırır.</li><li>Neçə nəfərin qoşulduğunu görmək üçün Play Console-da Testers bölməsini yoxlayın.</li></ol>
 
+
 </section>
 
 <section id="options">
 <h2>12 real testeri harada tapmaq olar</h2>
 
 <ul><li><b>Dostlar və ailə.</b> Pulsuzdur, amma çoxlarının iki həftə ərzində hər gün tətbiq açmağa hazır 12 Android istifadəçisi yoxdur.</li><li><b>Test-test icmaları.</b> Developerlər bir-birinin tətbiqlərini test edir. Pulsuzdur və testerlər nə lazım olduğunu başa düşür. Risk: qoşulub tətbiqinizi heç açmayan insanlar.</li><li><b>Ödənişli tester xidmətləri.</b> Adətən hər tətbiq üçün US$10–35. Sürətlidir, amma testerlərin real və aktiv olduğuna inanmalı olursunuz.</li><li><b>Tester Exchange.</b> Pulsuz test-test mübadiləsi: gündəlik istifadə hər testerin telefonundakı köməkçi tətbiqlə təsdiqlənir və testerlərə yalnız təsdiqlənmiş günlər üçün kreditlə ödənilir.</li></ul>
+
 
 
 </section>
@@ -137,6 +141,7 @@
 
 <ol><li>Tətbiqinizi əlavə edin: Google Play linkini /start səhifəsinə yapışdırın.</li><li>Testerləri necə əldə edəcəyinizi seçin: pulsuz (telefonunuza test üçün tətbiqlər verilir, gündə bir dəqiqə, və test etdiyiniz hər tətbiq sizinkinə bir tester gətirir) və ya kreditlə testi ötürün (ödənişli tətbiqlər testerləri birinci alır).</li><li>Telefonunuza Tester Exchange Android tətbiqini quraşdırın və Usage access icazəsini verin. O, yalnız qoşulduğunuz tətbiqləri yoxlayır.</li><li>Testerlərinizi Play Console-da qapalı testinizə əlavə edin.</li><li>Testerlər 14 gün ərzində tətbiqinizi hər gün açır və telefonlarındakı köməkçi tətbiq hər günü təsdiqləyir.</li><li>14 gündən sonra hesabatınızı açın: gündəlik aktiv testerlər, rəylər və Play Console-un production girişi sualları üçün cavab qaralamaları.</li></ol>
 
+
 </section>
 
 <section id="engaged">
@@ -145,11 +150,13 @@
 <ul><li>Düz 12 deyil, 14–15 tester cəlb edin ki, bir neçə nəfərin çıxması sayğacı sıfırlamasın.</li><li>Testerlərə nəyi sınamalı olduqlarını deyin: &quot;tətbiqimi test edin&quot; yox, bir-iki konkret tapşırıq.</li><li>Test zamanı ən azı bir yeniləmə buraxın və testerlərin bildirdiklərini düzəldin.</li><li>Yazılı rəy istəyin. Production üçün müraciət edərkən onu ümumiləşdirməli olacaqsınız.</li></ul>
 
 
+
 </section>
 
 <section id="production">
 <h2>Production girişi üçün müraciət edin</h2>
 <p>14 gündən sonra Play Console → Dashboard → Apply for production bölməsinə keçin. Google testerləri necə cəlb etdiyinizi, onların tətbiqinizlə necə məşğul olduğunu, aldığınız rəyləri, nəyi dəyişdiyinizi və tətbiqin niyə hazır olduğunu soruşur. Real rəqəmlərlə cavab verin: neçə tester, tətbiqdən neçə gün istifadə etdilər, nə bildirdilər və hansı düzəlişləri buraxdınız. Yoxlama adətən 7 günədək çəkir.</p>
+
 
 
 

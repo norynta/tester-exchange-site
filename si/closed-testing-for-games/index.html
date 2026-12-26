@@ -97,6 +97,7 @@
 <ul><li><b>උපාංග ගැළපීම:</b> testers ට &quot;your device isn't compatible&quot; පෙනී install කළ නොහැකි වේ.</li><li><b>බාගැනීමේ ප්‍රමාණය:</b> mobile data මත විශාල පළමු බාගැනීමක් testers ව අධෛර්යමත් කරයි.</li><li><b>Session කාලය:</b> සති දෙකක් තිස්සේ සෑම දිනකම විනාඩි 20ක level එකක් කිසිවෙකු ක්‍රීඩා නොකරයි.</li><li><b>අන්තර්ගත හිඟය:</b> level එකක් පමණක් ඇති vertical slice එකක තුන්වන දිනට කරන්න දෙයක් ඉතිරි නොවේ.</li></ul>
 
 
+
 </section>
 
 <section id="build">
@@ -105,6 +106,7 @@
 <ul><li><b>Unity:</b> Android App Bundle (.aab) එකක් සාදන්න, ARM64 සක්‍රීය කර IL2CPP භාවිත කරන්න (Google Play හට 64-bit සහාය අවශ්‍යයි), සහ ඔබට අවශ්‍ය ප්‍රමාණයට වඩා දුරකථන බැහැර නොකරන අවම API මට්ටමක් සකසන්න. ඔබේ build එක විශාල නම්, එක් විශාල බාගැනීමක් වෙනුවට Play Asset Delivery භාවිත කරන්න.</li><li><b>Unreal Engine:</b> arm64 සහිත App Bundle එකක් ලෙස Android සඳහා package කරන්න, Project Settings හි target සහ අවම SDK මට්ටම් පරීක්ෂා කරන්න, සහ විකල්ප අන්තර්ගතය asset packs වලට ගෙන පළමු බාගැනීම කුඩා තබාගන්න.</li><li><b>Godot:</b> Gradle build සක්‍රීය කර Android export template එක භාවිත කර AAB ලෙස export කරන්න. arm64-v8a ඇතුළත් බව තහවුරු කර, අඩු මට්ටමේ දුරකථනයක renderer එක ටෙස්ට් කරන්න, මන්ද සමහර උපාංග Forward+ හෝ Mobile වලට වඩා Compatibility renderer එක හොඳින් හසුරුවයි.</li><li><b>සියලු engines:</b> නව ඇප් සඳහා Google Play දැනට අවශ්‍ය කරන API මට්ටම ඉලක්ක කර, Play App Signing සමඟ sign කරන්න.</li></ul>
 
 <p>Upload කිරීමෙන් පසු, ඔබේ build එක කොපමණ උපාංග ගණනකට සහාය දක්වනවාදැයි බැලීමට Play Console හි Device catalog විවෘත කරන්න. විශාල කොටසක් බැහැර කර ඇත්නම්, testers පැමිණීමට පෙර එය නිවැරදි කරන්න.</p>
+
 </section>
 
 <section id="setup">
@@ -113,6 +115,7 @@
 
 <ol><li>Closed track එක විවෘත කරන්න හෝ සාදන්න: Test and release, ඉන්පසු Testing, ඉන්පසු Closed testing.</li><li>ඔබේ testers ජීවත් වන රටවල් එක් කරන්න.</li><li>Email list එකකින් හෝ Google Group එකකින් testers එක් කරන්න. Tester Exchange සමඟ නම් testerexchange-testers@googlegroups.com එක් කරන්න.</li><li>.aab එක upload කර, release එක සමාලෝචනයට යවා, එය Published ලෙස පෙනෙන තුරු රැඳී සිටින්න.</li><li>Opt-in link එක බෙදාගන්න. පළමු වතාවට, එය ක්‍රියාත්මක වීමට පැය කිහිපයක් ගත විය හැක.</li></ol>
 <p>Testers &quot;app not available&quot; යැයි වාර්තා කරන්නේ නම්, එය විසඳීම පිළිබඳ මාර්ගෝපදේශය බලන්න. එයින් වැරදි ගිණුම්, රටවල් සහ publish නොකළ tracks ආවරණය වේ.</p>
+
 </section>
 
 <section id="players">
@@ -121,12 +124,14 @@
 <ul><li><b>1 සිට 3 දක්වා දින:</b> tutorial එක සහ පළමු level එක අවසන් කරන්න. ව්‍යාකූල ඕනෑම දෙයක් වාර්තා කරන්න.</li><li><b>4 සිට 7 දක්වා දින:</b> දිනකට කෙටි session එකක් ක්‍රීඩා කරන්න; settings, ශබ්දය, පාලන සහ pause කිරීම උත්සාහ කරන්න.</li><li><b>8 සිට 11 දක්වා දින:</b> නිවැරදි කිරීම් සහිත නව build එකක් උත්සාහ කරන්න; එය වඩා හොඳ දැයි බැලීමට level එකක් නැවත ක්‍රීඩා කරන්න.</li><li><b>12 සිට 14 දක්වා දින:</b> ඇති අපහසුම අන්තර්ගතය ක්‍රීඩා කර crashes, lag හෝ බැටරි පරිභෝජනය වාර්තා කරන්න.</li></ul>
 
 <p>ඔබේ game එකේ දෛනික ත්‍යාග, කෙටි දෛනික challenge එකක් හෝ ඉක්මන් mode එකක් තිබේ නම්, testers ව ඒ වෙත යොමු කරන්න. එය දෛනික රිද්මයට ස්වභාවිකවම ගැළපේ.</p>
+
 </section>
 
 <section id="engage">
 <h2>Engagement පෙන්වන්න</h2>
 
 <ul><li>Test එක අතරතුර අවම වශයෙන් එක් යාවත්කාලීනයක්, හැකිනම් දෙකක් නිකුත් කරන්න. වාර්තා වූ crash එකක් විසඳීම production ෆෝරමය සඳහා හොඳම කතාවයි.</li><li>සැබෑ උපාංගවල crashes සහ ANRs සොයාගැනීමට Play Console හි Android vitals සහ pre-launch report භාවිත කරන්න.</li><li>සරල ෆෝරමයකින් ලිඛිත feedback එකතු කරන්න: උපාංග මාදිලිය, ඔවුන් කළ දේ, සිදුවූ දේ.</li><li>දෛනික සක්‍රීය testers, sessions, සොයාගත් bugs සහ නිකුත් කළ builds ගැන සටහනක් තබාගන්න.</li></ul>
+
 
 
 </section>
@@ -138,11 +143,13 @@
 
 
 
+
 </section>
 
 <section id="testers">
 <h2>ප්‍රමාණවත් players ලබාගැනීම</h2>
 <p>12ක් වෙනුවට 15ක් ඉල්ලන්න, මන්ද සමහර players games වලින් ඉක්මනින් ඉවත් වේ. Tester Exchange තම Android දුරකථනවල ක්‍රීඩා කරන සැබෑ මිනිසුන් එවන අතර සෑම tester කෙනෙකුගේම දෛනික භාවිතය පෙන්වයි: 12ට $19.99, 15ට $29.99 හෝ 25ට $59.99, එක් වරක් ගෙවීම. https://testerexchange.com/earn හි වෙනත් developers ලාගේ ඇප් සහ games ටෙස්ට් කිරීමෙන් ඔබට නොමිලේ testers උපයාගත හැකිය.</p>
+
 
 
 

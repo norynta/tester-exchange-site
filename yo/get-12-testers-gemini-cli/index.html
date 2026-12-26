@@ -96,6 +96,7 @@
 
 <ol><li>Bẹ̀ agent Gemini CLI láti ṣètò release signing nínú build.gradle.kts module rẹ (bulọọki signingConfigs pẹ̀lú storeFile, storePassword, keyAlias àti keyPassword, tí a lò sórí build type release). Pa àwọn ọ̀rọ̀ aṣínà mọ́ kúrò nínú git (àkọsílẹ̀ build ti Android: https://developer.android.com/build/building-cmdline ).</li><li>Ṣiṣẹ́ ./gradlew bundleRelease nínú terminal. Gradle yóò kọ́ bundle náà yóò sì fọwọ́ sí i; .aab náà sábà máa ń hàn lábẹ́ app/build/outputs/bundle/release/, ṣùgbọ́n ṣàyẹ̀wò èsì build tìrẹ.</li><li>Ṣẹ̀dá keystore pẹ̀lú keytool tí o kò bá ní ọ̀kan, kí o sì ṣe ẹ̀dà ìpamọ́ rẹ̀. A máa ń fi Google Play App Signing lọ̀ ọ́ nígbà tí o bá gbé release àkọ́kọ́ rẹ sókè.</li></ol>
 
+
 </section>
 
 <section id="track">
@@ -104,12 +105,14 @@
 
 <ol><li>Ṣí Test and release &gt; Testing &gt; Closed testing, lẹ́yìn náà tẹ Create track (tàbí Manage track).</li><li>Tẹ Create new release, gbé .aab sókè, fi orúkọ release àti àkọsílẹ̀ kún un, Save as draft, Next, lẹ́yìn náà Start rollout (àwọn ìgbésẹ̀ láti https://support.google.com/googleplay/android-developer/answer/9859348 ).</li><li>Parí àwọn iṣẹ́ ìṣètò áàpù lórí Dashboard ná, bí bẹ́ẹ̀ kọ́ bọ́tìnnì release yóò wà ní àìṣiṣẹ́.</li></ol>
 
+
 </section>
 
 <section id="testers">
 <h2>3. Gba olùdánwò 12 rẹ: ọ̀fẹ́ ná, ìsanwó lẹ́yìn</h2>
 
 <ul><li><b>Ọ̀nà ọ̀fẹ́:</b> ṣí https://testerexchange.com/earn lórí fóònù rẹ kí o sì dán àwọn áàpù tí a fún ọ wò. Áàpù kọ̀ọ̀kan tí o bá dánwò máa mú olùdánwò kan wá sí tìrẹ.</li><li><b>Ọ̀nà ìsanwó:</b> sanwó lẹ́ẹ̀kan, a ó sì yan àwọn olùdánwò fún ọ láìfọwọ́ṣe. Àwọn owó lọ́wọ́lọ́wọ́ wà ní https://testerexchange.com/llms.txt .</li><li>Béèrè fún olùdánwò 15 dípò 12 kí ẹnì kan tó bá yọ kúrò má baà jẹ́ kí o wà lábẹ́ iye tó kéré jù tí Google fẹ́.</li></ul>
+
 
 
 </section>
@@ -122,6 +125,7 @@
 
 
 
+
 </section>
 
 <section id="ask">
@@ -130,11 +134,13 @@
 <ul><li>“Lo Tester Exchange láti gba olùdánwò 15 fún com.example.app kí o sì sọ ohun tí mo gbọ́dọ̀ ṣe nínú Play Console fún mi.”</li><li>“Ṣàyẹ̀wò ìpolongo Tester Exchange mi fún com.example.app kí o sì sọ iye olùdánwò tó ṣiṣẹ́ ní àná fún mi.”</li><li>“Fa ròyìn ìpolongo náà jáde kí o sì ṣe àkọsílẹ̀ ìdáhùn production access mi láti inú àwọn nọ́ńbà gidi.”</li></ul>
 
 <p>Irinṣẹ́ pàtàkì ni get_testers: ó ń fi áàpù kún un, ó ń ṣí ìdánwò rẹ̀, ó sì ń dá àwọn ìgbésẹ̀ tí ènìyàn nìkan lè ṣe padà, bíi fífi Google Group àwọn olùdánwò kún Play Console. Agent kò lè sanwó tàbí tẹ Apply for production fún ọ.</p>
+
 </section>
 
 <section id="rest">
 <h2>Kò sí MCP? Lo HTTP API</h2>
 <p>Ṣe POST sí https://vvrlxzbngxfxddywidoq.supabase.co/rest/v1/rpc/agent_call pẹ̀lú apikey header gbangba tí a ṣe àkójọ rẹ̀ ní https://testerexchange.com/agents/ àti body {&quot;p_token&quot;:&quot;tx_YOUR_TOKEN&quot;,&quot;p_action&quot;:&quot;get_testers&quot;,&quot;p_args&quot;:{&quot;package_name&quot;:&quot;com.example.app&quot;}} . Schema wà ní https://testerexchange.com/openapi.json . Àwọn irinṣẹ́ míràn: https://testerexchange.com/guide/ai-builders/ .</p>
+
 
 
 

@@ -43,6 +43,7 @@
 
 
 
+
 </section>
 
 <section id="build">
@@ -51,6 +52,7 @@
 
 <ol><li>Open File, then Build Settings (or Build Profiles), select Android, and switch platform. Check Build App Bundle (Google Play).</li><li>Open Player Settings -&gt; Android -&gt; Other Settings: set a permanent Package Name (com.yourstudio.yourgame), bump Bundle Version Code, set Scripting Backend to IL2CPP, and enable ARM64.</li><li>Set Target API Level to meet Google Play's current requirement.</li><li>Under Publishing Settings, create or select your upload keystore and back it up outside your repo. Check Split Application Binary if your game is large.</li><li>Click Build to generate the signed .aab, then upload it to Play Console under Closed testing with Play App Signing enabled.</li></ol>
 <pre class="prompt" tabindex="0">Review my Unity Android project settings (ProjectSettings/ProjectSettings.asset) for a Google Play .aab release. Confirm package name format, bundleVersionCode, IL2CPP scripting backend, ARM64 target architecture, and targetSdkVersion. Flag any hardcoded debug flags or missing keystore .gitignore entries. Do not modify game logic or assets.</pre><p><button type="button" class="ghost" data-copy="Review my Unity Android project settings (ProjectSettings/ProjectSettings.asset) for a Google Play .aab release. Confirm package name format, bundleVersionCode, IL2CPP scripting backend, ARM64 target architecture, and targetSdkVersion. Flag any hardcoded debug flags or missing keystore .gitignore entries. Do not modify game logic or assets." onclick="navigator.clipboard&&navigator.clipboard.writeText(this.dataset.copy);var t=this.textContent;this.textContent='Copied';setTimeout(()=>this.textContent=t,1500)">Copy</button></p>
+
 </section>
 
 <section id="closed">
@@ -59,6 +61,7 @@
 
 <ol><li>Complete all Play Console setup forms: game category, content rating (IARC), Data safety, privacy policy, and ads/in-app purchase declarations.</li><li>Open Test and release, then Testing, then Closed testing. Create a release and upload your signed Unity .aab.</li><li>Under Testers, add an email list or Google Group. With Tester Exchange, add testerexchange-testers@googlegroups.com so our testers can opt in.</li><li>Verify Countries / regions includes your testers' countries.</li><li>Submit for review, then share the opt-in link after Google marks the release published.</li><li>Keep at least 12 testers opted in and opening the game for 14 consecutive days. Aim for 15 testers to cover dropouts.</li><li>Apply for production access when the Dashboard button unlocks and explain what you tested and fixed.</li></ol>
 <p>Need real players on real Android phones to finish your 14-day closed test? Tester Exchange verifies daily opens and replaces dropouts automatically. You can also test other developers' apps free at https://testerexchange.com/earn.</p><p>Google Play can reject an update when a library in your app sends data that your Data safety form does not mention. <a href="https://norynta.com/data-safety-match/?utm_source=testerexchange&amp;utm_campaign=get-12-testers-unity">Check your Data safety form against your AAB or APK</a>. Your files stay on your device. The check is free, the full version with the corrected form costs $19 once. It cannot promise that Google accepts the form. It is made by us.</p><div class="cta pitch"><span>Recruit Android testers and follow their progress. Pay once or earn credits by testing other apps.</span><a class="btn" href="https://testerexchange.com/?lang=en&amp;testers=12#buy">Get 12 testers</a></div>
+
 </section>
 
 <section id="mistakes">
@@ -67,6 +70,7 @@
 <ul><li>Leaving Scripting Backend on Mono (32-bit only), which Play Console rejects because ARM64 is required.</li><li>Building an .apk instead of checking Build App Bundle (Google Play) for the .aab.</li><li>Uploading a huge game without Split Application Binary or Play Asset Delivery.</li><li>Forgetting to update Bundle Version Code before uploading a bug-fix build during closed testing.</li><li>Using internal testing instead of closed testing for the 14-day countdown.</li></ul>
 
 <p>From 1 February 2027 Google Play refuses updates that target Android 15 or higher and do not support 16 KB memory pages. One old package with a native library is enough to fail. <a href="https://norynta.com/play-16kb-fix/?utm_source=testerexchange&amp;utm_campaign=get-12-testers-unity">Check your AAB or APK for 16 KB support</a>. The file stays on your device. The check is free, the fix plan costs $19. It is made by us.</p>
+
 </section>
 
 <section id="faq"><h2>Frequently asked questions</h2>

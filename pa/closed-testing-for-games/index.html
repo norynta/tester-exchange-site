@@ -97,6 +97,7 @@
 <ul><li><b>ਡਿਵਾਈਸ compatibility:</b> testers ਨੂੰ “your device isn't compatible” ਦਿਸਦਾ ਹੈ ਅਤੇ ਉਹ install ਨਹੀਂ ਕਰ ਸਕਦੇ।</li><li><b>ਡਾਊਨਲੋਡ ਦਾ ਆਕਾਰ:</b> ਮੋਬਾਈਲ ਡਾਟਾ ਉੱਤੇ ਵੱਡਾ ਪਹਿਲਾ ਡਾਊਨਲੋਡ testers ਨੂੰ ਪਿੱਛੇ ਹਟਾ ਦਿੰਦਾ ਹੈ।</li><li><b>Session ਦੀ ਲੰਬਾਈ:</b> ਲੋਕ ਦੋ ਹਫ਼ਤੇ ਹਰ ਰੋਜ਼ 20 ਮਿੰਟ ਦਾ level ਨਹੀਂ ਖੇਡਣਗੇ।</li><li><b>Content ਦੀ ਘਾਟ:</b> ਇੱਕ level ਵਾਲਾ vertical slice ਤੀਜੇ ਦਿਨ ਤੱਕ ਕਰਨ ਲਈ ਕੁਝ ਨਹੀਂ ਛੱਡਦਾ।</li></ul>
 
 
+
 </section>
 
 <section id="build">
@@ -105,6 +106,7 @@
 <ul><li><b>Unity:</b> Android App Bundle (.aab) ਬਣਾਓ, ARM64 ਚਾਲੂ ਕਰਕੇ IL2CPP ਵਰਤੋ (Google Play ਨੂੰ 64-bit ਸਮਰਥਨ ਚਾਹੀਦਾ ਹੈ), ਅਤੇ ਅਜਿਹਾ ਘੱਟੋ-ਘੱਟ API level ਰੱਖੋ ਜੋ ਲੋੜ ਤੋਂ ਵੱਧ ਫ਼ੋਨ ਬਾਹਰ ਨਾ ਕਰੇ। ਜੇ ਤੁਹਾਡੀ build ਵੱਡੀ ਹੈ, ਤਾਂ ਇੱਕ ਵੱਡੇ ਡਾਊਨਲੋਡ ਦੀ ਥਾਂ Play Asset Delivery ਵਰਤੋ।</li><li><b>Unreal Engine:</b> arm64 ਨਾਲ App Bundle ਵਜੋਂ Android ਲਈ package ਕਰੋ, Project Settings ਵਿੱਚ target ਅਤੇ minimum SDK levels ਜਾਂਚੋ, ਅਤੇ ਵਿਕਲਪਿਕ content ਨੂੰ asset packs ਵਿੱਚ ਪਾ ਕੇ ਪਹਿਲਾ ਡਾਊਨਲੋਡ ਛੋਟਾ ਰੱਖੋ।</li><li><b>Godot:</b> Gradle build ਚਾਲੂ ਕਰਕੇ Android export template ਵਰਤੋ ਅਤੇ AAB ਵਜੋਂ export ਕਰੋ। ਪੱਕਾ ਕਰੋ ਕਿ arm64-v8a ਸ਼ਾਮਲ ਹੈ, ਅਤੇ renderer ਨੂੰ ਕਿਸੇ ਸਸਤੇ ਫ਼ੋਨ ਉੱਤੇ ਟੈਸਟ ਕਰੋ, ਕਿਉਂਕਿ ਕੁਝ ਡਿਵਾਈਸ Compatibility renderer ਨੂੰ Forward+ ਜਾਂ Mobile ਨਾਲੋਂ ਚੰਗੀ ਤਰ੍ਹਾਂ ਸੰਭਾਲਦੇ ਹਨ।</li><li><b>ਸਾਰੇ engines:</b> ਉਹ API level target ਕਰੋ ਜੋ Google Play ਇਸ ਵੇਲੇ ਨਵੀਆਂ ਐਪਾਂ ਲਈ ਮੰਗਦਾ ਹੈ, ਅਤੇ Play App Signing ਨਾਲ sign ਕਰੋ।</li></ul>
 
 <p>ਅੱਪਲੋਡ ਕਰਨ ਤੋਂ ਬਾਅਦ Play Console ਵਿੱਚ Device catalog ਖੋਲ੍ਹ ਕੇ ਵੇਖੋ ਕਿ ਤੁਹਾਡੀ build ਕਿੰਨੇ ਡਿਵਾਈਸਾਂ ਨੂੰ ਸਮਰਥਨ ਦਿੰਦੀ ਹੈ। ਜੇ ਵੱਡਾ ਹਿੱਸਾ ਬਾਹਰ ਹੈ, ਤਾਂ testers ਦੇ ਆਉਣ ਤੋਂ ਪਹਿਲਾਂ ਇਸਨੂੰ ਠੀਕ ਕਰੋ।</p>
+
 </section>
 
 <section id="setup">
@@ -113,6 +115,7 @@
 
 <ol><li>Closed track ਬਣਾਓ ਜਾਂ ਖੋਲ੍ਹੋ: Test and release, ਫਿਰ Testing, ਫਿਰ Closed testing।</li><li>ਉਹ ਦੇਸ਼ ਜੋੜੋ ਜਿੱਥੇ ਤੁਹਾਡੇ testers ਰਹਿੰਦੇ ਹਨ।</li><li>ਈਮੇਲ ਸੂਚੀ ਜਾਂ Google Group ਨਾਲ testers ਜੋੜੋ। Tester Exchange ਨਾਲ testerexchange-testers@googlegroups.com ਜੋੜੋ।</li><li>.aab ਅੱਪਲੋਡ ਕਰੋ, release ਨੂੰ review ਲਈ ਭੇਜੋ ਅਤੇ ਉਡੀਕ ਕਰੋ ਜਦੋਂ ਤੱਕ ਇਹ Published ਨਾ ਦਿਖਾਵੇ।</li><li>Opt-in ਲਿੰਕ ਸਾਂਝਾ ਕਰੋ। ਪਹਿਲੀ ਵਾਰ ਇਸਦੇ ਚੱਲਣ ਵਿੱਚ ਕਈ ਘੰਟੇ ਲੱਗ ਸਕਦੇ ਹਨ।</li></ol>
 <p>ਜੇ testers “app not available” ਦੱਸਣ, ਤਾਂ ਉਸਨੂੰ ਠੀਕ ਕਰਨ ਵਾਲੀ ਗਾਈਡ ਵੇਖੋ। ਉਹ ਗਲਤ accounts, ਦੇਸ਼ਾਂ ਅਤੇ unpublished tracks ਨੂੰ ਕਵਰ ਕਰਦੀ ਹੈ।</p>
+
 </section>
 
 <section id="players">
@@ -121,12 +124,14 @@
 <ul><li><b>ਦਿਨ 1 ਤੋਂ 3:</b> tutorial ਅਤੇ ਪਹਿਲਾ level ਪੂਰਾ ਕਰੋ। ਜੋ ਕੁਝ ਉਲਝਾਉਣ ਵਾਲਾ ਲੱਗੇ ਉਹ ਦੱਸੋ।</li><li><b>ਦਿਨ 4 ਤੋਂ 7:</b> ਰੋਜ਼ ਇੱਕ ਛੋਟਾ session ਖੇਡੋ; settings, ਆਵਾਜ਼, controls ਅਤੇ pause ਅਜ਼ਮਾਓ।</li><li><b>ਦਿਨ 8 ਤੋਂ 11:</b> ਸੁਧਾਰਾਂ ਵਾਲੀ ਨਵੀਂ build ਅਜ਼ਮਾਓ; ਕੋਈ level ਦੁਬਾਰਾ ਖੇਡ ਕੇ ਵੇਖੋ ਕਿ ਕੀ ਬਿਹਤਰ ਲੱਗਦਾ ਹੈ।</li><li><b>ਦਿਨ 12 ਤੋਂ 14:</b> ਉਪਲਬਧ ਸਭ ਤੋਂ ਔਖਾ content ਖੇਡੋ ਅਤੇ crashes, lag ਜਾਂ ਬੈਟਰੀ ਖਪਤ ਦੱਸੋ।</li></ul>
 
 <p>ਜੇ ਤੁਹਾਡੀ ਗੇਮ ਵਿੱਚ ਰੋਜ਼ਾਨਾ ਇਨਾਮ, ਛੋਟੀ ਰੋਜ਼ਾਨਾ ਚੁਣੌਤੀ ਜਾਂ ਤੇਜ਼ mode ਹੈ, ਤਾਂ testers ਨੂੰ ਉਸ ਵੱਲ ਭੇਜੋ। ਇਹ ਰੋਜ਼ਾਨਾ ਲੈਅ ਨਾਲ ਕੁਦਰਤੀ ਤੌਰ ਉੱਤੇ ਮੇਲ ਖਾਂਦਾ ਹੈ।</p>
+
 </section>
 
 <section id="engage">
 <h2>Engagement ਦਿਖਾਓ</h2>
 
 <ul><li>Test ਦੌਰਾਨ ਘੱਟੋ-ਘੱਟ ਇੱਕ update ਸ਼ਿਪ ਕਰੋ, ਚੰਗਾ ਹੋਵੇ ਦੋ। ਦੱਸੇ ਗਏ crash ਨੂੰ ਠੀਕ ਕਰਨਾ production ਫਾਰਮ ਲਈ ਸਭ ਤੋਂ ਵਧੀਆ ਕਹਾਣੀ ਹੈ।</li><li>ਅਸਲੀ ਡਿਵਾਈਸਾਂ ਉੱਤੇ crashes ਅਤੇ ANRs ਲੱਭਣ ਲਈ Play Console ਵਿੱਚ Android vitals ਅਤੇ pre-launch report ਵਰਤੋ।</li><li>ਇੱਕ ਸਧਾਰਨ ਫਾਰਮ ਵਿੱਚ ਲਿਖਤੀ feedback ਇਕੱਠਾ ਕਰੋ: ਡਿਵਾਈਸ ਦਾ ਮਾਡਲ, ਉਨ੍ਹਾਂ ਨੇ ਕੀ ਕੀਤਾ, ਕੀ ਹੋਇਆ।</li><li>ਰੋਜ਼ਾਨਾ ਸਰਗਰਮ testers, sessions, ਮਿਲੇ bugs ਅਤੇ ਸ਼ਿਪ ਕੀਤੀਆਂ builds ਦਾ ਲੌਗ ਰੱਖੋ।</li></ul>
+
 
 
 </section>
@@ -138,11 +143,13 @@
 
 
 
+
 </section>
 
 <section id="testers">
 <h2>ਕਾਫ਼ੀ ਖਿਡਾਰੀ ਲੱਭਣਾ</h2>
 <p>12 ਦੀ ਥਾਂ 15 testers ਮੰਗੋ, ਕਿਉਂਕਿ ਕੁਝ ਖਿਡਾਰੀ ਗੇਮਾਂ ਤੋਂ ਜਲਦੀ ਛੱਡ ਜਾਂਦੇ ਹਨ। Tester Exchange ਅਸਲੀ ਲੋਕ ਭੇਜਦਾ ਹੈ ਜੋ ਆਪਣੇ Android ਫ਼ੋਨਾਂ ਉੱਤੇ ਖੇਡਦੇ ਹਨ ਅਤੇ ਹਰ tester ਦੀ ਰੋਜ਼ਾਨਾ ਵਰਤੋਂ ਦਿਖਾਉਂਦਾ ਹੈ: 12 ਲਈ $19.99, 15 ਲਈ $29.99 ਜਾਂ 25 ਲਈ $59.99, ਇੱਕ ਵਾਰ ਦਾ ਭੁਗਤਾਨ। ਤੁਸੀਂ https://testerexchange.com/earn ਉੱਤੇ ਹੋਰ developers ਦੀਆਂ ਐਪਾਂ ਅਤੇ ਗੇਮਾਂ ਟੈਸਟ ਕਰਕੇ ਮੁਫ਼ਤ testers ਵੀ ਕਮਾ ਸਕਦੇ ਹੋ।</p>
+
 
 
 

@@ -96,6 +96,7 @@
 
 <ol><li>Ζητήστε από τον πράκτορα του Gemini CLI να ρυθμίσει την υπογραφή release στο build.gradle.kts του module σας (ένα μπλοκ signingConfigs με storeFile, storePassword, keyAlias και keyPassword, που εφαρμόζεται στον τύπο build release). Κρατήστε τους κωδικούς εκτός git (τεκμηρίωση build του Android: https://developer.android.com/build/building-cmdline).</li><li>Εκτελέστε ./gradlew bundleRelease στο τερματικό. Το Gradle δημιουργεί και υπογράφει το bundle· το .aab εμφανίζεται συνήθως στο app/build/outputs/bundle/release/, αλλά ελέγξτε την έξοδο του δικού σας build.</li><li>Δημιουργήστε ένα keystore με το keytool αν δεν έχετε, και κρατήστε αντίγραφο ασφαλείας. Το Google Play App Signing προσφέρεται όταν ανεβάσετε την πρώτη σας έκδοση.</li></ol>
 
+
 </section>
 
 <section id="track">
@@ -104,12 +105,14 @@
 
 <ol><li>Ανοίξτε Test and release &gt; Testing &gt; Closed testing και μετά Create track (ή Manage track).</li><li>Πατήστε Create new release, ανεβάστε το .aab, προσθέστε όνομα έκδοσης και σημειώσεις, Save as draft, Next και μετά Start rollout (βήματα από https://support.google.com/googleplay/android-developer/answer/9859348).</li><li>Ολοκληρώστε πρώτα τις εργασίες ρύθμισης της εφαρμογής στο Dashboard, αλλιώς το κουμπί της έκδοσης παραμένει απενεργοποιημένο.</li></ol>
 
+
 </section>
 
 <section id="testers">
 <h2>3. Βρείτε τους 12 testers: πρώτα δωρεάν, μετά επί πληρωμή</h2>
 
 <ul><li><b>Δωρεάν δρόμος:</b> ανοίξτε το https://testerexchange.com/earn στο κινητό σας και δοκιμάστε τις εφαρμογές που σας δίνονται. Κάθε εφαρμογή που δοκιμάζετε φέρνει έναν tester στη δική σας.</li><li><b>Δρόμος με πληρωμή:</b> πληρώστε μία φορά και οι testers ανατίθενται αυτόματα. Οι τρέχουσες τιμές αναγράφονται στο https://testerexchange.com/llms.txt.</li><li>Ζητήστε 15 testers αντί για 12, ώστε μία αποχώρηση να μην σας αφήσει κάτω από το ελάχιστο της Google.</li></ul>
+
 
 
 </section>
@@ -122,6 +125,7 @@
 
 
 
+
 </section>
 
 <section id="ask">
@@ -130,11 +134,13 @@
 <ul><li>&quot;Χρησιμοποίησε το Tester Exchange για να βρεις 15 testers για το com.example.app και πες μου τι πρέπει να κάνω στο Play Console.&quot;</li><li>&quot;Έλεγξε την καμπάνια μου στο Tester Exchange για το com.example.app και πες μου πόσοι testers ήταν ενεργοί χθες.&quot;</li><li>&quot;Τράβηξε την αναφορά της καμπάνιας και συνέταξε τις απαντήσεις μου για την πρόσβαση σε παραγωγή με βάση τα πραγματικά νούμερα.&quot;</li></ul>
 
 <p>Το βασικό εργαλείο είναι το get_testers: προσθέτει την εφαρμογή, ανοίγει τη δοκιμή της και επιστρέφει τα βήματα που μπορεί να κάνει μόνο άνθρωπος, όπως η προσθήκη του Google Group των testers στο Play Console. Ο πράκτορας δεν μπορεί να πληρώσει ούτε να πατήσει Apply for production για εσάς.</p>
+
 </section>
 
 <section id="rest">
 <h2>Χωρίς MCP; Χρησιμοποιήστε το HTTP API</h2>
 <p>Κάντε POST στο https://vvrlxzbngxfxddywidoq.supabase.co/rest/v1/rpc/agent_call με την δημόσια κεφαλίδα apikey που αναγράφεται στο https://testerexchange.com/agents/ και σώμα {&quot;p_token&quot;:&quot;tx_YOUR_TOKEN&quot;,&quot;p_action&quot;:&quot;get_testers&quot;,&quot;p_args&quot;:{&quot;package_name&quot;:&quot;com.example.app&quot;}}. Το σχήμα βρίσκεται στο https://testerexchange.com/openapi.json. Περισσότερα εργαλεία: https://testerexchange.com/guide/ai-builders/.</p>
+
 
 
 

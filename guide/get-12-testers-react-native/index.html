@@ -43,6 +43,7 @@
 
 
 
+
 </section>
 
 <section id="build">
@@ -51,6 +52,7 @@
 
 <ol><li>Confirm your unique applicationId, versionCode, and versionName in android/app/build.gradle. You cannot change applicationId after the first upload.</li><li>Generate an upload keystore with keytool and place it outside Git (or keep it gitignored). Store the passwords in ~/.gradle/gradle.properties or environment variables, never in source control.</li><li>Add the release signingConfig referencing those Gradle properties inside android/app/build.gradle.</li><li>From the android/ folder, run ./gradlew bundleRelease. Your bundle lands at android/app/build/outputs/bundle/release/app-release.aab.</li><li>Create your app in Play Console, enable Play App Signing, and upload app-release.aab to the Closed testing track.</li></ol>
 <pre class="prompt" tabindex="0">My project is a bare React Native app (no Expo EAS). Check android/app/build.gradle and .gitignore so a release Android App Bundle builds cleanly with ./gradlew bundleRelease. Ensure applicationId is lowercase and permanent, signingConfig reads passwords from Gradle properties or env vars, and no keystore files are committed. Give me the exact commands to generate the upload keystore and build the .aab. Do not change app behavior.</pre><p><button type="button" class="ghost" data-copy="My project is a bare React Native app (no Expo EAS). Check android/app/build.gradle and .gitignore so a release Android App Bundle builds cleanly with ./gradlew bundleRelease. Ensure applicationId is lowercase and permanent, signingConfig reads passwords from Gradle properties or env vars, and no keystore files are committed. Give me the exact commands to generate the upload keystore and build the .aab. Do not change app behavior." onclick="navigator.clipboard&&navigator.clipboard.writeText(this.dataset.copy);var t=this.textContent;this.textContent='Copied';setTimeout(()=>this.textContent=t,1500)">Copy</button></p>
+
 </section>
 
 <section id="closed">
@@ -59,6 +61,7 @@
 
 <ol><li>Finish Play Console app setup declarations: store listing, privacy policy, Data safety, content rating, and app access instructions.</li><li>Open Test and release, then Testing, then Closed testing, and upload android/app/build/outputs/bundle/release/app-release.aab.</li><li>Under Testers, select an email list or Google Group. For Tester Exchange, add testerexchange-testers@googlegroups.com so our testers can opt in.</li><li>Confirm Countries / regions includes every country where your testers live.</li><li>Submit the closed test release for review. Once published, share the opt-in link so testers install from Google Play.</li><li>Keep at least 12 testers opted in for 14 straight days. Plan for 15 testers so a dropout does not push back your release date.</li><li>When Apply for production appears on the Dashboard, submit your production access answers.</li></ol>
 <p>Don't have 12 Android users ready to test daily? Tester Exchange connects you with real people on their own phones, tracks verified daily opens, and replaces dropouts. You can also trade tests free at https://testerexchange.com/earn.</p><p>Google Play can reject an update when a library in your app sends data that your Data safety form does not mention. <a href="https://norynta.com/data-safety-match/?utm_source=testerexchange&amp;utm_campaign=get-12-testers-react-native">Check your Data safety form against your AAB or APK</a>. Your files stay on your device. The check is free, the full version with the corrected form costs $19 once. It cannot promise that Google accepts the form. It is made by us.</p><div class="cta pitch"><span>Recruit Android testers and follow their progress. Pay once or earn credits by testing other apps.</span><a class="btn" href="https://testerexchange.com/?lang=en&amp;testers=12#buy">Get 12 testers</a></div>
+
 </section>
 
 <section id="mistakes">
@@ -67,6 +70,7 @@
 <ul><li>Hardcoding keystore passwords in android/app/build.gradle or committing *.keystore to Git.</li><li>Testing only with npx react-native run-android (debug JS server) and skipping a release bundle smoke test before submitting.</li><li>Forgetting to bump versionCode on each new Play Console upload.</li><li>Using internal testing instead of closed testing to satisfy the 12-tester requirement.</li><li>Assuming 12 opted-in emails with zero opens is enough: testers need to install from Play and actually open the app.</li></ul>
 
 <p>From 1 February 2027 Google Play refuses updates that target Android 15 or higher and do not support 16 KB memory pages. One old package with a native library is enough to fail. <a href="https://norynta.com/play-16kb-fix/?utm_source=testerexchange&amp;utm_campaign=get-12-testers-react-native">Check your AAB or APK for 16 KB support</a>. The file stays on your device. The check is free, the fix plan costs $19. It is made by us.</p>
+
 </section>
 
 <section id="faq"><h2>Frequently asked questions</h2>

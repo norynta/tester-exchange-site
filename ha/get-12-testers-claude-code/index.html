@@ -96,6 +96,7 @@
 
 <ol><li>Ka roƙi wakilin Claude Code ya saita sa hannun release a build.gradle.kts na module ɗinka (toshe signingConfigs mai storeFile, storePassword, keyAlias da keyPassword, an saita shi akan release build type). Kada ka ajiye kalmomin sirri a git (takardun build na Android: https://developer.android.com/build/building-cmdline).</li><li>Gudanar da ./gradlew bundleRelease a terminal. Gradle yana gina bundle ɗin kuma yana sa masa hannu; .aab yawanci yana bayyana a app/build/outputs/bundle/release/, amma duba sakamakon build ɗinka.</li><li>Ƙirƙiri keystore da keytool idan ba ka da shi, kuma ka yi masa ajiya. Ana ba da Google Play App Signing lokacin da ka ɗora release ɗinka na farko.</li></ol>
 
+
 </section>
 
 <section id="track">
@@ -104,12 +105,14 @@
 
 <ol><li>Buɗe Test and release &gt; Testing &gt; Closed testing, sannan Create track (ko Manage track).</li><li>Danna Create new release, ɗora .aab, ƙara sunan release da bayanai, Save as draft, Next, sannan Start rollout (matakai daga https://support.google.com/googleplay/android-developer/answer/9859348).</li><li>Kammala ayyukan saitin app a Dashboard tukuna, in ba haka ba maɓallin release zai ci gaba da kasancewa a kashe.</li></ol>
 
+
 </section>
 
 <section id="testers">
 <h2>3. Samo masu gwaji 12: kyauta tukuna, biya daga baya</h2>
 
 <ul><li><b>Hanyar kyauta:</b> buɗe https://testerexchange.com/earn a wayarka ka gwada apps da aka ba ka. Kowane app da ka gwada yana kawo mai gwaji zuwa naka.</li><li><b>Hanyar biya:</b> biya sau ɗaya kuma ana ba da masu gwaji ta atomatik. Ana jera farashin yanzu a https://testerexchange.com/llms.txt.</li><li>Nemi masu gwaji 15 maimakon 12 don kada ɗaya da ya fita ya bar ka ƙasa da mafi ƙarancin da Google ke buƙata.</li></ul>
+
 
 
 </section>
@@ -122,6 +125,7 @@
 
 
 
+
 </section>
 
 <section id="ask">
@@ -130,11 +134,13 @@
 <ul><li>“Yi amfani da Tester Exchange don samo masu gwaji 15 na com.example.app ka gaya mini abin da dole ne in yi a Play Console.”</li><li>“Duba kamfen ɗina na Tester Exchange na com.example.app ka gaya mini masu gwaji nawa ne suka yi aiki jiya.”</li><li>“Ɗauko rahoton kamfen ɗin ka rubuta amsoshin neman damar production daga ainihin lambobin.”</li></ul>
 
 <p>Babban kayan aikin shi ne get_testers: yana ƙara app ɗin, yana buɗe gwajinsa kuma yana mayar da matakan da mutum ne kaɗai zai iya yi, kamar ƙara Google Group na masu gwaji a Play Console. Wakili ba zai iya biya ko danna Apply for production maimakonka ba.</p>
+
 </section>
 
 <section id="rest">
 <h2>Babu MCP? Yi amfani da HTTP API</h2>
 <p>POST zuwa https://vvrlxzbngxfxddywidoq.supabase.co/rest/v1/rpc/agent_call da apikey header na jama'a da aka jera a https://testerexchange.com/agents/ da kuma body {&quot;p_token&quot;:&quot;tx_YOUR_TOKEN&quot;,&quot;p_action&quot;:&quot;get_testers&quot;,&quot;p_args&quot;:{&quot;package_name&quot;:&quot;com.example.app&quot;}}. Schema yana a https://testerexchange.com/openapi.json. Ƙarin kayan aiki: https://testerexchange.com/guide/ai-builders/.</p>
+
 
 
 

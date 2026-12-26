@@ -97,6 +97,7 @@
 <ul><li><b>Kompatibilnost uređaja:</b> testeri vide „vaš uređaj nije kompatibilan” i ne mogu instalirati.</li><li><b>Veličina preuzimanja:</b> veliko prvo preuzimanje na mobilnim podacima odbija testere.</li><li><b>Trajanje sesije:</b> ljudi neće svaki dan dva tjedna igrati razinu od 20 minuta.</li><li><b>Praznine u sadržaju:</b> vertikalni isječak s jednom razinom ostaje bez sadržaja do trećeg dana.</li></ul>
 
 
+
 </section>
 
 <section id="build">
@@ -105,6 +106,7 @@
 <ul><li><b>Unity:</b> izradite Android App Bundle (.aab), koristite IL2CPP s uključenim ARM64 (Google Play traži podršku za 64 bita) i postavite minimalnu razinu API-ja koja ne isključuje više mobitela nego što je potrebno. Ako je build velik, koristite Play Asset Delivery umjesto jednog golemog preuzimanja.</li><li><b>Unreal Engine:</b> pripremite paket za Android kao App Bundle s arm64, provjerite ciljnu i minimalnu razinu SDK-a u postavkama projekta i držite prvo preuzimanje malim tako da neobavezan sadržaj prebacite u pakete resursa.</li><li><b>Godot:</b> koristite predložak za izvoz na Android s uključenim Gradle buildom i izvezite kao AAB. Provjerite je li uključen arm64-v8a i testirajte renderer na slabijem mobitelu jer neki uređaji bolje podnose Compatibility renderer nego Forward+ ili Mobile.</li><li><b>Svi pogoni:</b> ciljajte razinu API-ja koju Google Play trenutačno traži za nove aplikacije i potpisujte uz Play App Signing.</li></ul>
 
 <p>Nakon učitavanja otvorite Katalog uređaja (Device catalog) u Play Consoleu da vidite koliko uređaja vaš build podržava. Ako je velik dio isključen, popravite to prije nego što testeri stignu.</p>
+
 </section>
 
 <section id="setup">
@@ -113,6 +115,7 @@
 
 <ol><li>Napravite ili otvorite zatvoreni kanal: Testiranje i izdavanje, zatim Testiranje, Zatvoreno testiranje.</li><li>Dodajte države u kojima žive vaši testeri.</li><li>Dodajte testere popisom e-adresa ili Google Grupom. S Tester Exchangeom dodajte testerexchange-testers@googlegroups.com.</li><li>Učitajte .aab, pošaljite izdanje na pregled i pričekajte da se prikaže kao Objavljeno.</li><li>Podijelite poveznicu za prijavu. Prvi put može proći nekoliko sati dok ne proradi.</li></ol>
 <p>Ako testeri jave „aplikacija nije dostupna”, pogledajte vodič o rješavanju tog problema. Pokriva pogrešne račune, države i neobjavljene kanale.</p>
+
 </section>
 
 <section id="players">
@@ -121,12 +124,14 @@
 <ul><li><b>1. do 3. dan:</b> završiti tutorijal i prvu razinu. Prijaviti sve što je zbunjujuće.</li><li><b>4. do 7. dan:</b> odigrati jednu kratku sesiju dnevno; isprobati postavke, zvuk, kontrole i pauziranje.</li><li><b>8. do 11. dan:</b> isprobati novi build s ispravcima; ponovno odigrati razinu i provjeriti je li bolja.</li><li><b>12. do 14. dan:</b> odigrati najzahtjevniji dostupni sadržaj i prijaviti rušenja, zastajkivanje ili potrošnju baterije.</li></ul>
 
 <p>Ako vaša igra ima dnevne nagrade, kratki dnevni izazov ili brzi način igre, uputite testere na to. Prirodno se uklapa u dnevni ritam.</p>
+
 </section>
 
 <section id="engage">
 <h2>Pokažite angažman</h2>
 
 <ul><li>Objavite barem jedno ažuriranje tijekom testa, po mogućnosti dva. Ispravak prijavljenog rušenja najbolja je priča za obrazac za produkciju.</li><li>Koristite Android vitals i izvještaj prije lansiranja (pre-launch report) u Play Consoleu da pronađete rušenja i ANR-ove na stvarnim uređajima.</li><li>Prikupljajte pisane povratne informacije jednostavnim obrascem: model uređaja, što su radili, što se dogodilo.</li><li>Vodite dnevnik dnevno aktivnih testera, sesija, pronađenih bugova i objavljenih buildova.</li></ul>
+
 
 
 </section>
@@ -138,11 +143,13 @@
 
 
 
+
 </section>
 
 <section id="testers">
 <h2>Kako dobiti dovoljno igrača</h2>
 <p>Tražite 15 testera umjesto 12 jer neki igrači brzo odustanu od igara. Tester Exchange šalje prave ljude koji igraju na vlastitim Android mobitelima i pokazuje dnevno korištenje svakog testera: $19.99 za 12, $29.99 za 15 ili $59.99 za 25, plaćeno jednom. Testere možete zaraditi i besplatno testiranjem aplikacija i igara drugih developera na https://testerexchange.com/earn.</p>
+
 
 
 

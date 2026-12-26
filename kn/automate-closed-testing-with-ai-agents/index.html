@@ -96,6 +96,7 @@
 <ul><li><b>Agent ಮಾಡಬಲ್ಲದು:</b> ನಿಮ್ಮ ಆ್ಯಪ್ ಸೇರಿಸುವುದು, tester campaign ತೆರೆಯುವುದು, ಕ್ರೆಡಿಟ್‌ಗಳನ್ನು ಅನ್ವಯಿಸುವುದು, ಎಷ್ಟು testers ಸಕ್ರಿಯರಾಗಿದ್ದಾರೆ ಎಂದು ಪರಿಶೀಲಿಸುವುದು, campaign ಅನ್ನು ವಿರಾಮಗೊಳಿಸುವುದು ಅಥವಾ ಮುಚ್ಚುವುದು, ದಿನನಿತ್ಯದ ಚಟುವಟಿಕೆ ವರದಿ ತರುವುದು ಮತ್ತು ಅದರ ಆಧಾರದ ಮೇಲೆ production access ಉತ್ತರಗಳ ಡ್ರಾಫ್ಟ್ ಮಾಡಲು ಸಹಾಯ ಮಾಡುವುದು.</li><li><b>ಮನುಷ್ಯರೇ ಮಾಡಬೇಕು:</b> Play Console ನಲ್ಲಿ testers ರ Google Group ಅನ್ನು closed track ಗೆ ಸೇರಿಸುವುದು, release ಪಬ್ಲಿಷ್ ಮಾಡುವುದು, ಕ್ರೆಡಿಟ್‌ಗಳಿಗೆ ಹಣ ಪಾವತಿಸುವುದು (checkout ಯಾವಾಗಲೂ ವ್ಯಕ್ತಿಯ ಬ್ರೌಸರ್‌ನಲ್ಲೇ ನಡೆಯುತ್ತದೆ) ಮತ್ತು Apply for production ಕ್ಲಿಕ್ ಮಾಡುವುದು.</li><li><b>ಯಾರೂ ಸ್ವಯಂಚಾಲಿತಗೊಳಿಸಲಾಗದ್ದು:</b> 14 ದಿನಗಳ ನಿಜವಾದ ಬಳಕೆ. ಅದನ್ನು ನಿಜವಾದ ಜನರು ತಮ್ಮದೇ Android ಫೋನ್‌ಗಳಲ್ಲಿ ಮಾಡುತ್ತಾರೆ; Google ನಿಯಮದ ಉದ್ದೇಶವೇ ಅದು.</li></ul>
 
 
+
 </section>
 
 <section id="token">
@@ -103,6 +104,7 @@
 
 
 <ol><li>https://testerexchange.com/api ನಲ್ಲಿ ಸೈನ್ ಇನ್ ಮಾಡಿ.</li><li>ವೈಯಕ್ತಿಕ token ರಚಿಸಿ. ಅದು tx_ ನಿಂದ ಆರಂಭವಾಗುತ್ತದೆ. ಈಗಲೇ ಕಾಪಿ ಮಾಡಿ, ಪಾಸ್‌ವರ್ಡ್‌ನಂತೆ ಸುರಕ್ಷಿತವಾಗಿ ಇಡಿ.</li><li>Tokens ಅನ್ನು ಯಾವಾಗ ಬೇಕಾದರೂ ರದ್ದುಪಡಿಸಬಹುದು. Token campaigns ಮೇಲೆ ಕ್ರೆಡಿಟ್ ಖರ್ಚು ಮಾಡಬಹುದು, ಆದರೆ ಹಣ ಪಾವತಿಸಲು, ಹಣ ಹಿಂಪಡೆಯಲು ಅಥವಾ ನಿಮ್ಮ ಖಾತೆ ಅಳಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ.</li></ol>
+
 
 </section>
 
@@ -116,12 +118,14 @@
 
 
 
+
 </section>
 
 <section id="tool">
 <h2>3. ಆರಂಭಿಸಲು ಒಂದೇ tool: get_testers</h2>
 <p>ಪೂರ್ತಿ tool ಪಟ್ಟಿಯನ್ನು ಕಲಿಯುವ ಅಗತ್ಯವಿಲ್ಲ. ಮುಖ್ಯ tool <b>get_testers(package_name, name?)</b>. ಒಂದೇ ಕರೆ ನಿಮ್ಮ ಆ್ಯಪ್ ಸೇರಿಸುತ್ತದೆ, ಅದರ ಟೆಸ್ಟ್ ತೆರೆಯುತ್ತದೆ, ನಿಮ್ಮ ಕ್ರೆಡಿಟ್‌ಗಳನ್ನು ಅನ್ವಯಿಸುತ್ತದೆ, ಮತ್ತು ನಿಮ್ಮ ಪ್ರಗತಿಯ ಜೊತೆಗೆ Play Console ನಲ್ಲಿ Google Group ಸೇರಿಸುವಂತಹ, ಮನುಷ್ಯರೇ ಮಾಡಬೇಕಾದ ಹಂತಗಳನ್ನು ಹಿಂತಿರುಗಿಸುತ್ತದೆ. ಪ್ರಗತಿ ನೋಡಲು ಯಾವಾಗ ಬೇಕಾದರೂ ಮತ್ತೆ ಕರೆಯಿರಿ.</p>
 <p>ಉಳಿದ tools ವಿವರಗಳನ್ನು ನಿಭಾಯಿಸುತ್ತವೆ: my_apps, campaign_report (testers, ದಿನನಿತ್ಯದ ಚಟುವಟಿಕೆ, feedback ಮತ್ತು production-access ಡೇಟಾ), add_testers, set_campaign_status (ವಿರಾಮ, ಪುನರಾರಂಭ ಅಥವಾ ಮುಚ್ಚುವುದು; ಬಳಸದ ಕ್ರೆಡಿಟ್‌ಗಳು ನಿಮ್ಮ ಬ್ಯಾಲೆನ್ಸ್‌ಗೆ ಮರಳುತ್ತವೆ), share_kit ಮತ್ತು buy_credits_links, ಇದು ವ್ಯಕ್ತಿ ಪಾವತಿಸಲು checkout ಲಿಂಕ್‌ಗಳನ್ನು ಕೊಡುತ್ತದೆ.</p>
+
 
 
 
@@ -133,12 +137,14 @@
 <ul><li>&quot;com.example.app ಗೆ 15 testers ಪಡೆ, ಮತ್ತು Play Console ನಲ್ಲಿ ನಾನು ಏನು ಮಾಡಬೇಕು ಎಂದು ಹೇಳು.&quot;</li><li>&quot;com.example.app ಗಾಗಿ ನನ್ನ Tester Exchange campaign ಪರಿಶೀಲಿಸು. ಈ ವಾರ ಪ್ರತಿದಿನ ಎಷ್ಟು testers ಸಕ್ರಿಯರಾಗಿದ್ದರು?&quot;</li><li>&quot;Campaign report ತೆಗೆದು ನನ್ನ production access ಉತ್ತರಗಳ ಡ್ರಾಫ್ಟ್ ಮಾಡು. ನಿಜವಾದ ಸಂಖ್ಯೆಗಳನ್ನು ಮಾತ್ರ ಬಳಸು.&quot;</li><li>&quot;Production access ಅನುಮೋದನೆಯಾಗಿದೆ, ಈಗ com.example.app ನ campaign ಮುಚ್ಚು.&quot;</li></ul>
 
 <p>12 ಬದಲು 15 testers ಕೇಳಿ, ಹೀಗೆ ಒಬ್ಬರು ಬಿಟ್ಟರೂ Google ನ ಕನಿಷ್ಠಕ್ಕಿಂತ ಕೆಳಗೆ ಹೋಗುವುದಿಲ್ಲ.</p>
+
 </section>
 
 <section id="http">
 <h2>Scripts ಮತ್ತು CI ಗಾಗಿ HTTP API</h2>
 <p>ನಿಮ್ಮ tool MCP ಮಾತನಾಡದಿದ್ದರೆ, HTTP endpoint ಬಳಸಿ: POST https://vvrlxzbngxfxddywidoq.supabase.co/rest/v1/rpc/agent_call. Body JSON ಆಗಿರುತ್ತದೆ ಮತ್ತು ಅದರಲ್ಲಿ p_token (ನಿಮ್ಮ tx_ token), p_action (ಉದಾಹರಣೆಗೆ help, my_apps ಅಥವಾ start_campaign) ಮತ್ತು p_args (ಉದಾಹರಣೆಗೆ package_name ಮತ್ತು tester ಸಂಖ್ಯೆ) ಇರುತ್ತವೆ. ದಸ್ತಾವೇಜಿನಲ್ಲಿ ತೋರಿಸಿದ ಸಾರ್ವಜನಿಕ apikey ಹೆಡರ್ ಕಳುಹಿಸಿ.</p>
 <p>ಮೊದಲು help action ಕರೆಯಿರಿ: ಅದು ಎಲ್ಲ actions ಮತ್ತು ಅವುಗಳ arguments ಅನ್ನು ಹಿಂತಿರುಗಿಸುತ್ತದೆ. ಪೂರ್ಣ schema https://testerexchange.com/openapi.json ನಲ್ಲಿದೆ; ಇದು ChatGPT custom GPT actions ಮತ್ತು ಇತರ OpenAPI tools ಗಳೊಂದಿಗೆ ಕೆಲಸ ಮಾಡುತ್ತದೆ.</p>
+
 
 
 
@@ -150,6 +156,7 @@
 
 
 
+
 </section>
 
 <section id="flow">
@@ -158,12 +165,14 @@
 
 <ol><li>Play Console ನಲ್ಲಿ closed track ಗೆ ನಿಮ್ಮ ಮೊದಲ .aab ಅಪ್‌ಲೋಡ್ ಮಾಡುತ್ತೀರಿ.</li><li>ನಿಮ್ಮ agent ನಿಮ್ಮ package name ಗಾಗಿ get_testers ಕರೆಯುತ್ತದೆ, ಮತ್ತು closed track ನ Google Groups ಅಡಿಯಲ್ಲಿ testerexchange-testers@googlegroups.com ಸೇರಿಸಲು ಹೇಳುತ್ತದೆ.</li><li>ನೀವು group ಸೇರಿಸಿ, ಸೇವ್ ಮಾಡಿ, ಮತ್ತು release ಪಬ್ಲಿಷ್ ಆಗಿದೆ ಎಂದು ಖಚಿತಪಡಿಸುತ್ತೀರಿ.</li><li>ಕ್ರೆಡಿಟ್‌ಗಳಿಲ್ಲದಿದ್ದರೆ, agent ನಿಮಗೆ checkout ಲಿಂಕ್ ಕೊಡುತ್ತದೆ. ನೀವು ಪಾವತಿಸುತ್ತೀರಿ (12 testers ಗೆ $19.99, 15 ಕ್ಕೆ $29.99, 25 ಕ್ಕೆ $59.99), ಅಥವಾ https://testerexchange.com/earn ನಲ್ಲಿ ಇತರ ಆ್ಯಪ್‌ಗಳನ್ನು ಟೆಸ್ಟ್ ಮಾಡಿ ಉಚಿತವಾಗಿ ಕ್ರೆಡಿಟ್ ಗಳಿಸುತ್ತೀರಿ.</li><li>ನಿಜವಾದ testers 14 ದಿನ ನಿಮ್ಮ ಆ್ಯಪ್ ಇನ್‌ಸ್ಟಾಲ್ ಮಾಡಿ ಬಳಸುತ್ತಾರೆ. ನಿಮ್ಮ agent ಪ್ರತಿದಿನ ಪ್ರಗತಿ ಪರಿಶೀಲಿಸುತ್ತದೆ, ಸಕ್ರಿಯ testers ಕಡಿಮೆಯಾದರೆ ಎಚ್ಚರಿಸುತ್ತದೆ.</li><li>15 ನೇ ದಿನ, agent campaign report ತೆಗೆದು ನಿಮ್ಮ production access ಉತ್ತರಗಳ ಡ್ರಾಫ್ಟ್ ಮಾಡುತ್ತದೆ. ನೀವು ಅವನ್ನು ಪರಿಶೀಲಿಸಿ Apply for production ಕ್ಲಿಕ್ ಮಾಡುತ್ತೀರಿ.</li></ol>
 
+
 </section>
 
 <section id="safety">
 <h2>ಸುರಕ್ಷತಾ ಟಿಪ್ಪಣಿಗಳು</h2>
 
 <ul><li>Tokens ಅನ್ನು git ನಿಂದ ಹೊರಗಿಡಿ. ನಿಮ್ಮ client ನ secret store ನಲ್ಲಿ ಅಥವಾ environment variable ನಲ್ಲಿ ಇಡಿ.</li><li>ನಮ್ಮ ಕಡೆ tokens hash ರೂಪದಲ್ಲಿ ಮಾತ್ರ ಸಂಗ್ರಹವಾಗುತ್ತವೆ, ಮತ್ತು ಪ್ರತಿ ಖಾತೆಗೆ 10 ಕ್ಕೆ ಸೀಮಿತ. ಬಳಸದ token ಅನ್ನು ರದ್ದುಪಡಿಸಿ.</li><li>ಸಲ್ಲಿಸುವ ಮೊದಲು, agent ನಿಮ್ಮ production ಫಾರ್ಮ್‌ನಲ್ಲಿ ಬರೆದದ್ದನ್ನು ಓದಿ. ನಿಮ್ಮ ಟೆಸ್ಟ್ ಅನ್ನು ಸತ್ಯವಾಗಿ ವಿವರಿಸಬೇಕೆಂದು Google ಕೇಳುತ್ತದೆ.</li></ul>
+
 
 
 </section>

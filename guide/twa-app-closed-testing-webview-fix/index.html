@@ -42,6 +42,7 @@
 <ul><li><b>TWA:</b> Chrome draws your site full screen. Your app is a thin launcher. It is what PWABuilder and Bubblewrap produce, and it needs Digital Asset Links to hide the address bar.</li><li><b>WebView / Capacitor:</b> your app draws the screen itself and shows your web content inside it. You can add native features and your app is the one in the foreground.</li></ul>
 
 
+
 </section>
 
 <section id="switch">
@@ -50,6 +51,7 @@
 
 <ol><li>Keep your site. Nothing about your website changes.</li><li>Keep the same application ID if the TWA is already on a closed track, so you do not restart the count; otherwise start the new app with the ID you will keep.</li><li>Add Capacitor: npx cap init, npm i @capacitor/android, npx cap add android. Point server.url at your live HTTPS site, or bundle your build folder as webDir.</li><li>Raise the version code above the TWA release, build a signed .aab in Android Studio and upload it as a new release on the same closed track.</li><li>Testers who are already opted in keep their opt-in; they receive the update from Google Play.</li></ol>
 <pre class="prompt" tabindex="0">I have a Trusted Web Activity app for my website. Convert my project to a Capacitor Android app that shows the same site. Use the same application ID as the TWA, add @capacitor/core, @capacitor/cli and @capacitor/android, create capacitor.config.ts, and give me the exact commands and Android Studio steps to build a signed Android App Bundle with a higher versionCode than my current release.</pre><p><button type="button" class="ghost" data-copy="I have a Trusted Web Activity app for my website. Convert my project to a Capacitor Android app that shows the same site. Use the same application ID as the TWA, add @capacitor/core, @capacitor/cli and @capacitor/android, create capacitor.config.ts, and give me the exact commands and Android Studio steps to build a signed Android App Bundle with a higher versionCode than my current release." onclick="navigator.clipboard&&navigator.clipboard.writeText(this.dataset.copy);var t=this.textContent;this.textContent='Copied';setTimeout(()=>this.textContent=t,1500)">Copy</button></p>
+
 </section>
 
 <section id="closed">
@@ -58,12 +60,14 @@
 
 <ol><li>In Play Console, create the app (name, default language, app or game, free or paid) and fill in the declarations Google asks for.</li><li>Open Test and release, then Testing, then Closed testing. Create a release and upload your signed .aab file.</li><li>Under Testers, add an email list or a Google Group. If you use Tester Exchange, the group to add is testerexchange-testers@googlegroups.com and we add our testers to it.</li><li>Check Countries / regions includes the countries your testers live in.</li><li>Send the release for review. When the app status is Published, share the opt-in link; each tester must open it and accept.</li><li>Keep at least 12 testers opted in for 14 consecutive days. Aim for 15 so one dropout does not move your date.</li><li>When the Dashboard shows the Apply for production button, apply and answer the three parts of the form.</li></ol>
 <p>No friends with Android phones? Tester Exchange gives you real people on their own phones, each day they open your app is recorded, and dropouts are replaced. You can also test other developers' apps free at https://testerexchange.com/earn and each app you test brings a tester to yours.</p><div class="cta pitch"><span>Recruit Android testers and follow their progress. Pay once or earn credits by testing other apps.</span><a class="btn" href="https://testerexchange.com/?lang=en&amp;testers=12#buy">Get 12 testers</a></div>
+
 </section>
 
 <section id="mistakes">
 <h2>Common mistakes</h2>
 
 <ul><li>Do not create a new application ID just to change shells; that restarts everything.</li><li>Do not remove testers from the track while you switch.</li><li>Do not skip a real-device test: a WebView app can behave differently from Chrome (for example with sign-in pop-ups).</li><li>Keep the Digital Asset Links file in place only if you still ship a TWA.</li></ul>
+
 
 
 </section>

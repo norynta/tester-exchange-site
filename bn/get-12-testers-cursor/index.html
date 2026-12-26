@@ -96,6 +96,7 @@
 
 <ol><li>Cursor-এর এজেন্টকে বলুন আপনার মডিউলের build.gradle.kts-এ রিলিজ সাইনিং কনফিগার করতে (storeFile, storePassword, keyAlias ও keyPassword সহ একটি signingConfigs ব্লক, release বিল্ড টাইপে সেট করা)। পাসওয়ার্ড git-এর বাইরে রাখুন (Android-এর বিল্ড ডকুমেন্টেশন: https://developer.android.com/build/building-cmdline)।</li><li>টার্মিনালে ./gradlew bundleRelease চালান। Gradle বান্ডল বিল্ড ও সাইন করে; .aab সাধারণত app/build/outputs/bundle/release/-এর নিচে থাকে, তবে নিজের বিল্ড আউটপুট দেখে নিন।</li><li>আপনার কাছে না থাকলে keytool দিয়ে একটি keystore বানান এবং তার ব্যাকআপ রাখুন। প্রথম রিলিজ আপলোডের সময় Google Play App Signing দেওয়া হয়।</li></ol>
 
+
 </section>
 
 <section id="track">
@@ -104,12 +105,14 @@
 
 <ol><li>Test and release &gt; Testing &gt; Closed testing খুলুন, তারপর Create track (বা Manage track) ক্লিক করুন।</li><li>Create new release ক্লিক করুন, .aab আপলোড করুন, রিলিজের নাম ও নোট যোগ করুন, Save as draft, Next, তারপর Start rollout (ধাপগুলো https://support.google.com/googleplay/android-developer/answer/9859348 থেকে)।</li><li>আগে Dashboard-এ অ্যাপ সেটআপের কাজগুলো শেষ করুন, নইলে রিলিজ বোতাম নিষ্ক্রিয় থাকবে।</li></ol>
 
+
 </section>
 
 <section id="testers">
 <h2>৩. আপনার ১২ জন টেস্টার পান: আগে বিনামূল্যে, পরে পেইড</h2>
 
 <ul><li><b>বিনামূল্যের পথ:</b> ফোনে https://testerexchange.com/earn খুলুন এবং আপনাকে দেওয়া অ্যাপগুলো টেস্ট করুন। আপনি যে অ্যাপ টেস্ট করবেন তার বিনিময়ে আপনার অ্যাপে একজন টেস্টার আসবে।</li><li><b>পেইড পথ:</b> একবার পেমেন্ট করুন, টেস্টার স্বয়ংক্রিয়ভাবে নির্ধারিত হবে। বর্তমান দাম https://testerexchange.com/llms.txt -এ তালিকাভুক্ত আছে।</li><li>১২ জনের বদলে ১৫ জন টেস্টার চান, যাতে একজন ছেড়ে গেলে আপনি Google-এর ন্যূনতম সংখ্যার নিচে না নামেন।</li></ul>
+
 
 
 </section>
@@ -122,6 +125,7 @@
 
 
 
+
 </section>
 
 <section id="ask">
@@ -130,11 +134,13 @@
 <ul><li>“com.example.app-এর জন্য Tester Exchange ব্যবহার করে ১৫ জন টেস্টার জোগাড় করো এবং Play Console-এ আমাকে কী করতে হবে বলো।”</li><li>“com.example.app-এর জন্য আমার Tester Exchange ক্যাম্পেইন দেখো এবং গতকাল কতজন টেস্টার সক্রিয় ছিল বলো।”</li><li>“ক্যাম্পেইন রিপোর্ট নাও এবং আসল সংখ্যার ভিত্তিতে আমার প্রোডাকশন অ্যাক্সেসের উত্তরের খসড়া করো।”</li></ul>
 
 <p>প্রধান টুল হলো get_testers: এটি অ্যাপ যোগ করে, তার টেস্ট চালু করে এবং শুধু মানুষই যা করতে পারে সেই ধাপগুলো ফেরত দেয়, যেমন Play Console-এ টেস্টারদের Google Group যোগ করা। এজেন্ট আপনার হয়ে পেমেন্ট করতে বা Apply for production ক্লিক করতে পারে না।</p>
+
 </section>
 
 <section id="rest">
 <h2>MCP নেই? HTTP API ব্যবহার করুন</h2>
 <p>https://testerexchange.com/agents/ -এ তালিকাভুক্ত পাবলিক apikey হেডার এবং {&quot;p_token&quot;:&quot;tx_YOUR_TOKEN&quot;,&quot;p_action&quot;:&quot;get_testers&quot;,&quot;p_args&quot;:{&quot;package_name&quot;:&quot;com.example.app&quot;}} বডি দিয়ে https://vvrlxzbngxfxddywidoq.supabase.co/rest/v1/rpc/agent_call -এ POST করুন। স্কিমা https://testerexchange.com/openapi.json -এ আছে। আরও টুল: https://testerexchange.com/guide/ai-builders/ ।</p>
+
 
 
 

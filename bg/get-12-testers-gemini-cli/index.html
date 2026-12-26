@@ -96,6 +96,7 @@
 
 <ol><li>Помоли агента на Gemini CLI да настрои release подписването в build.gradle.kts на модула ти (блок signingConfigs със storeFile, storePassword, keyAlias и keyPassword, зададен за release build type). Не записвай паролите в git (документацията за build на Android: https://developer.android.com/build/building-cmdline).</li><li>Изпълни ./gradlew bundleRelease в терминала. Gradle компилира и подписва пакета; .aab обикновено се появява в app/build/outputs/bundle/release/, но провери собствения си изход от build.</li><li>Създай keystore с keytool, ако нямаш, и направи резервно копие. Google Play App Signing се предлага при качването на първото ти издание.</li></ol>
 
+
 </section>
 
 <section id="track">
@@ -104,12 +105,14 @@
 
 <ol><li>Отвори Test and release &gt; Testing &gt; Closed testing, после Create track (или Manage track).</li><li>Натисни Create new release, качи .aab, добави име и бележки към изданието, Save as draft, Next, после Start rollout (стъпките са от https://support.google.com/googleplay/android-developer/answer/9859348).</li><li>Първо изпълни задачите за настройка на приложението от Dashboard, иначе бутонът за издание остава неактивен.</li></ol>
 
+
 </section>
 
 <section id="testers">
 <h2>3. Вземи 12-те си тестери: първо безплатно, после платено</h2>
 
 <ul><li><b>Безплатен път:</b> отвори https://testerexchange.com/earn на телефона си и тествай приложенията, които ти се дават. Всяко приложение, което тестваш, води тестер до твоето.</li><li><b>Платен път:</b> плати веднъж и тестерите се разпределят автоматично. Актуалните цени са на https://testerexchange.com/llms.txt.</li><li>Поискай 15 тестери вместо 12, за да не те остави един отпаднал под минимума на Google.</li></ul>
+
 
 
 </section>
@@ -122,6 +125,7 @@
 
 
 
+
 </section>
 
 <section id="ask">
@@ -130,11 +134,13 @@
 <ul><li>„Използвай Tester Exchange, за да вземеш 15 тестери за com.example.app, и ми кажи какво трябва да направя в Play Console.“</li><li>„Провери кампанията ми в Tester Exchange за com.example.app и ми кажи колко тестери са били активни вчера.“</li><li>„Изтегли отчета на кампанията и състави отговорите ми за достъп до продукция от реалните числа.“</li></ul>
 
 <p>Основният инструмент е get_testers: той добавя приложението, отваря теста му и връща стъпките, които може да направи само човек, като добавянето на Google групата на тестерите в Play Console. Агентът не може да плати или да натисне Apply for production вместо теб.</p>
+
 </section>
 
 <section id="rest">
 <h2>Без MCP? Използвай HTTP API</h2>
 <p>POST към https://vvrlxzbngxfxddywidoq.supabase.co/rest/v1/rpc/agent_call с публичния хедър apikey, изброен на https://testerexchange.com/agents/, и тяло {&quot;p_token&quot;:&quot;tx_YOUR_TOKEN&quot;,&quot;p_action&quot;:&quot;get_testers&quot;,&quot;p_args&quot;:{&quot;package_name&quot;:&quot;com.example.app&quot;}}. Схемата е на https://testerexchange.com/openapi.json. Още инструменти: https://testerexchange.com/guide/ai-builders/.</p>
+
 
 
 

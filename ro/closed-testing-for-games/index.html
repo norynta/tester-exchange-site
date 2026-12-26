@@ -97,6 +97,7 @@
 <ul><li><b>Compatibilitatea dispozitivelor:</b> testerii văd „dispozitivul tău nu este compatibil” și nu pot instala.</li><li><b>Dimensiunea descărcării:</b> o primă descărcare mare pe date mobile îi descurajează pe testeri.</li><li><b>Durata sesiunii:</b> oamenii nu vor juca un nivel de 20 de minute în fiecare zi timp de două săptămâni.</li><li><b>Lipsa de conținut:</b> un vertical slice cu un singur nivel rămâne fără ce face până în ziua a treia.</li></ul>
 
 
+
 </section>
 
 <section id="build">
@@ -105,6 +106,7 @@
 <ul><li><b>Unity:</b> construiește un Android App Bundle (.aab), folosește IL2CPP cu ARM64 activat (Google Play cere suport pe 64 de biți) și setează un nivel minim de API care nu exclude mai multe telefoane decât e nevoie. Dacă build-ul e mare, folosește Play Asset Delivery în loc de o singură descărcare uriașă.</li><li><b>Unreal Engine:</b> împachetează pentru Android ca App Bundle cu arm64, verifică nivelurile SDK țintă și minim în Project Settings și păstrează prima descărcare mică mutând conținutul opțional în asset pack-uri.</li><li><b>Godot:</b> folosește șablonul de export Android cu build Gradle activat și exportă ca AAB. Asigură-te că arm64-v8a este inclus și testează renderer-ul pe un telefon slab, deoarece unele dispozitive se descurcă mai bine cu renderer-ul Compatibility decât cu Forward+ sau Mobile.</li><li><b>Toate motoarele:</b> ține cont de nivelul de API pe care Google Play îl cere acum pentru aplicațiile noi și semnează cu Play App Signing.</li></ul>
 
 <p>După încărcare, deschide Catalogul de dispozitive (Device catalog) din Play Console ca să vezi câte dispozitive acceptă build-ul tău. Dacă o parte mare e exclusă, rezolvă înainte să sosească testerii.</p>
+
 </section>
 
 <section id="setup">
@@ -113,6 +115,7 @@
 
 <ol><li>Creează sau deschide canalul de testare închisă: Testează și lansează, apoi Testare, apoi Testare închisă.</li><li>Adaugă țările în care locuiesc testerii tăi.</li><li>Adaugă testeri printr-o listă de e-mailuri sau un Google Group. Cu Tester Exchange, adaugă testerexchange-testers@googlegroups.com.</li><li>Încarcă .aab-ul, trimite versiunea la verificare și așteaptă să apară ca Publicată.</li><li>Distribuie linkul de înscriere. Prima dată, poate dura câteva ore până începe să funcționeze.</li></ol>
 <p>Dacă testerii raportează „aplicația nu este disponibilă”, vezi ghidul despre remedierea acestei probleme. Acoperă conturile greșite, țările și canalele nepublicate.</p>
+
 </section>
 
 <section id="players">
@@ -121,12 +124,14 @@
 <ul><li><b>Zilele 1-3:</b> să termine tutorialul și primul nivel. Să raporteze orice li se pare confuz.</li><li><b>Zilele 4-7:</b> să joace o sesiune scurtă pe zi; să încerce setările, sunetul, controalele și pauza.</li><li><b>Zilele 8-11:</b> să încerce un build nou cu remedieri; să rejoace un nivel ca să vadă dacă se simte mai bine.</li><li><b>Zilele 12-14:</b> să joace cel mai greu conținut disponibil și să raporteze blocări, lag sau consum mare de baterie.</li></ul>
 
 <p>Dacă jocul tău are recompense zilnice, o provocare zilnică scurtă sau un mod rapid, îndrumă testerii spre ele. Se potrivesc firesc ritmului zilnic.</p>
+
 </section>
 
 <section id="engage">
 <h2>Arată implicarea</h2>
 
 <ul><li>Lansează cel puțin o actualizare în timpul testului, ideal două. Remedierea unei blocări raportate este cea mai bună poveste pentru formularul de producție.</li><li>Folosește Android vitals și raportul pre-lansare din Play Console ca să găsești blocări și ANR-uri pe dispozitive reale.</li><li>Colectează feedback scris printr-un formular simplu: modelul dispozitivului, ce a făcut testerul, ce s-a întâmplat.</li><li>Ține un jurnal cu testerii activi zilnic, sesiunile, bug-urile găsite și build-urile lansate.</li></ul>
+
 
 
 </section>
@@ -138,11 +143,13 @@
 
 
 
+
 </section>
 
 <section id="testers">
 <h2>Cum obții destui jucători</h2>
 <p>Cere 15 testeri, nu 12, pentru că unii jucători renunță repede la jocuri. Tester Exchange trimite oameni reali care joacă pe propriile telefoane Android și arată utilizarea zilnică a fiecărui tester: 19,99 USD pentru 12, 29,99 USD pentru 15 sau 59,99 USD pentru 25, plătit o singură dată. Poți obține testeri și gratuit, testând aplicațiile și jocurile altor dezvoltatori la https://testerexchange.com/earn.</p>
+
 
 
 

@@ -97,6 +97,7 @@
 <ul><li><b>Eszközkompatibilitás:</b> a tesztelők az „Az eszközöd nem kompatibilis” üzenetet látják, és nem tudnak telepíteni.</li><li><b>Letöltési méret:</b> a mobilnetes, nagy első letöltés elriasztja a tesztelőket.</li><li><b>Játékmenet hossza:</b> senki sem fog két héten át minden nap egy 20 perces pályát játszani.</li><li><b>Tartalomhiány:</b> egy egypályás vertikális szelet a harmadik napra kifogy a tennivalókból.</li></ul>
 
 
+
 </section>
 
 <section id="build">
@@ -105,6 +106,7 @@
 <ul><li><b>Unity:</b> készíts Android App Bundle-t (.aab), használj IL2CPP-t bekapcsolt ARM64-gyel (a Google Play megköveteli a 64 bites támogatást), és olyan minimális API-szintet állíts be, amely nem zár ki több telefont a szükségesnél. Ha nagy a buildod, egyetlen óriási letöltés helyett használd a Play Asset Delivery-t.</li><li><b>Unreal Engine:</b> csomagold Androidra App Bundle-ként arm64-gyel, ellenőrizd a célzott és a minimális SDK-szintet a Project Settingsben, és tartsd kicsin az első letöltést azzal, hogy az opcionális tartalmat asset csomagokba teszed.</li><li><b>Godot:</b> használd az Android exportsablont bekapcsolt Gradle-build mellett, és exportálj AAB-ként. Győződj meg róla, hogy az arm64-v8a benne van, és teszteld a renderert egy gyengébb telefonon, mert egyes eszközök a Compatibility renderert jobban kezelik, mint a Forward+ vagy a Mobile rendert.</li><li><b>Minden motornál:</b> célozd azt az API-szintet, amelyet a Google Play jelenleg megkövetel az új appoktól, és írd alá a Play App Signinggal.</li></ul>
 
 <p>A feltöltés után nyisd meg az Eszközkatalógust a Play Console-ban, és nézd meg, hány eszközt támogat a buildod. Ha az eszközök nagy részét kizárja, javítsd ki, mielőtt a tesztelők megérkeznek.</p>
+
 </section>
 
 <section id="setup">
@@ -113,6 +115,7 @@
 
 <ol><li>Hozd létre vagy nyisd meg a zárt sávot: Tesztelés és kiadás, majd Tesztelés, majd Zárt tesztelés.</li><li>Add hozzá azokat az országokat, ahol a tesztelőid élnek.</li><li>Adj hozzá tesztelőket e-mail-listával vagy Google Grouppal. A Tester Exchange-nél add hozzá a testerexchange-testers@googlegroups.com címet.</li><li>Töltsd fel az .aab fájlt, küldd el a kiadást ellenőrzésre, és várd meg, amíg Közzétéve állapotú lesz.</li><li>Oszd meg a feliratkozási linket. Az első alkalommal több órába is telhet, mire működni kezd.</li></ol>
 <p>Ha a tesztelők az „app nem érhető el” hibát jelzik, nézd meg a javításáról szóló útmutatót. Kitér a rossz fiókokra, az országokra és a közzé nem tett sávokra.</p>
+
 </section>
 
 <section id="players">
@@ -121,12 +124,14 @@
 <ul><li><b>1–3. nap:</b> fejezzék be a bevezetőt és az első pályát. Jelentsenek mindent, ami zavaros.</li><li><b>4–7. nap:</b> naponta egy rövid játékmenet; próbálják ki a beállításokat, a hangot, az irányítást és a szüneteltetést.</li><li><b>8–11. nap:</b> próbáljanak ki egy új buildet a javításokkal; játsszanak újra egy pályát, hogy lássák, jobb-e az érzet.</li><li><b>12–14. nap:</b> játsszák végig a legnehezebb elérhető tartalmat, és jelentsék az összeomlásokat, a lagot vagy az akkumulátor-lemerülést.</li></ul>
 
 <p>Ha a játékodban vannak napi jutalmak, rövid napi kihívás vagy gyors mód, irányítsd oda a tesztelőket. Természetesen illeszkedik a napi ritmushoz.</p>
+
 </section>
 
 <section id="engage">
 <h2>Mutasd meg az aktivitást</h2>
 
 <ul><li>Adj ki legalább egy frissítést a teszt alatt, lehetőleg kettőt. Egy jelentett összeomlás javítása a legjobb történet az éles hozzáférési űrlaphoz.</li><li>Használd az Android vitalst és az előzetes indítási jelentést (pre-launch report) a Play Console-ban, hogy megtaláld az összeomlásokat és az ANR-eket valódi eszközökön.</li><li>Gyűjts írásos visszajelzést egy egyszerű űrlapon: eszköztípus, mit csinált, mi történt.</li><li>Vezess naplót a napi aktív tesztelőkről, a játékmenetekről, a talált hibákról és a kiadott buildekről.</li></ul>
+
 
 
 </section>
@@ -138,11 +143,13 @@
 
 
 
+
 </section>
 
 <section id="testers">
 <h2>Elég játékos szerzése</h2>
 <p>Kérj 15 tesztelőt 12 helyett, mert a játékosok közül néhányan gyorsan lemorzsolódnak. A Tester Exchange valódi embereket küld, akik a saját Android-telefonjukon játszanak, és minden tesztelőnél látod a napi használatot: 19,99 dollár 12-ért, 29,99 dollár 15-ért vagy 59,99 dollár 25-ért, egyszeri fizetéssel. Tesztelőket ingyen is szerezhetsz más fejlesztők appjainak és játékainak tesztelésével a https://testerexchange.com/earn oldalon.</p>
+
 
 
 

@@ -96,6 +96,7 @@
 <ul><li><b>Umsizi angakwenza:</b> ukwengeza i-app yakho, ukuvula umkhankaso wabahloli, ukusebenzisa amakhredithi akho, ukuhlola ukuthi bangaki abahloli abasebenzayo, ukumisa noma ukuvala umkhankaso, ukuthola umbiko womsebenzi wansuku zonke nokusiza ukubhala izimpendulo zokufinyelela ku-production kuwo.</li><li><b>Umuntu kufanele enze:</b> ukwengeza i-Google Group yabahloli ku-track yokuhlola okuvaliwe ku-Play Console, ukushicilela ukukhishwa, ukukhokhela amakhredithi (ukukhokha kwenziwa njalo ku-browser yomuntu) nokuchofoza i-Apply for production.</li><li><b>Akekho ongakwenza ngokuzenzakalelayo:</b> izinsuku ezingu-14 zokusetshenziswa kwangempela. Lokho kwenziwa abantu bangempela emafonini abo e-Android, okuyiyona nhloso yomthetho we-Google.</li></ul>
 
 
+
 </section>
 
 <section id="token">
@@ -103,6 +104,7 @@
 
 
 <ol><li>Ngena ku-https://testerexchange.com/api.</li><li>Dala i-token yomuntu siqu. Iqala ngo-tx_. Ikopishe manje bese uyigcina njengephasiwedi.</li><li>Ama-token angahoxiswa noma inini. I-token ingasebenzisa amakhredithi kumikhankaso, kodwa ayikwazi ukukhokha, ukukhipha imali noma ukususa i-akhawunti yakho.</li></ol>
+
 
 </section>
 
@@ -116,12 +118,14 @@
 
 
 
+
 </section>
 
 <section id="tool">
 <h2>3. Ithuluzi elilodwa lokuqala: get_testers</h2>
 <p>Awudingi ukufunda uhlu lonke lwamathuluzi. Ithuluzi eliyinhloko yi-<b>get_testers(package_name, name?)</b>. Ucingo olulodwa lwengeza i-app yakho, luvula ukuhlola kwayo, lusebenzisa amakhredithi akho futhi lubuyisa inqubekela phambili yakho namasinyathelo kuphela umuntu angawenza, njengokwengeza i-Google Group ku-Play Console. Lubize futhi noma inini ukuze uhlole inqubekela phambili.</p>
 <p>Amanye amathuluzi ayinakekela imininingwane: my_apps, campaign_report (abahloli, umsebenzi wansuku zonke, impendulo nedatha yokufinyelela ku-production), add_testers, set_campaign_status (misa, qalisa kabusha noma vala; amakhredithi angasetshenzisiwe abuyela ebhalansini yakho), share_kit ne-buy_credits_links, ebuyisa izixhumanisi zokukhokha zomuntu ukuthi akhokhe.</p>
+
 
 
 
@@ -133,12 +137,14 @@
 <ul><li>&quot;Get 15 testers for com.example.app and tell me what I need to do in Play Console.&quot;</li><li>&quot;Check my Tester Exchange campaign for com.example.app. How many testers were active each day this week?&quot;</li><li>&quot;Pull the campaign report and draft my production access answers. Use only the real numbers.&quot;</li><li>&quot;Close the campaign for com.example.app now that production access is approved.&quot;</li></ul>
 
 <p>Cela abahloli abangu-15 kunokuba abangu-12, ukuze osholayo angakuncishisi ngaphansi kwesilinganiso esiphansi se-Google.</p>
+
 </section>
 
 <section id="http">
 <h2>I-HTTP API yama-script ne-CI</h2>
 <p>Uma ithuluzi lakho lingaluzwa i-MCP, sebenzisa indawo ye-HTTP: POST https://vvrlxzbngxfxddywidoq.supabase.co/rest/v1/rpc/agent_call. Umzimba yi-JSON ene-p_token (i-token yakho ye-tx_), p_action (isibonelo help, my_apps noma start_campaign) ne-p_args (isibonelo package_name nenani labahloli). Thumela i-header ye-apikey yomphakathi ekhonjiswe emibhalweni.</p>
 <p>Kuqala sebenzisa isenzo se-help: sibuyisa zonke izenzo nezimpikiswano zazo. Uhlaka oluphelele luku-https://testerexchange.com/openapi.json, olusebenza nezenzo ze-custom GPT ye-ChatGPT namanye amathuluzi e-OpenAPI.</p>
+
 
 
 
@@ -150,6 +156,7 @@
 
 
 
+
 </section>
 
 <section id="flow">
@@ -158,12 +165,14 @@
 
 <ol><li>Ulayisha i-.aab yakho yokuqala ku-track yokuhlola okuvaliwe ku-Play Console.</li><li>Umsizi wakho ubiza i-get_testers ngegama le-package lakho futhi ukutshela ukuthi wengeze testerexchange-testers@googlegroups.com ngaphansi kwe-Google Groups ku-track yokuhlola okuvaliwe.</li><li>Wengeza iqembu, ugcine, futhi uqinisekise ukuthi ukukhishwa kushicilelwe.</li><li>Uma ungenawo amakhredithi, umsizi ukunikeza isixhumanisi sokukhokha. Ukhokha ($19.99 ngabahloli abangu-12, $29.99 ngabangu-15, $59.99 ngabangu-25) noma uzuze amakhredithi mahhala ngokuhlola ama-app abanye ku-https://testerexchange.com/earn.</li><li>Abahloli bangempela bafaka futhi basebenzise i-app yakho izinsuku ezingu-14. Umsizi wakho uhlola inqubekela phambili nsuku zonke futhi ukuxwayise uma abahloli abasebenzayo behla.</li><li>Ngosuku lwe-15, umsizi uthola umbiko womkhankaso futhi abhale izimpendulo zakho zokufinyelela ku-production. Uzibuyekeza bese uchofoza i-Apply for production.</li></ol>
 
+
 </section>
 
 <section id="safety">
 <h2>Amanothi okuphepha</h2>
 
 <ul><li>Gcina ama-token ngaphandle kwe-git. Wafake esitolo senkomba yeklayenti lakho noma ku-environment variable.</li><li>Ama-token agcinwa njengama-hash kuphela ohlangothini lwethu futhi anqunyelwe ku-10 nge-akhawunti. Hoxisa noma iyiphi i-token ongasayisebenzisi.</li><li>Funda okubhalwa umsizi efomini lakho le-production ngaphambi kokuthumela. I-Google ikucela ukuthi uchaze ukuhlola kwakho ngeqiniso.</li></ul>
+
 
 
 </section>

@@ -96,6 +96,7 @@
 <ul><li><b>Agent nwere ike:</b> itinye app gị, imepe mkpọsa ndị nnwale, itinye kredit gị, ilele ndị nnwale ole na-arụ ọrụ, ịkwụsị ma ọ bụ imechi mkpọsa, ịdọta akụkọ ọrụ kwa ụbọchị ma nyere aka dee azịza production access site na ya.</li><li><b>Mmadụ ga-eme:</b> ịgbakwunye Google Group nke ndị nnwale na track emechiri emechi na Play Console, ibipụta ntọhapụ ahụ, ịkwụ ụgwọ maka kredit (ịkwụ ụgwọ na-eme mgbe niile na ihe nchọgharị mmadụ) na ịpị Apply for production.</li><li><b>Onweghị onye nwere ike ime ya na-akpaghị aka:</b> ụbọchị 14 nke ojiji n'ezie. Ndị mmadụ n'ezie na-eme ya na ekwentị Android nke ha, nke bụ isi ihe Iwu Google.</li></ul>
 
 
+
 </section>
 
 <section id="token">
@@ -103,6 +104,7 @@
 
 
 <ol><li>Banye na https://testerexchange.com/api.</li><li>Mepụta token nkeonwe. Ọ na-amalite na tx_. Detuo ya ugbu a ma chekwaa ya dị ka paswọọdụ.</li><li>Enwere ike ịkagbu token oge ọ bụla. Token nwere ike ịmefu kredit na mkpọsa, mana ọ nweghị ike ịkwụ ụgwọ, wepụta ego ma ọ bụ hichapụ akaụntụ gị.</li></ol>
+
 
 </section>
 
@@ -116,12 +118,14 @@
 
 
 
+
 </section>
 
 <section id="tool">
 <h2>3. Otu ngwaọrụ ị ga-amalite na ya: get_testers</h2>
 <p>Ọ dị gị mkpa ịmụ ndepụta ngwaọrụ niile. Isi ngwaọrụ bụ <b>get_testers(package_name, name?)</b>. Otu oku na-atinye app gị, na-emepe nnwale ya, na-etinye kredit gị ma weghachite ọganihu gị yana nzọụkwụ naanị mmadụ nwere ike ime, dịka ịgbakwunye Google Group na Play Console. Kpọọ ya ọzọ oge ọ bụla iji lelee ọganihu.</p>
 <p>Ngwaọrụ ndị ọzọ na-ekpuchi nkọwa: my_apps, campaign_report (ndị nnwale, ọrụ kwa ụbọchị, nzaghachi na data production-access), add_testers, set_campaign_status (kwụsị, gaa n'ihu ma ọ bụ mechie; a na-eweghachi kredit ejighị na ngụkọta gị), share_kit na buy_credits_links, nke na-enye njikọ checkout ka mmadụ kwụọ ụgwọ.</p>
+
 
 
 
@@ -133,12 +137,14 @@
 <ul><li>&quot;Get 15 testers for com.example.app and tell me what I need to do in Play Console.&quot;</li><li>&quot;Check my Tester Exchange campaign for com.example.app. How many testers were active each day this week?&quot;</li><li>&quot;Pull the campaign report and draft my production access answers. Use only the real numbers.&quot;</li><li>&quot;Close the campaign for com.example.app now that production access is approved.&quot;</li></ul>
 
 <p>Rịọ 15 ndị nnwale kama 12, ka onye hapụrụ ghara ịdọpụ gị n'okpuru opekata mpe nke Google.</p>
+
 </section>
 
 <section id="http">
 <h2>HTTP API maka scripts na CI</h2>
 <p>Ọ bụrụ na ngwaọrụ gị anaghị asụ MCP, jiri HTTP endpoint: POST https://vvrlxzbngxfxddywidoq.supabase.co/rest/v1/rpc/agent_call. Ahụ ya bụ JSON nwere p_token (token tx_ gị), p_action (dịka help, my_apps ma ọ bụ start_campaign) na p_args (dịka package_name na ọnụọgụ ndị nnwale). Zipu apikey header ọha egosiri na akwụkwọ ahụ.</p>
 <p>Buru ụzọ kpọọ action help: ọ na-eweghachi action niile na arguments ha. Schema zuru ezu dị na https://testerexchange.com/openapi.json, nke na-arụ ọrụ na ChatGPT custom GPT actions na ngwaọrụ OpenAPI ndị ọzọ.</p>
+
 
 
 
@@ -150,6 +156,7 @@
 
 
 
+
 </section>
 
 <section id="flow">
@@ -158,12 +165,14 @@
 
 <ol><li>I butere .aab mbụ gị na track emechiri emechi na Play Console.</li><li>Agent gị na-akpọ get_testers maka aha package gị ma gwa gị ka ị gbakwunye testerexchange-testers@googlegroups.com n'okpuru Google Groups na track emechiri emechi.</li><li>Ị na-agbakwunye otu ahụ, chekwaa, ma hụ na e bipụtara ntọhapụ ahụ.</li><li>Ọ bụrụ na ị nweghị kredit, agent na-enye gị njikọ checkout. Ị na-akwụ ụgwọ ($19.99 maka ndị nnwale 12, $29.99 maka 15, $59.99 maka 25) ma ọ bụ nweta kredit n'efu site n'ịnwale app ndị ọzọ na https://testerexchange.com/earn.</li><li>Ndị nnwale n'ezie na-etinye ma jiri app gị ruo ụbọchị 14. Agent gị na-elele ọganihu kwa ụbọchị ma dọọ gị aka na ntị ma ndị nnwale na-arụ ọrụ na-ebelata.</li><li>Na ụbọchị 15, agent na-adọta akụkọ mkpọsa ma dee azịza production access gị. Ị na-enyocha ha ma pịa Apply for production.</li></ol>
 
+
 </section>
 
 <section id="safety">
 <h2>Ihe nchekwa</h2>
 
 <ul><li>Hapụ tokens na git. Debe ha na ebe nchekwa nzuzo nke client gị ma ọ bụ na environment variable.</li><li>A na-echekwa tokens naanị dị ka hashes n'akụkụ anyị, ma ha dị oke 10 kwa akaụntụ. Kagbuo token ọ bụla ị na-eji ọzọ.</li><li>Gụọ ihe agent dere na fọm production gị tupu ị zipu ya. Google na-arịọ gị ka ị kọwaa nnwale gị n'eziokwu.</li></ul>
+
 
 
 </section>

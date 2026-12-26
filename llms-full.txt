@@ -147,6 +147,8 @@ Short answer: you can add testers at any time. Each person has their own 14-day 
 2. Send the opt-in link and ask them to accept and install.
 3. Track the new date in your notes. Your earliest apply date is when the 12th tester reaches day 14.
 
+[Write a closed testing invitation](https://reachwren.norynta.com/tools/google-play-tester-invite?utm_source=testerexchange&utm_medium=guide&utm_campaign=add-new-testers-during-closed-test). Our free Reachwren tool checks the link format and drafts a message with one task to try. You send it yourself.
+
 ### What to avoid
 
 - Do not delete the track or remove the list or group during the test.
@@ -267,6 +269,8 @@ Ask the tester to open the Play Store, tap their profile picture and check which
 ### 5. The tester never opted in
 
 Each tester must open the opt-in link and accept, one by one. Sending them the Play Store link alone isn't enough. After they accept, Google shows a link to download the app from Google Play. Testers can't find a closed test by searching the Play Store.
+
+[Write a closed testing invitation](https://reachwren.norynta.com/tools/google-play-tester-invite?utm_source=testerexchange&utm_medium=guide&utm_campaign=app-not-available-for-testers). Our free Reachwren tool checks the link format and drafts a message with one task to try. You send it yourself.
 
 ### 6. Country or device not supported
 
@@ -711,6 +715,8 @@ Short answer: the count only includes people who opened the opt-in link and acce
 
 See the full list in our guide on closed testers seeing "app not available".
 
+[Write a closed testing invitation](https://reachwren.norynta.com/tools/google-play-tester-invite?utm_source=testerexchange&utm_medium=guide&utm_campaign=closed-testing-0-testers-opted-in). Our free Reachwren tool checks the link format and drafts a message with one task to try. You send it yourself.
+
 ### Why it matters for the 14 days
 
 Each tester's 14 days start when they opt in. A tester who never opted in has no clock running, so a 0 on day 3 is a delay you can still fix, but not one that fixes itself. Aim for 15 opted-in testers so a few late joiners do not move your apply date.
@@ -1092,6 +1098,8 @@ Every option below can get you to 12 names on a list. The real question is wheth
 - Developer communities and test-for-test swaps: free, and other developers understand the rule. The catch is coordination: you test their apps in return, and informal swaps often fade after a few days with nobody keeping track.
 - Paid tester services: fast, typically about US$10–35 per app. The risk is testers who opt in but never really open the app, which is exactly what Google flags. Ask how daily use is checked before you pay.
 - Cheap freelance gigs: the lowest price, the highest risk. Fake or inactive accounts and many accounts on one shared device are common, and Google checks engagement, so these testers may not count at all.
+
+[Write a closed testing invitation](https://reachwren.norynta.com/tools/google-play-tester-invite?utm_source=testerexchange&utm_medium=guide&utm_campaign=free-closed-testing-testers). Our free Reachwren tool checks the link format and drafts a message with one task to try. You send it yourself.
 
 ### Tester Exchange: pay once, or test for free
 
@@ -2418,6 +2426,8 @@ Every closed testing track needs a list of who may install the app. Play Console
 - The group requires approval, so testers are stuck waiting.
 - The tester joined the group but never opened the opt-in link and tapped "Become a tester".
 - The release isn't approved yet. Testers can't install until the closed track is live.
+
+[Write a closed testing invitation](https://reachwren.norynta.com/tools/google-play-tester-invite?utm_source=testerexchange&utm_medium=guide&utm_campaign=google-group-vs-email-list). Our free Reachwren tool checks the link format and drafts a message with one task to try. You send it yourself.
 
 ### Frequently asked questions
 

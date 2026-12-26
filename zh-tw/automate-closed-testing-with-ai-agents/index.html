@@ -96,6 +96,7 @@
 <ul><li><b>代理可以：</b>新增你的應用程式、開啟測試人員活動、套用你的點數、查看有多少測試人員活躍、暫停或結束活動、取得每日活動報告，並依據報告協助草擬正式版存取的回答。</li><li><b>必須由人完成：</b>在 Play Console 把測試人員的 Google Group 加入封閉測試版本軌、發布版本、購買點數（結帳一律在真人的瀏覽器中進行），以及按下「申請正式版」。</li><li><b>沒有人能自動化：</b>14 天的真實使用。這要由真人在自己的 Android 手機上完成，這正是 Google 這項規定的重點。</li></ul>
 
 
+
 </section>
 
 <section id="token">
@@ -103,6 +104,7 @@
 
 
 <ol><li>登入 https://testerexchange.com/api。</li><li>建立個人權杖。它以 tx_ 開頭。請立即複製，並像密碼一樣妥善保存。</li><li>權杖可隨時撤銷。權杖可以用點數建立活動，但不能付款、提款或刪除你的帳戶。</li></ol>
+
 
 </section>
 
@@ -116,12 +118,14 @@
 
 
 
+
 </section>
 
 <section id="tool">
 <h2>3. 從這一個工具開始：get_testers</h2>
 <p>你不必學會整個工具清單。主要工具是 <b>get_testers(package_name, name?)</b>。一次呼叫就能新增你的應用程式、開啟測試、套用你的點數，並回傳你的進度，以及只有真人能做的步驟，例如在 Play Console 加入 Google Group。隨時再呼叫一次即可查看進度。</p>
 <p>其他工具負責處理細節：my_apps、campaign_report（測試人員、每日活動、意見回饋與正式版存取資料）、add_testers、set_campaign_status（暫停、繼續或結束；未使用的點數會退回你的餘額）、share_kit，以及 buy_credits_links（回傳結帳連結，由真人付款）。</p>
+
 
 
 
@@ -133,12 +137,14 @@
 <ul><li>「幫 com.example.app 找 15 位測試人員，並告訴我在 Play Console 需要做什麼。」</li><li>「查看我在 Tester Exchange 上 com.example.app 的活動。這週每天有多少測試人員活躍？」</li><li>「取出活動報告並草擬我的正式版存取回答。只能使用真實數字。」</li><li>「正式版存取已核准，現在請結束 com.example.app 的活動。」</li></ul>
 
 <p>請要求 15 位測試人員，而不是 12 位，這樣有人退出也不會讓你低於 Google 的最低要求。</p>
+
 </section>
 
 <section id="http">
 <h2>給腳本與 CI 使用的 HTTP API</h2>
 <p>如果你的工具不支援 MCP，請使用 HTTP 端點：POST https://vvrlxzbngxfxddywidoq.supabase.co/rest/v1/rpc/agent_call。內容為 JSON，包含 p_token（你的 tx_ 權杖）、p_action（例如 help、my_apps 或 start_campaign）和 p_args（例如 package_name 和測試人員人數）。請帶上文件中提供的公開 apikey 標頭。</p>
 <p>請先呼叫 help 動作：它會回傳所有動作與其參數。完整的結構描述位於 https://testerexchange.com/openapi.json，可搭配 ChatGPT 自訂 GPT 動作與其他 OpenAPI 工具使用。</p>
+
 
 
 
@@ -150,6 +156,7 @@
 
 
 
+
 </section>
 
 <section id="flow">
@@ -158,12 +165,14 @@
 
 <ol><li>你在 Play Console 把第一個 .aab 上傳到封閉測試版本軌。</li><li>你的代理針對你的套件名稱呼叫 get_testers，並告訴你在封閉測試版本軌的 Google Groups 下加入 testerexchange-testers@googlegroups.com。</li><li>你加入該群組、儲存，並確認版本已發布。</li><li>如果你的點數不足，代理會給你結帳連結。你可以付費（12 位測試人員 $19.99、15 位 $29.99、25 位 $59.99），或到 https://testerexchange.com/earn 測試其他應用程式，免費賺取點數。</li><li>真人測試人員安裝並使用你的應用程式 14 天。你的代理每天檢查進度，並在活躍測試人員減少時提醒你。</li><li>第 15 天，代理取出活動報告並草擬你的正式版存取回答。你檢查後按下「申請正式版」。</li></ol>
 
+
 </section>
 
 <section id="safety">
 <h2>安全注意事項</h2>
 
 <ul><li>不要把權杖放進 git。請存放在用戶端的機密儲存區或環境變數中。</li><li>我們這邊只儲存權杖的雜湊值，且每個帳戶最多 10 組權杖。不再使用的權杖請撤銷。</li><li>提交前，請先檢查代理在你的正式版申請表中寫了什麼。Google 要求你如實描述你的測試。</li></ul>
+
 
 
 </section>

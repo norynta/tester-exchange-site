@@ -96,6 +96,7 @@
 
 <ol><li>让 Gemini CLI 的代理在你模块的 build.gradle.kts 中配置发布签名（一个包含 storeFile、storePassword、keyAlias 和 keyPassword 的 signingConfigs 块，并应用到 release 构建类型）。不要把密码提交到 git（Android 构建文档：https://developer.android.com/build/building-cmdline）。</li><li>在终端中运行 ./gradlew bundleRelease。Gradle 会构建并签名应用包；.aab 通常位于 app/build/outputs/bundle/release/，但请以你自己的构建输出为准。</li><li>如果还没有密钥库，请用 keytool 创建一个并做好备份。上传首个版本时，Google Play 会提供 Play 应用签名。</li></ol>
 
+
 </section>
 
 <section id="track">
@@ -104,12 +105,14 @@
 
 <ol><li>打开“测试和发布”&gt;“测试”&gt;“封闭测试”，然后点击“创建轨道”（或“管理轨道”）。</li><li>点击“创建新版本”，上传 .aab，填写版本名称和版本说明，点击“保存为草稿”、“下一步”，然后点击“开始发布”（步骤来自 https://support.google.com/googleplay/android-developer/answer/9859348）。</li><li>请先在信息中心完成应用设置任务，否则发布按钮会一直处于禁用状态。</li></ol>
 
+
 </section>
 
 <section id="testers">
 <h2>3. 获取 12 名测试员：先免费，后付费</h2>
 
 <ul><li><b>免费方式：</b> 用手机打开 https://testerexchange.com/earn，测试分配给你的应用。你每测试一个应用，就会为你的应用带来一名测试员。</li><li><b>付费方式：</b> 一次性付款，测试员会自动分配。当前价格见 https://testerexchange.com/llms.txt。</li><li>申请 15 名测试员而不是 12 名，这样有人中途退出也不会低于 Google 的最低要求。</li></ul>
+
 
 
 </section>
@@ -122,6 +125,7 @@
 
 
 
+
 </section>
 
 <section id="ask">
@@ -130,11 +134,13 @@
 <ul><li>“用 Tester Exchange 为 com.example.app 获取 15 名测试员，并告诉我在 Play 管理中心需要做什么。”</li><li>“查看我在 Tester Exchange 上为 com.example.app 创建的活动，告诉我昨天有多少测试员活跃。”</li><li>“拉取活动报告，并根据真实数据起草我的正式版访问申请回答。”</li></ul>
 
 <p>主要工具是 get_testers：它会添加应用、开启测试，并返回只有人才能完成的步骤，例如在 Play 管理中心添加测试员的 Google 群组。代理无法替你付款，也无法替你点击“申请正式版访问权限”。</p>
+
 </section>
 
 <section id="rest">
 <h2>没有 MCP？使用 HTTP API</h2>
 <p>向 https://vvrlxzbngxfxddywidoq.supabase.co/rest/v1/rpc/agent_call 发送 POST 请求，带上 https://testerexchange.com/agents/ 中列出的公开 apikey 请求头，请求体为 {&quot;p_token&quot;:&quot;tx_YOUR_TOKEN&quot;,&quot;p_action&quot;:&quot;get_testers&quot;,&quot;p_args&quot;:{&quot;package_name&quot;:&quot;com.example.app&quot;}}。接口规范见 https://testerexchange.com/openapi.json。更多工具：https://testerexchange.com/guide/ai-builders/。</p>
+
 
 
 

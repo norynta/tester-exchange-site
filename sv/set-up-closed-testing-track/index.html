@@ -96,6 +96,7 @@
 <ul><li>Ett utvecklarkonto i Play Console med slutförd identitetsverifiering.</li><li>Din app skapad i Play Console, med butiksinformation, innehållsklassificering, målgrupp, datasäkerhet och övriga deklarationer under Appinnehåll ifyllda. Play Console låter dig inte skicka en utgåva för granskning medan obligatoriska delar saknas.</li><li>Ett signerat Android App Bundle (.aab) med ett paketnamn du är nöjd med för all framtid. Du kan inte ändra det senare.</li><li>En plan för dina testare: minst 12, helst 15, riktiga människor med Android-telefoner och Google-konton.</li></ul>
 
 
+
 </section>
 
 <section id="track">
@@ -104,12 +105,14 @@
 
 <ol><li>Välj din app i Play Console.</li><li>Gå till Testa och släpp, sedan Testning, sedan Sluten testning.</li><li>Play Console ger dig ett standardspår för sluten testning (ofta kallat Alpha). Använd det. Du kan skapa fler slutna spår, men ett räcker för kravet.</li><li>Klicka på Hantera spår.</li></ol>
 
+
 </section>
 
 <section id="countries">
 <h2>2. Välj länder och regioner</h2>
 <p>Öppna fliken Länder / regioner och lägg till länderna där dina testare bor. En testare i ett land du inte valde kan inte installera appen.</p>
 <p>Google anger att ändringar av distributionsländer gäller för alla spår, och att ytterligare slutna spår inte stöder egen landsinriktning. Om dina testare finns över hela världen är det enklaste valet att lägga till alla länder du lagligt kan leverera till.</p>
+
 
 
 
@@ -121,11 +124,13 @@
 <ul><li><b>E-postlista:</b> klicka på Skapa e-postlista, ge den ett namn och skriv in adresser eller ladda upp en CSV. Google tillåter upp till 2 000 användare per lista. Att ladda upp en CSV skriver över adresserna som redan finns i listan. Varje adress måste vara det Google-konto testaren använder i Play Butiken på sin telefon.</li><li><b>Google Group:</b> ange gruppens adress, till exempel yourgroup@googlegroups.com. Bara medlemmar i gruppen kan gå med i ditt test, och de måste gå med i gruppen innan de anmäler sig. Att lägga till någon i gruppen är allt du gör; du behöver inte röra Play Console igen.</li></ul>
 
 <p>Om du använder Tester Exchange, lägg till gruppen testerexchange-testers@googlegroups.com under Google Groups och spara. Den adressen låter alla testare vi skickar installera din app. Se också guiden om Google Group jämfört med e-postlista.</p>
+
 </section>
 
 <section id="feedback">
 <h2>4. Lägg till en feedbackkanal</h2>
 <p>På samma flik Testare lägger du till en feedback-URL eller en e-postadress. Testarna ser den när de går med. Du behöver sammanfatta testarnas feedback i formuläret för produktionsåtkomst, så gör det enkelt: ett kort Google-formulär eller en egen e-postadress fungerar.</p>
+
 
 
 
@@ -137,6 +142,7 @@
 
 <ol><li>Klicka på Skapa ny utgåva i det slutna spåret.</li><li>Ladda upp din .aab. Låt Play App Signing hantera din nyckel om du inte har ett skäl att inte göra det.</li><li>Lägg till ett utgåvenamn och korta versionsanteckningar, till exempel ”Första bygget för slutet test”.</li><li>Klicka på Nästa, åtgärda eventuella fel och klicka sedan på Spara.</li><li>Gå till Publiceringsöversikt och skicka ändringarna för granskning. Om hanterad publicering är på måste du också klicka på Publicera efter godkännande.</li></ol>
 <p>Utgåvor i slutna tester på nya konton granskas innan de går live. Tiderna varierar från timmar till flera dagar.</p>
+
 </section>
 
 <section id="link">
@@ -146,12 +152,14 @@
 
 <ol><li>Testaren loggar in med samma Google-konto som du lade till (eller som finns i din Google Group).</li><li>Hen öppnar anmälningslänken och trycker för att bli testare.</li><li>Hen installerar din app från Google Play via länken på sidan.</li><li>Hen öppnar den och fortsätter öppna den under de 14 dagarna.</li></ol>
 
+
 </section>
 
 <section id="check">
 <h2>7. Kontrollera att de 14 dagarna räknas</h2>
 <p>Din instrumentpanel visar kravet på sluten testning och hur många testare som är anmälda. Kontrollera den med ett par dagars mellanrum. Om antalet faller under 12, rekrytera ersättare direkt, eftersom kravet räknar 12 testare anmälda utan avbrott.</p>
 <p>Ladda upp minst ett nytt bygge till samma spår under testet. Det visar Google att du agerade på feedback, och testare i spåret får uppdateringen automatiskt.</p>
+
 
 
 

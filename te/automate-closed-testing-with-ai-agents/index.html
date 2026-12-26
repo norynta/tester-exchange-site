@@ -96,6 +96,7 @@
 <ul><li><b>Agent చేయగలది:</b> మీ యాప్‌ను చేర్చడం, tester campaign తెరవడం, మీ credits వర్తింపజేయడం, ఎంతమంది testers యాక్టివ్‌గా ఉన్నారో చెక్ చేయడం, campaign‌ను pause లేదా close చేయడం, daily-activity report తీసుకోవడం, దాని ఆధారంగా production access సమాధానాలు రాయడంలో సహాయపడటం.</li><li><b>మనిషి చేయాల్సింది:</b> Play Console‌లో closed track‌కు testers Google Group‌ను చేర్చడం, release పబ్లిష్ చేయడం, credits కోసం చెల్లించడం (checkout ఎల్లప్పుడూ వ్యక్తి browser‌లోనే జరుగుతుంది), Apply for production నొక్కడం.</li><li><b>ఎవరూ ఆటోమేట్ చేయలేనిది:</b> 14 రోజుల నిజమైన వాడకం. అది నిజమైన వ్యక్తులు తమ సొంత Android ఫోన్లలో చేస్తారు; Google నియమం ఉద్దేశ్యమే అది.</li></ul>
 
 
+
 </section>
 
 <section id="token">
@@ -103,6 +104,7 @@
 
 
 <ol><li>https://testerexchange.com/api లో సైన్ ఇన్ అవ్వండి.</li><li>వ్యక్తిగత token సృష్టించండి. అది tx_ తో మొదలవుతుంది. ఇప్పుడే కాపీ చేసి, పాస్‌వర్డ్‌లా భద్రంగా ఉంచండి.</li><li>Tokens‌ను ఎప్పుడైనా రద్దు చేయవచ్చు. Token campaigns‌పై credits ఖర్చు చేయగలదు, కానీ చెల్లింపు చేయలేదు, డబ్బు విత్‌డ్రా చేయలేదు, మీ ఖాతాను తొలగించలేదు.</li></ol>
+
 
 </section>
 
@@ -116,12 +118,14 @@
 
 
 
+
 </section>
 
 <section id="tool">
 <h2>3. మొదలుపెట్టడానికి ఒకే tool: get_testers</h2>
 <p>మొత్తం tool జాబితాను నేర్చుకోవాల్సిన అవసరం లేదు. ప్రధాన tool <b>get_testers(package_name, name?)</b>. ఒక్క కాల్ మీ యాప్‌ను చేర్చి, దాని test తెరిచి, మీ credits వర్తింపజేసి, మీ ప్రోగ్రెస్‌తో పాటు Play Console‌లో Google Group చేర్చడం లాంటి మనిషి మాత్రమే చేయగల స్టెప్‌లను తిరిగి ఇస్తుంది. ప్రోగ్రెస్ చూడటానికి ఎప్పుడైనా మళ్లీ కాల్ చేయండి.</p>
 <p>మిగతా tools వివరాలను చూసుకుంటాయి: my_apps, campaign_report (testers, daily activity, feedback, production-access డేటా), add_testers, set_campaign_status (pause, resume లేదా close; వాడని credits మీ బ్యాలెన్స్‌కు తిరిగి వస్తాయి), share_kit, మనిషి చెల్లించడానికి checkout లింక్‌లను ఇచ్చే buy_credits_links.</p>
+
 
 
 
@@ -133,12 +137,14 @@
 <ul><li>“com.example.app కోసం 15 testers‌ను తీసుకో, Play Console‌లో నేను ఏం చేయాలో చెప్పు.”</li><li>“com.example.app కోసం నా Tester Exchange campaign‌ను చెక్ చేయి. ఈ వారం రోజూ ఎంతమంది testers యాక్టివ్‌గా ఉన్నారు?”</li><li>“Campaign report తీసుకుని నా production access సమాధానాలు రాయి. నిజమైన సంఖ్యలే వాడు.”</li><li>“Production access ఆమోదం అయింది కాబట్టి com.example.app campaign‌ను close చేయి.”</li></ul>
 
 <p>12కు బదులు 15 testers‌ను అడగండి, తద్వారా ఒకరు వదిలేసినా Google కనీస సంఖ్య కంటే తగ్గరు.</p>
+
 </section>
 
 <section id="http">
 <h2>Scripts, CI కోసం HTTP API</h2>
 <p>మీ tool MCP మాట్లాడకపోతే, HTTP endpoint వాడండి: POST https://vvrlxzbngxfxddywidoq.supabase.co/rest/v1/rpc/agent_call. Body JSON, అందులో p_token (మీ tx_ token), p_action (ఉదాహరణకు help, my_apps లేదా start_campaign), p_args (ఉదాహరణకు package_name, tester సంఖ్య) ఉంటాయి. Docs‌లో చూపిన పబ్లిక్ apikey హెడర్‌ను పంపండి.</p>
 <p>ముందు help action‌ను కాల్ చేయండి: అది ప్రతి action‌ను, దాని arguments‌ను తిరిగి ఇస్తుంది. పూర్తి schema https://testerexchange.com/openapi.json వద్ద ఉంది; ఇది ChatGPT custom GPT actions, ఇతర OpenAPI tools‌తో పనిచేస్తుంది.</p>
+
 
 
 
@@ -150,6 +156,7 @@
 
 
 
+
 </section>
 
 <section id="flow">
@@ -158,12 +165,14 @@
 
 <ol><li>Play Console‌లో closed track‌కు మీ మొదటి .aab అప్‌లోడ్ చేస్తారు.</li><li>మీ agent మీ package name కోసం get_testers కాల్ చేసి, closed track‌లో Google Groups కింద testerexchange-testers@googlegroups.com చేర్చమని చెబుతుంది.</li><li>మీరు group చేర్చి, సేవ్ చేసి, release పబ్లిష్ అయి ఉందో చూసుకుంటారు.</li><li>Credits లేకపోతే, agent checkout లింక్ ఇస్తుంది. మీరు చెల్లిస్తారు (12 testers‌కు $19.99, 15కు $29.99, 25కు $59.99), లేదా https://testerexchange.com/earn లో ఇతర యాప్‌లను టెస్ట్ చేసి credits ఉచితంగా సంపాదిస్తారు.</li><li>నిజమైన testers 14 రోజులు మీ యాప్‌ను ఇన్‌స్టాల్ చేసి వాడతారు. మీ agent రోజూ ప్రోగ్రెస్ చెక్ చేసి, యాక్టివ్ testers తగ్గితే హెచ్చరిస్తుంది.</li><li>15వ రోజున agent campaign report తీసుకుని మీ production access సమాధానాలు రాస్తుంది. మీరు వాటిని సమీక్షించి Apply for production నొక్కుతారు.</li></ol>
 
+
 </section>
 
 <section id="safety">
 <h2>భద్రతా సూచనలు</h2>
 
 <ul><li>Tokens‌ను git‌లో ఉంచకండి. వాటిని మీ client secret store‌లో లేదా environment variable‌లో పెట్టండి.</li><li>మా వైపు tokens hashes రూపంలో మాత్రమే నిల్వ అవుతాయి, ఒక్కో ఖాతాకు 10కి పరిమితం. వాడని tokens‌ను రద్దు చేయండి.</li><li>సబ్మిట్ చేసే ముందు production ఫారమ్‌లో agent రాసినది చదవండి. మీ test గురించి నిజాయితీగా వివరించమని Google కోరుతుంది.</li></ul>
+
 
 
 </section>

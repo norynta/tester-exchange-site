@@ -96,6 +96,7 @@
 <ul><li><b>agent ይችላል፦</b> መተግበሪያዎን መጨመር፣ የሞካሪ ዘመቻ መክፈት፣ ክሬዲቶችዎን መተግበር፣ ስንት ሞካሪዎች ንቁ እንደሆኑ መመልከት፣ ዘመቻን ማቆም ወይም መዝጋት፣ የዕለት እንቅስቃሴ ሪፖርት ማምጣት እና ከእሱ የproduction access መልሶችን ለመቅረጽ መርዳት።</li><li><b>ሰው ማድረግ አለበት፦</b> የሞካሪዎችን Google Group በPlay Console ውስጥ ወደ closed track መጨመር፣ releaseን ማተም፣ ለክሬዲቶች መክፈል (ክፍያው ሁልጊዜ በሰው browser ውስጥ ይከናወናል) እና Apply for production መጫን።</li><li><b>ማንም ሊያስኬደው የማይችለው፦</b> 14ቱ የእውነተኛ አጠቃቀም ቀናት። ይህ በእውነተኛ ሰዎች በራሳቸው Android ስልኮች ላይ የሚደረግ ነው፣ የGoogle ደንብ ዓላማም ይኸው ነው።</li></ul>
 
 
+
 </section>
 
 <section id="token">
@@ -103,6 +104,7 @@
 
 
 <ol><li>https://testerexchange.com/api ላይ ይግቡ።</li><li>የግል token ይፍጠሩ። በtx_ ይጀምራል። አሁኑኑ ገልብጠው እንደ ይለፍ ቃል ያስቀምጡት።</li><li>tokens በማንኛውም ጊዜ ሊሰረዙ ይችላሉ። token በዘመቻዎች ላይ ክሬዲት ማውጣት ይችላል፣ ነገር ግን መክፈል፣ ገንዘብ ማውጣት ወይም መለያዎን መሰረዝ አይችልም።</li></ol>
+
 
 </section>
 
@@ -116,12 +118,14 @@
 
 
 
+
 </section>
 
 <section id="tool">
 <h2>3. ለመጀመር አንዱ መሣሪያ፦ get_testers</h2>
 <p>ሙሉውን የመሣሪያ ዝርዝር መማር አያስፈልግዎትም። ዋናው መሣሪያ <b>get_testers(package_name, name?)</b> ነው። አንድ ጥሪ መተግበሪያዎን ይጨምራል፣ ሙከራውን ይከፍታል፣ ክሬዲቶችዎን ይተገብራል፣ እድገትዎን እና ሰው ብቻ ሊያደርጋቸው የሚችሉ ርምጃዎችን (ለምሳሌ Google Groupን በPlay Console ውስጥ መጨመር) ይመልሳል። እድገትን ለመመልከት በማንኛውም ጊዜ እንደገና ይጥሩት።</p>
 <p>ሌሎች መሣሪያዎች ዝርዝሮችን ይሸፍናሉ፦ my_apps፣ campaign_report (ሞካሪዎች፣ የዕለት እንቅስቃሴ፣ አስተያየት እና የproduction-access ውሂብ)፣ add_testers፣ set_campaign_status (ማቆም፣ መቀጠል ወይም መዝጋት፤ ያልተጠቀሙ ክሬዲቶች ወደ ሒሳብዎ ይመለሳሉ)፣ share_kit እና buy_credits_links፣ ይህም ሰው የሚከፍልባቸውን የክፍያ አገናኞች ይመልሳል።</p>
+
 
 
 
@@ -133,12 +137,14 @@
 <ul><li>&quot;ለcom.example.app 15 ሞካሪዎችን አምጣልኝ፣ በPlay Console ውስጥ ምን ማድረግ እንዳለብኝም ንገረኝ።&quot;</li><li>&quot;የTester Exchange ዘመቻዬን ለcom.example.app ተመልከት። በዚህ ሳምንት በየቀኑ ስንት ሞካሪዎች ንቁ ነበሩ?&quot;</li><li>&quot;የዘመቻ ሪፖርቱን አውጣና የproduction access መልሶቼን ቅረጽ። እውነተኛ ቁጥሮችን ብቻ ተጠቀም።&quot;</li><li>&quot;production access ስለጸደቀ የcom.example.app ዘመቻን አሁን ዝጋ።&quot;</li></ul>
 
 <p>ከ12 ይልቅ 15 ሞካሪዎችን ይጠይቁ፣ ይህም አንድ ሞካሪ ቢለቅ ከGoogle ዝቅተኛ ቁጥር በታች እንዳይወርዱ ያደርጋል።</p>
+
 </section>
 
 <section id="http">
 <h2>ለscripts እና CI የሚሆን HTTP API</h2>
 <p>መሣሪያዎ MCP የማይናገር ከሆነ የHTTP endpointን ይጠቀሙ፦ POST https://vvrlxzbngxfxddywidoq.supabase.co/rest/v1/rpc/agent_call። bodyው JSON ሲሆን p_token (የtx_ tokenዎ)፣ p_action (ለምሳሌ help፣ my_apps ወይም start_campaign) እና p_args (ለምሳሌ package_name እና የሞካሪ ብዛት) ይይዛል። በሰነዶቹ ውስጥ የሚታየውን የሕዝብ apikey header ይላኩ።</p>
 <p>መጀመሪያ የhelp actionን ይጥሩ፦ ሁሉንም actions እና ግብአቶቻቸውን ይመልሳል። ሙሉው schema በ https://testerexchange.com/openapi.json ላይ ይገኛል፣ ከChatGPT custom GPT actions እና ከሌሎች OpenAPI መሣሪያዎች ጋር ይሠራል።</p>
+
 
 
 
@@ -150,6 +156,7 @@
 
 
 
+
 </section>
 
 <section id="flow">
@@ -158,12 +165,14 @@
 
 <ol><li>የመጀመሪያውን .aab በPlay Console ወደ closed track ይሰቅላሉ።</li><li>agentዎ ለpackage nameዎ get_testersን ጠርቶ testerexchange-testers@googlegroups.com በclosed track ላይ በGoogle Groups ስር እንዲጨምሩ ይነግርዎታል።</li><li>ቡድኑን ይጨምራሉ፣ ያስቀምጣሉ፣ releaseውም መታተሙን ያረጋግጣሉ።</li><li>ክሬዲት ከሌለዎት agentው የክፍያ አገናኝ ይሰጥዎታል። ይከፍላሉ (ለ12 ሞካሪዎች $19.99፣ ለ15 $29.99፣ ለ25 $59.99)፣ ወይም በ https://testerexchange.com/earn ላይ የሌሎችን መተግበሪያዎች በመሞከር ክሬዲት በነፃ ያገኛሉ።</li><li>እውነተኛ ሞካሪዎች መተግበሪያዎን ጭነው ለ14 ቀናት ይጠቀማሉ። agentዎ እድገትን በየቀኑ ይመለከታል፣ ንቁ ሞካሪዎች ከቀነሱም ያስጠነቅቅዎታል።</li><li>በ15ኛው ቀን agentው የዘመቻ ሪፖርቱን አውጥቶ የproduction access መልሶችዎን ይቀርጻል። እርስዎ ይመረምሯቸውና Apply for production ይጫናሉ።</li></ol>
 
+
 </section>
 
 <section id="safety">
 <h2>የደህንነት ማስታወሻዎች</h2>
 
 <ul><li>tokensን ከgit ውጭ ያድርጉ። በclientዎ የምስጢር ማከማቻ ወይም በenvironment variable ውስጥ ያስቀምጧቸው።</li><li>tokens በእኛ በኩል የሚቀመጡት እንደ hash ብቻ ሲሆን በአንድ መለያ 10 ይገደባሉ። ከእንግዲህ የማይጠቀሙትን token ይሰርዙ።</li><li>agentው በproduction ቅጽዎ ላይ የጻፈውን ከማስገባትዎ በፊት ያንብቡ። Google ሙከራዎን በእውነት እንዲገልጹ ይጠይቃል።</li></ul>
+
 
 
 </section>

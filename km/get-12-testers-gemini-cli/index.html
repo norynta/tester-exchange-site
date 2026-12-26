@@ -96,6 +96,7 @@
 
 <ol><li>ស្នើឱ្យភ្នាក់ងាររបស់ Gemini CLI កំណត់រចនាសម្ព័ន្ធការចុះហត្ថលេខា release នៅក្នុង build.gradle.kts របស់ម៉ូឌុលអ្នក (ប្លុក signingConfigs ដែលមាន storeFile, storePassword, keyAlias និង keyPassword កំណត់លើ release build type)។ កុំទុកពាក្យសម្ងាត់ក្នុង git (ឯកសារ build របស់ Android៖ https://developer.android.com/build/building-cmdline)។</li><li>ដំណើរការ ./gradlew bundleRelease ក្នុង terminal។ Gradle បង្កើត និងចុះហត្ថលេខា bundle ហើយ .aab ជាធម្មតាលេចឡើងក្រោម app/build/outputs/bundle/release/ ប៉ុន្តែសូមពិនិត្យលទ្ធផល build របស់អ្នកផ្ទាល់។</li><li>បង្កើត keystore ដោយ keytool ប្រសិនបើអ្នកមិនទាន់មាន ហើយបម្រុងទុក។ Google Play App Signing ត្រូវបានផ្តល់ជូនពេលអ្នកបង្ហោះ release ដំបូងរបស់អ្នក។</li></ol>
 
+
 </section>
 
 <section id="track">
@@ -104,12 +105,14 @@
 
 <ol><li>បើក Test and release &gt; Testing &gt; Closed testing បន្ទាប់មក Create track (ឬ Manage track)។</li><li>ចុច Create new release បង្ហោះ .aab បន្ថែមឈ្មោះ release និងកំណត់ចំណាំ Save as draft, Next បន្ទាប់មក Start rollout (ជំហានពី https://support.google.com/googleplay/android-developer/answer/9859348)។</li><li>បំពេញការងារដំឡើងកម្មវិធីនៅលើ Dashboard ជាមុន បើមិនដូច្នោះទេ ប៊ូតុង release នៅតែបិទ។</li></ol>
 
+
 </section>
 
 <section id="testers">
 <h2>3. ទទួលបានអ្នកសាកល្បង 12 នាក់របស់អ្នក៖ ឥតគិតថ្លៃមុន បង់ប្រាក់ក្រោយ</h2>
 
 <ul><li><b>ផ្លូវឥតគិតថ្លៃ៖</b> បើក https://testerexchange.com/earn លើទូរស័ព្ទរបស់អ្នក ហើយសាកល្បងកម្មវិធីដែលបានផ្តល់ឱ្យ។ កម្មវិធីនីមួយៗដែលអ្នកសាកល្បងនាំអ្នកសាកល្បងម្នាក់មកកម្មវិធីរបស់អ្នក។</li><li><b>ផ្លូវបង់ប្រាក់៖</b> បង់ម្តង ហើយអ្នកសាកល្បងត្រូវបានចាត់តាំងដោយស្វ័យប្រវត្តិ។ តម្លៃបច្ចុប្បន្នមានបញ្ជីនៅ https://testerexchange.com/llms.txt។</li><li>ស្នើអ្នកសាកល្បង 15 នាក់ជំនួស 12 ដើម្បីកុំឱ្យអ្នកដែលចាកចេញម្នាក់ធ្វើឱ្យអ្នកនៅក្រោមអប្បបរមារបស់ Google។</li></ul>
+
 
 
 </section>
@@ -122,6 +125,7 @@
 
 
 
+
 </section>
 
 <section id="ask">
@@ -130,11 +134,13 @@
 <ul><li>“ប្រើ Tester Exchange ដើម្បីទទួលបានអ្នកសាកល្បង 15 នាក់សម្រាប់ com.example.app ហើយប្រាប់ខ្ញុំពីអ្វីដែលខ្ញុំត្រូវធ្វើក្នុង Play Console។”</li><li>“ពិនិត្យយុទ្ធនាការ Tester Exchange របស់ខ្ញុំសម្រាប់ com.example.app ហើយប្រាប់ខ្ញុំថាម្សិលមិញមានអ្នកសាកល្បងសកម្មប៉ុន្មាននាក់។”</li><li>“ទាញរបាយការណ៍យុទ្ធនាការ ហើយព្រាងចម្លើយសុំចូលប្រើ production របស់ខ្ញុំពីលេខពិតប្រាកដ។”</li></ul>
 
 <p>ឧបករណ៍សំខាន់គឺ get_testers៖ វាបន្ថែមកម្មវិធី បើកការសាកល្បងរបស់វា ហើយប្រាប់ជំហានដែលមានតែមនុស្សអាចធ្វើបាន ដូចជាការបន្ថែម Google Group របស់អ្នកសាកល្បងក្នុង Play Console។ ភ្នាក់ងារមិនអាចបង់ប្រាក់ ឬចុច Apply for production ជំនួសអ្នកបានទេ។</p>
+
 </section>
 
 <section id="rest">
 <h2>គ្មាន MCP? ប្រើ HTTP API</h2>
 <p>POST ទៅ https://vvrlxzbngxfxddywidoq.supabase.co/rest/v1/rpc/agent_call ជាមួយ header apikey សាធារណៈដែលបានរាយនៅ https://testerexchange.com/agents/ និងតួ {&quot;p_token&quot;:&quot;tx_YOUR_TOKEN&quot;,&quot;p_action&quot;:&quot;get_testers&quot;,&quot;p_args&quot;:{&quot;package_name&quot;:&quot;com.example.app&quot;}}។ Schema នៅ https://testerexchange.com/openapi.json។ ឧបករណ៍ច្រើនទៀត៖ https://testerexchange.com/guide/ai-builders/។</p>
+
 
 
 

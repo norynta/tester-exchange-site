@@ -96,6 +96,7 @@
 
 <ol><li>Cursor agentindən modulunuzun build.gradle.kts faylında release imzalanmasını konfiqurasiya etməsini xahiş edin (storeFile, storePassword, keyAlias və keyPassword olan signingConfigs bloku, release build type-a tətbiq olunmaqla). Parolları git-dən kənarda saxlayın (Android build sənədləri: https://developer.android.com/build/building-cmdline).</li><li>Terminalda ./gradlew bundleRelease əmrini icra edin. Gradle bundle-ı yaradır və imzalayır; .aab faylı adətən app/build/outputs/bundle/release/ qovluğunda görünür, lakin öz build nəticənizi yoxlayın.</li><li>Keystore-unuz yoxdursa, keytool ilə yaradın və ehtiyat nüsxəsini saxlayın. Google Play App Signing ilk buraxılışı yüklədiyiniz zaman təklif olunur.</li></ol>
 
+
 </section>
 
 <section id="track">
@@ -104,12 +105,14 @@
 
 <ol><li>Test and release &gt; Testing &gt; Closed testing bölməsini açın, sonra Create track (və ya Manage track) seçin.</li><li>Create new release düyməsini basın, .aab faylını yükləyin, buraxılış adı və qeydlər əlavə edin, Save as draft, Next, sonra Start rollout seçin (addımlar https://support.google.com/googleplay/android-developer/answer/9859348 ünvanından).</li><li>Əvvəlcə Dashboard-dakı tətbiq quraşdırma tapşırıqlarını tamamlayın, əks halda buraxılış düyməsi deaktiv qalır.</li></ol>
 
+
 </section>
 
 <section id="testers">
 <h2>3. 12 testerinizi əldə edin: əvvəl pulsuz, sonra ödənişli</h2>
 
 <ul><li><b>Pulsuz yol:</b> telefonunuzda https://testerexchange.com/earn ünvanını açın və sizə verilən tətbiqləri test edin. Test etdiyiniz hər tətbiq sizinkinə bir tester gətirir.</li><li><b>Ödənişli yol:</b> bir dəfə ödəyin, testerlər avtomatik təyin olunur. Cari qiymətlər https://testerexchange.com/llms.txt ünvanında göstərilib.</li><li>12 əvəzinə 15 tester istəyin ki, bir nəfərin çıxması sizi Google-un minimumundan aşağı salmasın.</li></ul>
+
 
 
 </section>
@@ -122,6 +125,7 @@
 
 
 
+
 </section>
 
 <section id="ask">
@@ -130,11 +134,13 @@
 <ul><li>&quot;Tester Exchange ilə com.example.app üçün 15 tester əldə et və Play Console-da nə etməli olduğumu de.&quot;</li><li>&quot;com.example.app üçün Tester Exchange kampaniyamı yoxla və dünən neçə testerin aktiv olduğunu de.&quot;</li><li>&quot;Kampaniya hesabatını çək və istehsalata çıxış cavablarımın qaralamasını real rəqəmlərə əsasən hazırla.&quot;</li></ul>
 
 <p>Əsas alət get_testers-dir: o, tətbiqi əlavə edir, testini açır və yalnız insanın edə biləcəyi addımları qaytarır, məsələn, Play Console-da testerlərin Google Group-unu əlavə etmək. Agent sizin əvəzinizə ödəniş edə və ya Apply for production düyməsini basa bilməz.</p>
+
 </section>
 
 <section id="rest">
 <h2>MCP yoxdur? HTTP API-dən istifadə edin</h2>
 <p>POST https://vvrlxzbngxfxddywidoq.supabase.co/rest/v1/rpc/agent_call ünvanına, https://testerexchange.com/agents/ səhifəsində göstərilən açıq apikey başlığı ilə və {&quot;p_token&quot;:&quot;tx_YOUR_TOKEN&quot;,&quot;p_action&quot;:&quot;get_testers&quot;,&quot;p_args&quot;:{&quot;package_name&quot;:&quot;com.example.app&quot;}} gövdəsi ilə sorğu göndərin. Sxem https://testerexchange.com/openapi.json ünvanındadır. Digər alətlər: https://testerexchange.com/guide/ai-builders/.</p>
+
 
 
 

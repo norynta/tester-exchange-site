@@ -96,6 +96,7 @@
 <ul><li><b>Agent może:</b> dodać Twoją aplikację, otworzyć kampanię testerów, wykorzystać Twoje kredyty, sprawdzić, ilu testerów jest aktywnych, wstrzymać lub zamknąć kampanię, pobrać raport dziennej aktywności i pomóc przygotować odpowiedzi do formularza dostępu do wersji produkcyjnej na jego podstawie.</li><li><b>Człowiek musi:</b> dodać grupę Google testerów do ścieżki testu zamkniętego w Play Console, opublikować wersję, zapłacić za kredyty (płatność zawsze odbywa się w przeglądarce człowieka) i kliknąć Zgłoś się o dostęp do wersji produkcyjnej.</li><li><b>Nikt nie zautomatyzuje:</b> 14 dni prawdziwego użycia. Robią to prawdziwi ludzie na własnych telefonach z Androidem, i właśnie o to chodzi w zasadzie Google.</li></ul>
 
 
+
 </section>
 
 <section id="token">
@@ -103,6 +104,7 @@
 
 
 <ol><li>Zaloguj się na https://testerexchange.com/api.</li><li>Utwórz osobisty token. Zaczyna się od tx_. Skopiuj go od razu i przechowuj jak hasło.</li><li>Tokeny można w każdej chwili unieważnić. Token może wydawać kredyty na kampanie, ale nie może płacić, wypłacać pieniędzy ani usuwać Twojego konta.</li></ol>
+
 
 </section>
 
@@ -116,12 +118,14 @@
 
 
 
+
 </section>
 
 <section id="tool">
 <h2>3. Jedno narzędzie na początek: get_testers</h2>
 <p>Nie musisz uczyć się całej listy narzędzi. Głównym jest <b>get_testers(package_name, name?)</b>. Jedno wywołanie dodaje Twoją aplikację, otwiera jej test, wykorzystuje Twoje kredyty i zwraca postęp oraz kroki, które może wykonać tylko człowiek, na przykład dodanie grupy Google w Play Console. Wywołaj je ponownie w dowolnym momencie, by sprawdzić postępy.</p>
 <p>Pozostałe narzędzia obejmują szczegóły: my_apps, campaign_report (testerzy, dzienna aktywność, opinie i dane do dostępu do wersji produkcyjnej), add_testers, set_campaign_status (wstrzymanie, wznowienie lub zamknięcie; niewykorzystane kredyty wracają na Twoje saldo), share_kit oraz buy_credits_links, które zwraca linki do płatności dla człowieka.</p>
+
 
 
 
@@ -133,12 +137,14 @@
 <ul><li>„Zdobądź 15 testerów dla com.example.app i powiedz mi, co muszę zrobić w Play Console.”</li><li>„Sprawdź moją kampanię Tester Exchange dla com.example.app. Ilu testerów było aktywnych każdego dnia w tym tygodniu?”</li><li>„Pobierz raport kampanii i przygotuj moje odpowiedzi do dostępu do wersji produkcyjnej. Użyj tylko prawdziwych liczb.”</li><li>„Zamknij kampanię dla com.example.app, skoro dostęp do wersji produkcyjnej został zatwierdzony.”</li></ul>
 
 <p>Proś o 15 testerów zamiast 12, żeby rezygnacja nie sprowadziła Cię poniżej minimum Google.</p>
+
 </section>
 
 <section id="http">
 <h2>API HTTP dla skryptów i CI</h2>
 <p>Jeśli Twoje narzędzie nie obsługuje MCP, użyj punktu końcowego HTTP: POST https://vvrlxzbngxfxddywidoq.supabase.co/rest/v1/rpc/agent_call. Treścią jest JSON z p_token (Twój token tx_), p_action (na przykład help, my_apps lub start_campaign) i p_args (na przykład package_name i liczba testerów). Wyślij publiczny nagłówek apikey podany w dokumentacji.</p>
 <p>Najpierw wywołaj akcję help: zwraca wszystkie akcje i ich argumenty. Pełny schemat jest pod https://testerexchange.com/openapi.json i działa z akcjami własnych GPT w ChatGPT oraz innymi narzędziami OpenAPI.</p>
+
 
 
 
@@ -150,6 +156,7 @@
 
 
 
+
 </section>
 
 <section id="flow">
@@ -158,12 +165,14 @@
 
 <ol><li>Wgrywasz pierwszy plik .aab na ścieżkę testu zamkniętego w Play Console.</li><li>Twój agent wywołuje get_testers dla nazwy Twojego pakietu i mówi Ci, byś dodał testerexchange-testers@googlegroups.com w sekcji Grupy Google na ścieżce testu zamkniętego.</li><li>Dodajesz grupę, zapisujesz i upewniasz się, że wersja jest opublikowana.</li><li>Jeśli brakuje Ci kredytów, agent podaje link do płatności. Płacisz (19,99 USD za 12 testerów, 29,99 USD za 15, 59,99 USD za 25) albo zdobywasz kredyty za darmo, testując inne aplikacje na https://testerexchange.com/earn.</li><li>Prawdziwi testerzy instalują i używają Twojej aplikacji przez 14 dni. Agent codziennie sprawdza postęp i ostrzega, jeśli aktywnych testerów ubywa.</li><li>W 15. dniu agent pobiera raport kampanii i przygotowuje odpowiedzi do dostępu do wersji produkcyjnej. Ty je sprawdzasz i klikasz Zgłoś się o dostęp do wersji produkcyjnej.</li></ol>
 
+
 </section>
 
 <section id="safety">
 <h2>Uwagi o bezpieczeństwie</h2>
 
 <ul><li>Nie trzymaj tokenów w git. Umieść je w magazynie sekretów klienta lub w zmiennej środowiskowej.</li><li>Tokeny są u nas przechowywane wyłącznie jako skróty i jest ich maksymalnie 10 na konto. Unieważnij każdy token, którego już nie używasz.</li><li>Przeczytaj, co agent wpisał w formularzu dostępu do wersji produkcyjnej, zanim go wyślesz. Google prosi, byś opisał test zgodnie z prawdą.</li></ul>
+
 
 
 </section>

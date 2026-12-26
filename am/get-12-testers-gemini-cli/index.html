@@ -96,6 +96,7 @@
 
 <ol><li>የGemini CLI ወኪልን በሞዱልዎ build.gradle.kts ውስጥ የrelease ፊርማን እንዲያዋቅር ይጠይቁት (storeFile፣ storePassword፣ keyAlias እና keyPassword ያለው signingConfigs ብሎክ፣ በrelease build type ላይ የተዘረጋ)። የይለፍ ቃሎችን ከgit ውጭ ያድርጉ (የAndroid build ሰነድ፦ https://developer.android.com/build/building-cmdline )።</li><li>በterminal ውስጥ ./gradlew bundleRelease ያሂዱ። Gradle ጥቅሉን ይገነባል እና ይፈርማል፤ .aab ብዙውን ጊዜ በapp/build/outputs/bundle/release/ ስር ይታያል፣ ነገር ግን የራስዎን build ውጤት ያረጋግጡ።</li><li>keystore ከሌለዎት በkeytool ይፍጠሩና ምትኬ ያስቀምጡ። Google Play App Signing የመጀመሪያ release ሲጭኑ ይቀርባል።</li></ol>
 
+
 </section>
 
 <section id="track">
@@ -104,12 +105,14 @@
 
 <ol><li>Test and release &gt; Testing &gt; Closed testing ይክፈቱ፣ ከዚያ Create track (ወይም Manage track) ይጫኑ።</li><li>Create new release ይጫኑ፣ .aabን ይጫኑ፣ የrelease ስም እና ማስታወሻ ይጨምሩ፣ Save as draft፣ Next፣ ከዚያ Start rollout (ደረጃዎቹ ከhttps://support.google.com/googleplay/android-developer/answer/9859348 የተወሰዱ ናቸው)።</li><li>መጀመሪያ በDashboard ላይ ያሉትን የመተግበሪያ ማዋቀሪያ ሥራዎች ያጠናቅቁ፣ አለበለዚያ የrelease አዝራሩ ተሰናክሎ ይቆያል።</li></ol>
 
+
 </section>
 
 <section id="testers">
 <h2>3. 12 ሞካሪዎችዎን ያግኙ፦ መጀመሪያ ነጻ፣ ሁለተኛ የሚከፈልበት</h2>
 
 <ul><li><b>ነጻ መንገድ፦</b> በስልክዎ https://testerexchange.com/earn ይክፈቱና የተሰጡዎትን መተግበሪያዎች ይሞክሩ። የሞከሩት እያንዳንዱ መተግበሪያ ለእርስዎ መተግበሪያ አንድ ሞካሪ ያመጣል።</li><li><b>የሚከፈልበት መንገድ፦</b> አንድ ጊዜ ይክፈሉ እና ሞካሪዎች በራስ-ሰር ይመደባሉ። የአሁኑ ዋጋዎች በhttps://testerexchange.com/llms.txt ላይ ተዘርዝረዋል።</li><li>አንድ ሰው ቢወጣ ከGoogle ዝቅተኛ ቁጥር በታች እንዳይሆኑ ከ12 ይልቅ 15 ሞካሪዎችን ይጠይቁ።</li></ul>
+
 
 
 </section>
@@ -122,6 +125,7 @@
 
 
 
+
 </section>
 
 <section id="ask">
@@ -130,11 +134,13 @@
 <ul><li>“Tester Exchangeን ተጠቅመህ ለcom.example.app 15 ሞካሪዎችን አግኝና በPlay Console ውስጥ ምን ማድረግ እንዳለብኝ ንገረኝ።”</li><li>“ለcom.example.app የTester Exchange ዘመቻዬን ፈትሸህ ትላንት ስንት ሞካሪዎች ንቁ እንደነበሩ ንገረኝ።”</li><li>“የዘመቻውን ሪፖርት አውጥተህ ከእውነተኛ ቁጥሮች የproduction access መልሶቼን ረቂቅ አዘጋጅ።”</li></ul>
 
 <p>ዋናው መሣሪያ get_testers ነው፦ መተግበሪያውን ይጨምራል፣ ፈተናውን ይከፍታል እና ሰው ብቻ ሊያደርጋቸው የሚችሉ ደረጃዎችን ይመልሳል፣ ለምሳሌ የሞካሪዎቹን Google Group በPlay Console ውስጥ መጨመር። ወኪሉ ስለእርስዎ መክፈልም ሆነ Apply for production መጫን አይችልም።</p>
+
 </section>
 
 <section id="rest">
 <h2>MCP የለዎትም? HTTP APIን ይጠቀሙ</h2>
 <p>በhttps://testerexchange.com/agents/ ላይ በተዘረዘረው ይፋዊ apikey header እና በ{&quot;p_token&quot;:&quot;tx_YOUR_TOKEN&quot;,&quot;p_action&quot;:&quot;get_testers&quot;,&quot;p_args&quot;:{&quot;package_name&quot;:&quot;com.example.app&quot;}} አካል ወደ https://vvrlxzbngxfxddywidoq.supabase.co/rest/v1/rpc/agent_call POST ያድርጉ። ስኬማው በhttps://testerexchange.com/openapi.json ላይ አለ። ተጨማሪ መሣሪያዎች፦ https://testerexchange.com/guide/ai-builders/ ።</p>
+
 
 
 

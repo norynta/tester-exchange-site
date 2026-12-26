@@ -96,6 +96,7 @@
 <ul><li><b>Un agent peut :</b> ajouter votre appli, ouvrir une campagne de testeurs, appliquer vos crédits, vérifier combien de testeurs sont actifs, mettre en pause ou clore une campagne, récupérer le rapport d'activité quotidienne et vous aider à rédiger les réponses du formulaire d'accès à la production à partir de ce rapport.</li><li><b>Un humain doit :</b> ajouter le Google Group des testeurs au canal de test fermé dans la Play Console, publier la version, acheter des crédits (le paiement se fait toujours dans le navigateur d'une personne) et cliquer sur Demander l'accès à la production.</li><li><b>Personne ne peut automatiser :</b> les 14 jours d'utilisation réelle. Ils sont assurés par de vraies personnes sur leur propre téléphone Android, ce qui est tout l'objet de la règle de Google.</li></ul>
 
 
+
 </section>
 
 <section id="token">
@@ -103,6 +104,7 @@
 
 
 <ol><li>Connectez-vous sur https://testerexchange.com/api.</li><li>Créez un jeton personnel. Il commence par tx_. Copiez-le maintenant et conservez-le comme un mot de passe.</li><li>Les jetons peuvent être révoqués à tout moment. Un jeton peut dépenser des crédits pour des campagnes, mais il ne peut pas payer, retirer de l'argent ni supprimer votre compte.</li></ol>
+
 
 </section>
 
@@ -116,12 +118,14 @@
 
 
 
+
 </section>
 
 <section id="tool">
 <h2>3. L'outil pour commencer : get_testers</h2>
 <p>Inutile d'apprendre toute la liste d'outils. L'outil principal est <b>get_testers(package_name, name?)</b>. Un seul appel ajoute votre appli, ouvre son test, applique vos crédits et renvoie votre progression ainsi que les étapes que seul un humain peut faire, comme ajouter le Google Group dans la Play Console. Rappelez-le à tout moment pour suivre l'avancement.</p>
 <p>D'autres outils couvrent le détail : my_apps, campaign_report (testeurs, activité quotidienne, retours et données pour l'accès à la production), add_testers, set_campaign_status (pause, reprise ou clôture ; les crédits inutilisés sont remis sur votre solde), share_kit et buy_credits_links, qui renvoie des liens de paiement qu'un humain doit régler.</p>
+
 
 
 
@@ -133,12 +137,14 @@
 <ul><li>« Obtiens 15 testeurs pour com.example.app et dis-moi ce que je dois faire dans la Play Console. »</li><li>« Vérifie ma campagne Tester Exchange pour com.example.app. Combien de testeurs étaient actifs chaque jour cette semaine ? »</li><li>« Récupère le rapport de campagne et rédige mes réponses pour l'accès à la production. Utilise uniquement les vrais chiffres. »</li><li>« Clos la campagne de com.example.app maintenant que l'accès à la production est approuvé. »</li></ul>
 
 <p>Demandez 15 testeurs plutôt que 12, pour qu'un abandon ne vous fasse pas passer sous le minimum de Google.</p>
+
 </section>
 
 <section id="http">
 <h2>API HTTP pour scripts et CI</h2>
 <p>Si votre outil ne parle pas MCP, utilisez le point d'entrée HTTP : POST https://vvrlxzbngxfxddywidoq.supabase.co/rest/v1/rpc/agent_call. Le corps est du JSON avec p_token (votre jeton tx_), p_action (par exemple help, my_apps ou start_campaign) et p_args (par exemple un package_name et un nombre de testeurs). Envoyez l'en-tête public apikey indiqué dans la documentation.</p>
 <p>Appelez d'abord l'action help : elle renvoie toutes les actions et leurs arguments. Le schéma complet est sur https://testerexchange.com/openapi.json, compatible avec les actions de GPT personnalisés de ChatGPT et d'autres outils OpenAPI.</p>
+
 
 
 
@@ -150,6 +156,7 @@
 
 
 
+
 </section>
 
 <section id="flow">
@@ -158,12 +165,14 @@
 
 <ol><li>Vous importez votre premier .aab sur le canal de test fermé dans la Play Console.</li><li>Votre agent appelle get_testers avec votre nom de package et vous dit d'ajouter testerexchange-testers@googlegroups.com sous Google Groups sur le canal de test fermé.</li><li>Vous ajoutez le groupe, enregistrez et vous assurez que la version est publiée.</li><li>Si vous manquez de crédits, l'agent vous donne un lien de paiement. Vous payez (19,99 $ pour 12 testeurs, 29,99 $ pour 15, 59,99 $ pour 25) ou gagnez des crédits gratuitement en testant d'autres applis sur https://testerexchange.com/earn.</li><li>De vrais testeurs installent et utilisent votre appli pendant 14 jours. Votre agent vérifie l'avancement chaque jour et vous prévient si le nombre de testeurs actifs baisse.</li><li>Le jour 15, l'agent récupère le rapport de campagne et rédige vos réponses pour l'accès à la production. Vous les relisez et cliquez sur Demander l'accès à la production.</li></ol>
 
+
 </section>
 
 <section id="safety">
 <h2>Conseils de sécurité</h2>
 
 <ul><li>Ne mettez pas vos jetons dans git. Placez-les dans le stockage de secrets de votre client ou dans une variable d'environnement.</li><li>De notre côté, les jetons ne sont stockés que sous forme de hachage et sont limités à 10 par compte. Révoquez tout jeton que vous n'utilisez plus.</li><li>Relisez ce que l'agent écrit dans votre formulaire de production avant de l'envoyer. Google vous demande de décrire votre test avec honnêteté.</li></ul>
+
 
 
 </section>

@@ -96,6 +96,7 @@
 <ul><li><b>Ejen boleh:</b> menambah aplikasi anda, membuka kempen penguji, menggunakan kredit anda, menyemak berapa ramai penguji yang aktif, menjeda atau menutup kempen, mengambil laporan aktiviti harian dan membantu merangka jawapan akses pengeluaran berdasarkannya.</li><li><b>Manusia mesti:</b> menambah Google Group penguji pada trek tertutup dalam Play Console, menerbitkan keluaran, membayar untuk kredit (pembayaran sentiasa dibuat dalam pelayar seseorang) dan mengklik Apply for production.</li><li><b>Tiada siapa boleh mengautomasikan:</b> 14 hari penggunaan sebenar. Ini dilakukan oleh orang sebenar pada telefon Android mereka sendiri, dan itulah tujuan sebenar peraturan Google.</li></ul>
 
 
+
 </section>
 
 <section id="token">
@@ -103,6 +104,7 @@
 
 
 <ol><li>Log masuk di https://testerexchange.com/api.</li><li>Cipta token peribadi. Ia bermula dengan tx_. Salin sekarang dan simpan seperti kata laluan.</li><li>Token boleh dibatalkan pada bila-bila masa. Token boleh membelanjakan kredit pada kempen, tetapi tidak boleh membayar, mengeluarkan wang atau memadam akaun anda.</li></ol>
+
 
 </section>
 
@@ -116,12 +118,14 @@
 
 
 
+
 </section>
 
 <section id="tool">
 <h2>3. Satu alat untuk bermula: get_testers</h2>
 <p>Anda tidak perlu mempelajari seluruh senarai alat. Alat utamanya ialah <b>get_testers(package_name, name?)</b>. Satu panggilan menambah aplikasi anda, membuka ujiannya, menggunakan kredit anda dan memulangkan kemajuan anda serta langkah yang hanya boleh dibuat manusia, seperti menambah Google Group dalam Play Console. Panggil semula pada bila-bila masa untuk menyemak kemajuan.</p>
 <p>Alat lain meliputi butirannya: my_apps, campaign_report (penguji, aktiviti harian, maklum balas dan data akses pengeluaran), add_testers, set_campaign_status (jeda, sambung atau tutup; kredit yang tidak digunakan dikembalikan ke baki anda), share_kit dan buy_credits_links, yang memulangkan pautan pembayaran untuk dibayar oleh manusia.</p>
+
 
 
 
@@ -133,12 +137,14 @@
 <ul><li>&quot;Get 15 testers for com.example.app and tell me what I need to do in Play Console.&quot;</li><li>&quot;Check my Tester Exchange campaign for com.example.app. How many testers were active each day this week?&quot;</li><li>&quot;Pull the campaign report and draft my production access answers. Use only the real numbers.&quot;</li><li>&quot;Close the campaign for com.example.app now that production access is approved.&quot;</li></ul>
 
 <p>Minta 15 penguji dan bukan 12, supaya seorang yang berhenti tidak menjadikan anda kurang daripada minimum Google.</p>
+
 </section>
 
 <section id="http">
 <h2>API HTTP untuk skrip dan CI</h2>
 <p>Jika alat anda tidak menyokong MCP, gunakan titik akhir HTTP: POST https://vvrlxzbngxfxddywidoq.supabase.co/rest/v1/rpc/agent_call. Badannya ialah JSON dengan p_token (token tx_ anda), p_action (contohnya help, my_apps atau start_campaign) dan p_args (contohnya package_name dan bilangan penguji). Hantar pengepala apikey awam yang ditunjukkan dalam dokumen.</p>
 <p>Panggil tindakan help dahulu: ia memulangkan setiap tindakan beserta argumennya. Skema penuh berada di https://testerexchange.com/openapi.json, yang berfungsi dengan tindakan custom GPT ChatGPT dan alat OpenAPI lain.</p>
+
 
 
 
@@ -150,6 +156,7 @@
 
 
 
+
 </section>
 
 <section id="flow">
@@ -158,12 +165,14 @@
 
 <ol><li>Anda memuat naik .aab pertama anda ke trek tertutup dalam Play Console.</li><li>Ejen anda memanggil get_testers untuk nama pakej anda dan memberitahu anda supaya menambah testerexchange-testers@googlegroups.com di bawah Google Groups pada trek tertutup.</li><li>Anda menambah kumpulan itu, menyimpan, dan memastikan keluaran diterbitkan.</li><li>Jika kredit anda tidak cukup, ejen memberi anda pautan pembayaran. Anda membayar ($19.99 untuk 12 penguji, $29.99 untuk 15, $59.99 untuk 25) atau memperoleh kredit secara percuma dengan menguji aplikasi lain di https://testerexchange.com/earn.</li><li>Penguji sebenar memasang dan menggunakan aplikasi anda selama 14 hari. Ejen anda menyemak kemajuan setiap hari dan memberi amaran jika penguji aktif berkurangan.</li><li>Pada hari ke-15, ejen mengambil laporan kempen dan merangka jawapan akses pengeluaran anda. Anda menyemaknya dan mengklik Apply for production.</li></ol>
 
+
 </section>
 
 <section id="safety">
 <h2>Nota keselamatan</h2>
 
 <ul><li>Jauhkan token daripada git. Simpan dalam stor rahsia klien anda atau pemboleh ubah persekitaran.</li><li>Token disimpan hanya sebagai hash di pihak kami dan dihadkan kepada 10 bagi setiap akaun. Batalkan mana-mana token yang tidak lagi anda gunakan.</li><li>Baca apa yang ditulis ejen dalam borang pengeluaran anda sebelum menghantar. Google meminta anda menerangkan ujian anda dengan jujur.</li></ul>
+
 
 
 </section>

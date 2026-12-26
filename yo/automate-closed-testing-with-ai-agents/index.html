@@ -96,6 +96,7 @@
 <ul><li><b>Agent lè:</b> fi áàpù rẹ kún un, ṣí ìpolongo olùdánwò, lo àwọn kírẹ́dìtì rẹ, ṣàyẹ̀wò iye olùdánwò tó ń ṣiṣẹ́, dá dúró tàbí pa ìpolongo, gba ìròyìn ìlò ojoojúmọ́, kí ó sì ràn ọ́ lọ́wọ́ láti ṣàkọsílẹ̀ àwọn ìdáhùn ìráyè production láti inú rẹ̀.</li><li><b>Ènìyàn gbọ́dọ̀:</b> fi Google Group àwọn olùdánwò kún track ìdánwò àdáni nínú Play Console, ṣe àtẹ̀jáde release, sanwó fún kírẹ́dìtì (ìsanwó máa ń wáyé nínú browser ènìyàn nígbà gbogbo) kí ó sì tẹ Apply for production.</li><li><b>Kò sí ẹni tó lè ṣe é láìfọwọ́ṣe:</b> ọjọ́ 14 ti ìlò gidi. Àwọn ènìyàn gidi ló ń ṣe é lórí fóònù Android tiwọn, èyí sì ni gbogbo ìdí òfin Google.</li></ul>
 
 
+
 </section>
 
 <section id="token">
@@ -103,6 +104,7 @@
 
 
 <ol><li>Wọlé ní https://testerexchange.com/api.</li><li>Ṣẹ̀dá token ti ara ẹni. Ó bẹ̀rẹ̀ pẹ̀lú tx_. Ṣe àdàkọ rẹ̀ báyìí kí o sì pa á mọ́ bí ọ̀rọ̀ ìgbaniwọlé.</li><li>A lè fagilé àwọn token nígbàkigbà. Token lè ná kírẹ́dìtì lórí àwọn ìpolongo, ṣùgbọ́n kò lè sanwó, yọ owó jáde tàbí pa àkọọ́lẹ̀ rẹ rẹ́.</li></ol>
+
 
 </section>
 
@@ -116,12 +118,14 @@
 
 
 
+
 </section>
 
 <section id="tool">
 <h2>3. Irinṣẹ́ kan láti bẹ̀rẹ̀ pẹ̀lú: get_testers</h2>
 <p>O kò nílò láti kọ́ gbogbo àtòjọ irinṣẹ́. Irinṣẹ́ pàtàkì ni <b>get_testers(package_name, name?)</b>. Ìpè kan fi áàpù rẹ kún un, ó ṣí ìdánwò rẹ̀, ó lo àwọn kírẹ́dìtì rẹ, ó sì dá ìlọsíwájú rẹ padà pẹ̀lú àwọn ìgbésẹ̀ tí ènìyàn nìkan lè ṣe, bíi fífi Google Group kún un nínú Play Console. Pè é lẹ́ẹ̀kan sí i nígbàkigbà láti ṣàyẹ̀wò ìlọsíwájú.</p>
 <p>Àwọn irinṣẹ́ mìíràn bo àwọn ẹ̀kúnrẹ́rẹ́: my_apps, campaign_report (àwọn olùdánwò, ìlò ojoojúmọ́, èsì àti dátà ìráyè production), add_testers, set_campaign_status (dá dúró, tún bẹ̀rẹ̀ tàbí pa; àwọn kírẹ́dìtì tí a kò lò padà sí ìwọ̀ntúnwọ̀nsì rẹ), share_kit àti buy_credits_links, tí ó dá àwọn ìjápọ̀ ìsanwó padà fún ènìyàn láti sanwó.</p>
+
 
 
 
@@ -133,12 +137,14 @@
 <ul><li>&quot;Gba olùdánwò 15 fún com.example.app kí o sì sọ ohun tí mo gbọ́dọ̀ ṣe nínú Play Console fún mi.&quot;</li><li>&quot;Ṣàyẹ̀wò ìpolongo Tester Exchange mi fún com.example.app. Olùdánwò mélòó ló ń ṣiṣẹ́ ní ọjọ́ kọ̀ọ̀kan ní ọ̀sẹ̀ yìí?&quot;</li><li>&quot;Gba ìròyìn ìpolongo náà kí o sì ṣàkọsílẹ̀ àwọn ìdáhùn ìráyè production mi. Lo àwọn nọ́ńbà gidi nìkan.&quot;</li><li>&quot;Pa ìpolongo com.example.app báyìí tí a ti fọwọ́ sí ìráyè production.&quot;</li></ul>
 
 <p>Béèrè fún olùdánwò 15 dípò 12, kí olùdánwò tó kúrò má bàa mú ọ wà ní ìsàlẹ̀ ìwọ̀n tó kéré jù ti Google.</p>
+
 </section>
 
 <section id="http">
 <h2>HTTP API fún àwọn script àti CI</h2>
 <p>Tí irinṣẹ́ rẹ kò bá gbọ́ MCP, lo HTTP endpoint: POST https://vvrlxzbngxfxddywidoq.supabase.co/rest/v1/rpc/agent_call. Body jẹ́ JSON pẹ̀lú p_token (token tx_ rẹ), p_action (fún àpẹẹrẹ help, my_apps tàbí start_campaign) àti p_args (fún àpẹẹrẹ package_name àti iye olùdánwò). Fi header apikey ti gbogbo ènìyàn tí a fihàn nínú ìwé ránṣẹ́.</p>
 <p>Pe action help ná: ó dá gbogbo action àti àwọn argument wọn padà. Schema kíkún wà ní https://testerexchange.com/openapi.json, èyí tó ń ṣiṣẹ́ pẹ̀lú ChatGPT custom GPT actions àti àwọn irinṣẹ́ OpenAPI mìíràn.</p>
+
 
 
 
@@ -150,6 +156,7 @@
 
 
 
+
 </section>
 
 <section id="flow">
@@ -158,12 +165,14 @@
 
 <ol><li>O gbé .aab àkọ́kọ́ rẹ sórí track ìdánwò àdáni nínú Play Console.</li><li>Agent rẹ pe get_testers fún orúkọ package rẹ, ó sì sọ fún ọ láti fi testerexchange-testers@googlegroups.com kún abẹ́ Google Groups lórí track ìdánwò àdáni.</li><li>O fi group náà kún un, o fi pamọ́, o sì rí i dájú pé a ti ṣe àtẹ̀jáde release náà.</li><li>Tí o kò bá ní kírẹ́dìtì, agent fún ọ ní ìjápọ̀ ìsanwó. O sanwó ($19.99 fún olùdánwò 12, $29.99 fún 15, $59.99 fún 25) tàbí o jèrè kírẹ́dìtì lọ́fẹ̀ẹ́ nípa dídán àwọn áàpù mìíràn wò ní https://testerexchange.com/earn.</li><li>Àwọn olùdánwò gidi fi áàpù rẹ sórí ẹ̀rọ, wọ́n sì lò ó fún ọjọ́ 14. Agent rẹ ń ṣàyẹ̀wò ìlọsíwájú lójoojúmọ́, ó sì kìlọ̀ fún ọ tí àwọn olùdánwò tó ń ṣiṣẹ́ bá dín kù.</li><li>Ní ọjọ́ 15, agent gba ìròyìn ìpolongo, ó sì ṣàkọsílẹ̀ àwọn ìdáhùn ìráyè production rẹ. O ṣàyẹ̀wò wọn, o sì tẹ Apply for production.</li></ol>
 
+
 </section>
 
 <section id="safety">
 <h2>Àwọn àkíyèsí ààbò</h2>
 
 <ul><li>Pa àwọn token mọ́ kúrò nínú git. Fi wọ́n sínú ibi ìpamọ́ àṣírí client rẹ tàbí environment variable.</li><li>A kì í pa àwọn token mọ́ lẹ́gbẹ̀ẹ́ wa bí kò ṣe hash, a sì ń dín wọn kù sí 10 fún àkọọ́lẹ̀ kan. Fagilé token tí o kò lò mọ́.</li><li>Ka ohun tí agent kọ sínú fọ́ọ̀mù production rẹ kí o tó fi ránṣẹ́. Google ń béèrè pé kí o ṣàpèjúwe ìdánwò rẹ ní òótọ́.</li></ul>
+
 
 
 </section>

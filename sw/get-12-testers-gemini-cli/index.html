@@ -96,6 +96,7 @@
 
 <ol><li>Mwombe wakala wa Gemini CLI asanidi utiaji saini wa toleo kwenye build.gradle.kts ya moduli yako (kizuizi cha signingConfigs chenye storeFile, storePassword, keyAlias na keyPassword, kilichowekwa kwenye aina ya ujenzi ya release). Usiweke manenosiri kwenye git (nyaraka za ujenzi za Android: https://developer.android.com/build/building-cmdline).</li><li>Endesha ./gradlew bundleRelease kwenye terminal. Gradle hujenga na kutia saini kifurushi; .aab kwa kawaida huonekana chini ya app/build/outputs/bundle/release/, lakini angalia matokeo ya ujenzi wako mwenyewe.</li><li>Tengeneza keystore kwa keytool ikiwa huna, na uihifadhi nakala rudufu. Google Play App Signing hutolewa unapopakia toleo lako la kwanza.</li></ol>
 
+
 </section>
 
 <section id="track">
@@ -104,12 +105,14 @@
 
 <ol><li>Fungua Jaribio na toleo &gt; Jaribio &gt; Jaribio la kufungwa, kisha Unda wimbo (au Dhibiti wimbo).</li><li>Bofya Unda toleo jipya, pakia .aab, ongeza jina la toleo na maelezo, Hifadhi kama rasimu, Endelea, kisha Anza kutoa (hatua kutoka https://support.google.com/googleplay/android-developer/answer/9859348).</li><li>Kamilisha kazi za usanidi wa programu kwenye Dashibodi kwanza, vinginevyo kitufe cha toleo kitabaki kimezimwa.</li></ol>
 
+
 </section>
 
 <section id="testers">
 <h2>3. Pata wajaribu wako 12: bila malipo kwanza, kwa malipo baadaye</h2>
 
 <ul><li><b>Njia ya bure:</b> fungua https://testerexchange.com/earn kwenye simu yako na ujaribu programu unazopewa. Kila programu unayojaribu inaleta mjaribu kwenye yako.</li><li><b>Njia ya kulipa:</b> lipa mara moja na wajaribu watapangiwa kiotomatiki. Bei za sasa ziko kwenye https://testerexchange.com/llms.txt.</li><li>Omba wajaribu 15 badala ya 12 ili mjaribu mmoja akiacha usibaki chini ya kiwango cha chini cha Google.</li></ul>
+
 
 
 </section>
@@ -122,6 +125,7 @@
 
 
 
+
 </section>
 
 <section id="ask">
@@ -130,11 +134,13 @@
 <ul><li>“Tumia Tester Exchange kupata wajaribu 15 kwa com.example.app kisha uniambie nifanye nini kwenye Play Console.”</li><li>“Angalia kampeni yangu ya Tester Exchange ya com.example.app kisha uniambie ni wajaribu wangapi walikuwa hai jana.”</li><li>“Pata ripoti ya kampeni na uandae rasimu ya majibu yangu ya ufikiaji wa uzalishaji kutoka kwa takwimu halisi.”</li></ul>
 
 <p>Zana kuu ni get_testers: huongeza programu, hufungua jaribio lake na kurudisha hatua ambazo binadamu pekee anaweza kufanya, kama kuongeza Google Group ya wajaribu kwenye Play Console. Wakala hawezi kulipa wala kubofya Omba ufikiaji wa uzalishaji kwa niaba yako.</p>
+
 </section>
 
 <section id="rest">
 <h2>Huna MCP? Tumia API ya HTTP</h2>
 <p>POST kwenda https://vvrlxzbngxfxddywidoq.supabase.co/rest/v1/rpc/agent_call ukiwa na kichwa cha umma cha apikey kilichoorodheshwa kwenye https://testerexchange.com/agents/ na mwili {&quot;p_token&quot;:&quot;tx_YOUR_TOKEN&quot;,&quot;p_action&quot;:&quot;get_testers&quot;,&quot;p_args&quot;:{&quot;package_name&quot;:&quot;com.example.app&quot;}}. Skima iko kwenye https://testerexchange.com/openapi.json. Zana zaidi: https://testerexchange.com/guide/ai-builders/.</p>
+
 
 
 

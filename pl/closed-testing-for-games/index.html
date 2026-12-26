@@ -97,6 +97,7 @@
 <ul><li><b>Zgodność urządzeń:</b> testerzy widzą „Twoje urządzenie nie jest zgodne” i nie mogą zainstalować gry.</li><li><b>Rozmiar pobierania:</b> duże pierwsze pobranie przez dane komórkowe zniechęca testerów.</li><li><b>Długość sesji:</b> nikt nie będzie przez dwa tygodnie codziennie grał w 20-minutowy poziom.</li><li><b>Braki w treści:</b> wersja z jednym poziomem kończy się w trzecim dniu.</li></ul>
 
 
+
 </section>
 
 <section id="build">
@@ -105,6 +106,7 @@
 <ul><li><b>Unity:</b> zbuduj Android App Bundle (.aab), użyj IL2CPP z włączonym ARM64 (Google Play wymaga obsługi 64 bitów) i ustaw minimalny poziom API tak, by nie wykluczał więcej telefonów, niż trzeba. Jeśli build jest duży, użyj Play Asset Delivery zamiast jednego ogromnego pobrania.</li><li><b>Unreal Engine:</b> spakuj projekt na Androida jako App Bundle z arm64, sprawdź docelowy i minimalny poziom SDK w Project Settings i utrzymaj małe pierwsze pobranie, przenosząc opcjonalną zawartość do paczek zasobów.</li><li><b>Godot:</b> użyj szablonu eksportu na Androida z włączonym buildem Gradle i eksportuj jako AAB. Upewnij się, że arm64-v8a jest uwzględnione, i przetestuj renderer na słabym telefonie, bo niektóre urządzenia lepiej radzą sobie z rendererem Compatibility niż z Forward+ lub Mobile.</li><li><b>Wszystkie silniki:</b> celuj w poziom API, którego Google Play aktualnie wymaga od nowych aplikacji, i podpisuj za pomocą Play App Signing.</li></ul>
 
 <p>Po przesłaniu otwórz Katalog urządzeń w Play Console, by zobaczyć, ile urządzeń obsługuje Twój build. Jeśli duża część jest wykluczona, popraw to, zanim pojawią się testerzy.</p>
+
 </section>
 
 <section id="setup">
@@ -113,6 +115,7 @@
 
 <ol><li>Utwórz lub otwórz ścieżkę testu zamkniętego: Testowanie i publikowanie, potem Testowanie, Test zamknięty.</li><li>Dodaj kraje, w których mieszkają Twoi testerzy.</li><li>Dodaj testerów przez listę e-mail lub grupę Google. W przypadku Tester Exchange dodaj testerexchange-testers@googlegroups.com.</li><li>Prześlij plik .aab, wyślij wersję do sprawdzenia i poczekaj, aż pojawi się status Opublikowana.</li><li>Udostępnij link do zapisu. Za pierwszym razem może zacząć działać dopiero po kilku godzinach.</li></ol>
 <p>Jeśli testerzy zgłaszają „aplikacja niedostępna”, zobacz poradnik o tym, jak to naprawić. Opisuje błędne konta, kraje i nieopublikowane ścieżki.</p>
+
 </section>
 
 <section id="players">
@@ -121,12 +124,14 @@
 <ul><li><b>Dni 1 do 3:</b> ukończyć samouczek i pierwszy poziom. Zgłosić wszystko, co jest niejasne.</li><li><b>Dni 4 do 7:</b> zagrać jedną krótką sesję dziennie; wypróbować ustawienia, dźwięk, sterowanie i pauzę.</li><li><b>Dni 8 do 11:</b> wypróbować nowy build z poprawkami; powtórzyć poziom, by sprawdzić, czy gra się lepiej.</li><li><b>Dni 12 do 14:</b> zagrać w najtrudniejszą dostępną zawartość i zgłosić awarie, lagi lub szybkie zużycie baterii.</li></ul>
 
 <p>Jeśli Twoja gra ma codzienne nagrody, krótkie wyzwanie dnia lub szybki tryb, wskaż go testerom. Naturalnie pasuje do codziennego rytmu.</p>
+
 </section>
 
 <section id="engage">
 <h2>Pokaż zaangażowanie</h2>
 
 <ul><li>Wydaj co najmniej jedną aktualizację w trakcie testu, najlepiej dwie. Naprawa zgłoszonej awarii to najlepsza historia do formularza.</li><li>Użyj Android vitals i raportu przedpremierowego w Play Console, by znaleźć awarie i ANR-y na prawdziwych urządzeniach.</li><li>Zbieraj opinie pisemne w prostym formularzu: model urządzenia, co zrobił tester, co się stało.</li><li>Prowadź dziennik: aktywni testerzy dziennie, sesje, znalezione błędy i wydane buildy.</li></ul>
+
 
 
 </section>
@@ -138,11 +143,13 @@
 
 
 
+
 </section>
 
 <section id="testers">
 <h2>Jak zdobyć wystarczająco graczy</h2>
 <p>Poproś o 15 testerów zamiast 12, bo gracze szybko odpadają. Tester Exchange wysyła prawdziwych ludzi, którzy grają na własnych telefonach z Androidem, i pokazuje codzienne użycie każdego testera: 19,99 USD za 12, 29,99 USD za 15 lub 59,99 USD za 25, płatne jednorazowo. Testerów możesz też zdobyć za darmo, testując aplikacje i gry innych deweloperów na https://testerexchange.com/earn.</p>
+
 
 
 

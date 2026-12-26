@@ -96,6 +96,7 @@
 
 <ol><li>Požádejte agenta v Gemini CLIu, aby nastavil podepisování vydání v souboru build.gradle.kts vašeho modulu (blok signingConfigs s storeFile, storePassword, keyAlias a keyPassword, použitý u typu sestavení release). Hesla nedávejte do gitu (dokumentace Androidu k sestavení: https://developer.android.com/build/building-cmdline ).</li><li>V terminálu spusťte ./gradlew bundleRelease. Gradle balíček sestaví a podepíše; soubor .aab se obvykle objeví v app/build/outputs/bundle/release/, ale zkontrolujte výstup vlastního sestavení.</li><li>Pokud nemáte úložiště klíčů, vytvořte ho pomocí keytool a zálohujte si ho. Podepisování aplikací Google Play se nabídne při nahrání prvního vydání.</li></ol>
 
+
 </section>
 
 <section id="track">
@@ -104,12 +105,14 @@
 
 <ol><li>Otevřete Test a vydání &gt; Testování &gt; Uzavřené testování a klikněte na Vytvořit kanál (nebo Spravovat kanál).</li><li>Klikněte na Vytvořit nové vydání, nahrajte .aab, přidejte název a poznámky k vydání, Uložit jako koncept, Další a Zahájit zavedení (postup z https://support.google.com/googleplay/android-developer/answer/9859348 ).</li><li>Nejdřív na Přehledu dokončete úlohy nastavení aplikace, jinak zůstane tlačítko vydání neaktivní.</li></ol>
 
+
 </section>
 
 <section id="testers">
 <h2>3. Získejte 12 testerů: nejdřív zdarma, potom za peníze</h2>
 
 <ul><li><b>Bezplatná cesta:</b> otevřete na telefonu https://testerexchange.com/earn a testujte aplikace, které dostanete. Každá aplikace, kterou otestujete, přivede testera k té vaší.</li><li><b>Placená cesta:</b> zaplaťte jednorázově a testery vám přiřadíme automaticky. Aktuální ceny jsou na https://testerexchange.com/llms.txt .</li><li>Požádejte o 15 testerů místo 12, aby vás jeden odpadlík nepřipravil o splnění minima od Googlu.</li></ul>
+
 
 
 </section>
@@ -122,6 +125,7 @@
 
 
 
+
 </section>
 
 <section id="ask">
@@ -130,11 +134,13 @@
 <ul><li>„Použij Tester Exchange a získej 15 testerů pro com.example.app a řekni mi, co musím udělat v Play Console.“</li><li>„Zkontroluj moji kampaň v Tester Exchange pro com.example.app a řekni mi, kolik testerů bylo včera aktivních.“</li><li>„Stáhni report kampaně a navrhni mé odpovědi k žádosti o přístup do produkce podle skutečných čísel.“</li></ul>
 
 <p>Hlavní nástroj je get_testers: přidá aplikaci, spustí její test a vrátí kroky, které zvládne jen člověk, například přidání Google skupiny testerů v Play Console. Agent za vás nemůže platit ani kliknout na Požádat o přístup do produkce.</p>
+
 </section>
 
 <section id="rest">
 <h2>Bez MCP? Použijte HTTP API</h2>
 <p>Pošlete POST na https://vvrlxzbngxfxddywidoq.supabase.co/rest/v1/rpc/agent_call s veřejnou hlavičkou apikey uvedenou na https://testerexchange.com/agents/ a tělem {&quot;p_token&quot;:&quot;tx_YOUR_TOKEN&quot;,&quot;p_action&quot;:&quot;get_testers&quot;,&quot;p_args&quot;:{&quot;package_name&quot;:&quot;com.example.app&quot;}} . Schéma je na https://testerexchange.com/openapi.json . Další nástroje: https://testerexchange.com/guide/ai-builders/ .</p>
+
 
 
 

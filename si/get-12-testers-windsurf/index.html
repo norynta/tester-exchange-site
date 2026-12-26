@@ -96,6 +96,7 @@
 
 <ol><li>ඔබේ මොඩියුලයේ build.gradle.kts හි release අත්සන් කිරීම වින්‍යාස කරන ලෙස Windsurf හි ඒජන්තයාගෙන් ඉල්ලන්න (storeFile, storePassword, keyAlias සහ keyPassword සහිත signingConfigs කොටසක්, release build type මත සකසා). මුරපද git වලින් බැහැර තබන්න (Android හි build ලේඛන: https://developer.android.com/build/building-cmdline).</li><li>ටර්මිනලයේ ./gradlew bundleRelease ධාවනය කරන්න. Gradle bundle එක ගොඩනගා අත්සන් කරයි; .aab සාමාන්‍යයෙන් app/build/outputs/bundle/release/ යටතේ දිස් වේ, නමුත් ඔබේම build ප්‍රතිදානය පරීක්ෂා කරන්න.</li><li>ඔබ සතුව keystore එකක් නොමැති නම් keytool මගින් සාදා එහි උපස්ථයක් තබාගන්න. ඔබ පළමු නිකුතුව උඩුගත කරන විට Google Play App Signing පිරිනැමේ.</li></ol>
 
+
 </section>
 
 <section id="track">
@@ -104,12 +105,14 @@
 
 <ol><li>Test and release &gt; Testing &gt; Closed testing විවෘත කරන්න, ඉන්පසු Create track (හෝ Manage track) තෝරන්න.</li><li>Create new release ක්ලික් කරන්න, .aab උඩුගත කරන්න, නිකුතුවේ නම සහ සටහන් එක් කරන්න, Save as draft, Next, ඉන්පසු Start rollout (පියවර https://support.google.com/googleplay/android-developer/answer/9859348 වෙතින්).</li><li>පළමුව Dashboard හි ඇප් සැකසුම් කාර්යයන් සම්පූර්ණ කරන්න, නැතිනම් නිකුතු බොත්තම අක්‍රිය ව පවතී.</li></ol>
 
+
 </section>
 
 <section id="testers">
 <h2>3. ඔබේ ටෙස්ටර්වරු 12 දෙනා ලබාගන්න: මුලින් නොමිලේ, පසුව ගෙවා</h2>
 
 <ul><li><b>නොමිලේ මාර්ගය:</b> ඔබේ දුරකථනයෙන් https://testerexchange.com/earn විවෘත කර ඔබට ලැබෙන ඇප් පරීක්ෂා කරන්න. ඔබ පරීක්ෂා කරන සෑම ඇප් එකක්ම ඔබේ ඇප් එකට ටෙස්ටර් කෙනෙකු ගෙන එයි.</li><li><b>ගෙවීම් මාර්ගය:</b> එක් වරක් ගෙවන්න, ටෙස්ටර්වරු ස්වයංක්‍රීයව පවරනු ලැබේ. වත්මන් මිල ගණන් https://testerexchange.com/llms.txt හි දක්වා ඇත.</li><li>12ට වඩා 15 ක් ඉල්ලන්න, එවිට එක් අයෙකු ඉවත් වුවද ඔබ Google ගේ අවමයට වඩා පහළට නොවැටේ.</li></ul>
+
 
 
 </section>
@@ -122,6 +125,7 @@
 
 
 
+
 </section>
 
 <section id="ask">
@@ -130,11 +134,13 @@
 <ul><li>&quot;Tester Exchange භාවිතා කර com.example.app සඳහා ටෙස්ටර්වරු 15 දෙනෙකු ලබාගෙන Play Console හි මා කළ යුත්තේ කුමක්දැයි කියන්න.&quot;</li><li>&quot;com.example.app සඳහා මගේ Tester Exchange ව්‍යාපාරය පරීක්ෂා කර ඊයේ සක්‍රීය ටෙස්ටර්වරු කී දෙනෙක් සිටියාදැයි කියන්න.&quot;</li><li>&quot;ව්‍යාපාර වාර්තාව ලබාගෙන සැබෑ සංඛ්‍යා මත පදනම්ව මගේ production ප්‍රවේශ පිළිතුරු කෙටුම්පත් කරන්න.&quot;</li></ul>
 
 <p>ප්‍රධාන මෙවලම get_testers වේ: එය ඇප් එක එක් කරයි, එහි පරීක්ෂණය විවෘත කරයි, සහ මිනිසෙකුට පමණක් කළ හැකි පියවර නැවත ලබා දෙයි, උදාහරණයක් ලෙස Play Console හි ටෙස්ටර්වරුන්ගේ Google Group එක එක් කිරීම. ඒජන්තයාට ඔබ වෙනුවෙන් ගෙවීමට හෝ Apply for production ක්ලික් කිරීමට නොහැක.</p>
+
 </section>
 
 <section id="rest">
 <h2>MCP නැද්ද? HTTP API භාවිතා කරන්න</h2>
 <p>https://testerexchange.com/agents/ හි ලැයිස්තුගත පොදු apikey header එක සමඟ සහ {&quot;p_token&quot;:&quot;tx_YOUR_TOKEN&quot;,&quot;p_action&quot;:&quot;get_testers&quot;,&quot;p_args&quot;:{&quot;package_name&quot;:&quot;com.example.app&quot;}} body එක සමඟ https://vvrlxzbngxfxddywidoq.supabase.co/rest/v1/rpc/agent_call වෙත POST කරන්න. ස්කීමාව https://testerexchange.com/openapi.json හි ඇත. තවත් මෙවලම්: https://testerexchange.com/guide/ai-builders/.</p>
+
 
 
 

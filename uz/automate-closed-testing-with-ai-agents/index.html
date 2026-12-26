@@ -96,6 +96,7 @@
 <ul><li><b>Agent qila oladi:</b> ilovangizni qoʻshish, tester kampaniyasini ochish, kreditlaringizni qoʻllash, nechta tester faol ekanini tekshirish, kampaniyani toʻxtatish yoki yopish, kunlik faollik hisobotini olish va undan production ruxsati javoblarining qoralamasini yozishga yordam berish.</li><li><b>Inson qilishi kerak:</b> Play Console’da testerlar Google Group’ini yopiq trekka qoʻshish, relizni nashr etish, kreditlar uchun toʻlash (toʻlov har doim odamning brauzerida amalga oshadi) va Apply for production tugmasini bosish.</li><li><b>Hech kim avtomatlashtira olmaydi:</b> 14 kunlik haqiqiy foydalanish. Buni haqiqiy odamlar oʻz Android telefonlarida bajaradi, Google qoidasining butun mohiyati ham shu.</li></ul>
 
 
+
 </section>
 
 <section id="token">
@@ -103,6 +104,7 @@
 
 
 <ol><li>https://testerexchange.com/api sahifasida tizimga kiring.</li><li>Shaxsiy token yarating. U tx_ bilan boshlanadi. Uni hoziroq nusxalab, parol kabi saqlang.</li><li>Tokenlarni istalgan vaqtda bekor qilish mumkin. Token kampaniyalar uchun kreditlarni sarflay oladi, lekin pul toʻlay, pul yechib ola yoki hisobingizni oʻchira olmaydi.</li></ol>
+
 
 </section>
 
@@ -116,12 +118,14 @@
 
 
 
+
 </section>
 
 <section id="tool">
 <h2>3. Boshlash uchun yagona vosita: get_testers</h2>
 <p>Butun vositalar roʻyxatini oʻrganish shart emas. Asosiy vosita — <b>get_testers(package_name, name?)</b>. Bitta chaqiruv ilovangizni qoʻshadi, testini ochadi, kreditlaringizni qoʻllaydi va jarayoningiz hamda faqat inson bajara oladigan qadamlarni qaytaradi, masalan, Play Console’da Google Group’ni qoʻshish. Jarayonni tekshirish uchun uni istalgan vaqtda yana chaqiring.</p>
 <p>Qolgan vositalar tafsilotlarni qamrab oladi: my_apps, campaign_report (testerlar, kunlik faollik, fikr-mulohazalar va production ruxsati maʼlumotlari), add_testers, set_campaign_status (toʻxtatish, davom ettirish yoki yopish; ishlatilmagan kreditlar balansingizga qaytadi), share_kit va buy_credits_links, u inson toʻlashi uchun checkout havolalarini qaytaradi.</p>
+
 
 
 
@@ -133,12 +137,14 @@
 <ul><li>&quot;com.example.app uchun 15 ta tester ol va Play Console’da nima qilishim kerakligini ayt.&quot;</li><li>&quot;Tester Exchange’dagi com.example.app kampaniyamni tekshir. Bu hafta har kuni nechta tester faol boʻldi?&quot;</li><li>&quot;Kampaniya hisobotini ol va production ruxsati javoblarimning qoralamasini yoz. Faqat haqiqiy raqamlardan foydalan.&quot;</li><li>&quot;Production ruxsati tasdiqlangani uchun com.example.app kampaniyasini hozir yop.&quot;</li></ul>
 
 <p>12 emas, 15 ta tester soʻrang, shunda bitta chiqib ketgan tester sizni Google minimumidan pastga tushirib yubormaydi.</p>
+
 </section>
 
 <section id="http">
 <h2>Skriptlar va CI uchun HTTP API</h2>
 <p>Vositangiz MCP bilan ishlamasa, HTTP endpointdan foydalaning: POST https://vvrlxzbngxfxddywidoq.supabase.co/rest/v1/rpc/agent_call. Soʻrov tanasi JSON boʻlib, unda p_token (tx_ tokeningiz), p_action (masalan, help, my_apps yoki start_campaign) va p_args (masalan, package_name va testerlar soni) bor. Hujjatlarda koʻrsatilgan ommaviy apikey sarlavhasini yuboring.</p>
 <p>Avval help amalini chaqiring: u barcha amallar va ularning argumentlarini qaytaradi. Toʻliq sxema https://testerexchange.com/openapi.json manzilida, u ChatGPT custom GPT actions va boshqa OpenAPI vositalari bilan ishlaydi.</p>
+
 
 
 
@@ -150,6 +156,7 @@
 
 
 
+
 </section>
 
 <section id="flow">
@@ -158,12 +165,14 @@
 
 <ol><li>Siz birinchi .aab faylingizni Play Console’dagi yopiq trekka yuklaysiz.</li><li>Agentingiz paket nomingiz uchun get_testers’ni chaqiradi va yopiq trekda Google Groups ostiga testerexchange-testers@googlegroups.com’ni qoʻshishni aytadi.</li><li>Siz guruhni qoʻshasiz, saqlaysiz va reliz nashr etilganiga ishonch hosil qilasiz.</li><li>Kreditlaringiz yetmasa, agent sizga checkout havolasini beradi. Siz toʻlaysiz (12 tester uchun $19.99, 15 uchun $29.99, 25 uchun $59.99) yoki https://testerexchange.com/earn sahifasida boshqa ilovalarni test qilib, bepul kredit ishlaysiz.</li><li>Haqiqiy testerlar ilovangizni 14 kun davomida oʻrnatib, ishlatadi. Agentingiz jarayonni har kuni tekshiradi va faol testerlar kamaysa, sizni ogohlantiradi.</li><li>15-kuni agent kampaniya hisobotini oladi va production ruxsati javoblarining qoralamasini yozadi. Siz ularni koʻrib chiqib, Apply for production tugmasini bosasiz.</li></ol>
 
+
 </section>
 
 <section id="safety">
 <h2>Xavfsizlik boʻyicha eslatmalar</h2>
 
 <ul><li>Tokenlarni git’dan tashqarida saqlang. Ularni klientingizning maxfiy maʼlumotlar ombori yoki muhit oʻzgaruvchisiga joylang.</li><li>Tokenlar bizda faqat xesh koʻrinishida saqlanadi va har bir hisob uchun 10 tadan oshmaydi. Endi ishlatmaydigan har qanday tokenni bekor qiling.</li><li>Yuborishdan oldin agent production shakliga yozganlarini oʻqib chiqing. Google testingizni rostgoʻylik bilan tasvirlashingizni soʻraydi.</li></ul>
+
 
 
 </section>

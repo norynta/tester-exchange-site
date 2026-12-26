@@ -96,6 +96,7 @@
 <ul><li>Jelenleg legalább 12 tesztelő van feliratkozva. A Google ezt a kérés napján követeli meg, nem csak valamikor.</li><li>Ezek a tesztelők legalább 14 egymást követő napja fel vannak iratkozva.</li><li>A tesztelők ténylegesen használták az appot, és le tudod írni, hogyan.</li><li>Van összefoglalnivaló visszajelzésed, és legalább egy változtatás, amelyet emiatt végeztél.</li><li>Az Appnyilatkozatok, az áruházi adatlap és az Irányelvek állapota oldalon nincs nyitott probléma.</li></ul>
 
 <p>Ne zárd le a zárt tesztet, és ne távolíts el tesztelőket a kérés beküldésekor. Ha a Google további tesztelést kér, szükséged lesz rájuk.</p>
+
 </section>
 
 <section id="apply">
@@ -104,12 +105,14 @@
 
 <ol><li>Nyisd meg a Play Console-t, és menj az appod Irányítópultjára.</li><li>Kattints az Éles hozzáférés kérése gombra. A Google akkor jeleníti meg, amikor a zárt tesztelési követelmény teljesül.</li><li>Válaszolj a három részre: a zárt tesztedről (toborzás, aktivitás, visszajelzések), az appodról (közönség, érték, várt telepítések az első évben) és az éles készenlétről (mit változtattál, és miből tudod, hogy kész).</li><li>Kattints a Kérés gombra. A Google figyelmeztet, hogy a válaszok elvesznek, ha elhagyod az oldalt a Tovább vagy a Kérés előtt, ezért előbb máshol írd meg őket.</li></ol>
 <p>Az éles hozzáférési kérdésekről szóló útmutató minden kérdést elmagyaráz, az ingyenes eszköz a https://testerexchange.com/tools/production-answers/ oldalon pedig a valódi számaidból fogalmaz válaszokat.</p>
+
 </section>
 
 <section id="wait">
 <h2>Mennyi ideig tart az ellenőrzés</h2>
 <p>A Google Súgóközpontja szerint az éles hozzáférési kérelem ellenőrzése <b>általában hét napig vagy rövidebb ideig tart, de alkalmanként tovább is eltarthat</b>. A fióktulajdonos e-mailt kap, amikor az ellenőrzés befejeződött.</p>
 <p>A Google nem közöl módot a gyorsításra. Nem szokatlan, ha egy hétnél pár nappal tovább kell várni, és a támogatás megkeresése általában nem változtat az időzítésen. Használd az időt a további teszteléshez és a hibák javításához; a tesztelők a zárt sávodon maradnak.</p>
+
 
 
 
@@ -121,6 +124,7 @@
 <ul><li><b>Jóváhagyva:</b> hozzáférsz az Éles oldalhoz, és közzéteheted az appodat a Google Playen. A nyílt tesztelés is elérhetővé válik.</li><li><b>További tesztelés szükséges:</b> a Google szerint lehet, hogy tovább kell futtatnod a zárt tesztet, például ha 12-nél kevesebb feliratkozott tesztelőd volt, vagy nem volt elég aktivitás. Lásd az útmutatót arról, mit tegyél, ha elutasítják az éles hozzáférést.</li></ul>
 
 
+
 </section>
 
 <section id="release">
@@ -128,6 +132,7 @@
 <p>Az éles hozzáférés nem azonos azzal, hogy élesben vagy. Még létre kell hoznod egy éles kiadást, amely a Google szokásos appellenőrzésén megy át, mint bármelyik másik app. A Google nem ígér fix időt erre az ellenőrzésre. Az új fiókok új appjai gyakran tovább tartanak, mint a bevett fiókok frissítései, ezért hagyj rá több napot, és tartalékkal tervezd az indulás dátumát.</p>
 
 <ol><li>Menj ide: Tesztelés és kiadás, majd Éles, majd Új kiadás létrehozása.</li><li>Léptesd elő a buildet a zárt sávodról, vagy tölts fel egy új .aab fájlt. A biztonságosabb választás az a build, amelyet a tesztelőid már futtattak.</li><li>Írj kiadási megjegyzéseket, és válaszd ki az országokat.</li><li>Fontold meg a fokozatos bevezetést (például a felhasználók 20%-ával), hogy korán elkaphasd a problémákat.</li><li>Küldd el a módosításokat ellenőrzésre a Közzétételi áttekintésben. Ha a kezelt közzététel be van kapcsolva, jóváhagyás után kattints a Közzététel gombra, hogy akkor menj élesbe, amikor akarod.</li><li>Jóváhagyás és közzététel után eltarthat egy ideig, mire az app megjelenik a Play Áruház keresésében. Addig oszd meg a közvetlen linket.</li></ol>
+
 
 </section>
 
@@ -137,12 +142,14 @@
 <ul><li><b>A zárt sáv beállítása és az első ellenőrzés:</b> néhány órától néhány napig.</li><li><b>Zárt teszt:</b> legalább 14 nap, miután 12 tesztelő feliratkozott.</li><li><b>Éles hozzáférés ellenőrzése:</b> a Google szerint általában hét nap vagy kevesebb.</li><li><b>Az első éles kiadás ellenőrzése:</b> gyakran néhány nap; lehet hosszabb is.</li><li><b>Összesen:</b> számolj kb. négy héttel az első zárt tesztes feltöltéstől a nyilvános megjelenésig, és többel, ha bármit javítani kell.</li></ul>
 
 
+
 </section>
 
 <section id="after">
 <h2>Az indulás után</h2>
 <p>A Google azt tanácsolja, hogy az éles frissítések közzététele előtt tesztelj tovább. Tartsd meg a zárt sávot béta csatornaként a korai tesztelőidnek, és fontold meg a nyílt tesztelést egy nagyobb közönségnek.</p>
 <p>Ha még nem érted el a 14. napot, a legnagyobb időmegtakarítás az, ha eleve elég tesztelővel indulsz. A Tester Exchange valódi embereket küld, akik a saját Android-telefonjukon tesztelnek: 19,99 dollár 12-ért, 29,99 dollár 15-ért vagy 59,99 dollár 25-ért, egyszeri fizetéssel, vagy ingyen, ha más fejlesztők appjait teszteled a https://testerexchange.com/earn oldalon. 15-öt javasolunk, hogy egy kieső ne vigyen 12 alá közvetlenül a kérés előtt.</p>
+
 
 
 

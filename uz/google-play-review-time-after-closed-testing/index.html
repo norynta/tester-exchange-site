@@ -96,6 +96,7 @@
 <ul><li>Hozirning oʻzida kamida 12 tester opt-in holatida. Google buni ariza bergan kuningizda talab qiladi, qachondir boʻlgani yetmaydi.</li><li>Bu testerlar kamida ketma-ket 14 kun opt-in holatida turgan.</li><li>Testerlar ilovadan haqiqatan foydalangan va siz qanday foydalanganini tasvirlay olasiz.</li><li>Xulosa qilish uchun fikr-mulohazalaringiz va ular sababli kiritgan kamida bitta oʻzgarishingiz bor.</li><li>App content declarations, store listing va Policy status’da ochiq muammolar yoʻq.</li></ul>
 
 <p>Ariza berganingizda yopiq testni yopmang va testerlarni olib tashlamang. Google qoʻshimcha test istasa, ular kerak boʻladi.</p>
+
 </section>
 
 <section id="apply">
@@ -104,12 +105,14 @@
 
 <ol><li>Play Console’ni oching va ilovangiz Dashboard’iga oʻting.</li><li>Apply for production tugmasini bosing. Google yopiq test talabi bajarilgandan keyingina buni koʻrsatadi.</li><li>Uch qismga javob bering: yopiq testingiz haqida (jalb qilish, faollik, fikr-mulohazalar), ilovangiz haqida (auditoriya, qiymat, birinchi yildagi kutilgan oʻrnatishlar) va production’ga tayyorlik haqida (nimani oʻzgartirdingiz va tayyor ekaniga qanday ishonch hosil qildingiz).</li><li>Apply tugmasini bosing. Google ogohlantiradi: Next yoki Apply’dan oldin sahifadan chiqsangiz, javoblar yoʻqoladi, shuning uchun ularni avval boshqa joyda yozib oling.</li></ol>
 <p>Production ruxsati savollari boʻyicha qoʻllanma har bir savolni tushuntiradi, https://testerexchange.com/tools/production-answers/ dagi bepul vosita esa javoblar qoralamasini haqiqiy raqamlaringizdan yozadi.</p>
+
 </section>
 
 <section id="wait">
 <h2>Tekshiruv qancha vaqt oladi</h2>
 <p>Google Help Center yozishicha, production ruxsati arizasini koʻrib chiqish <b>odatda yetti kun yoki undan kam vaqt oladi, lekin baʼzan uzoqroq boʻlishi mumkin</b>. Tekshiruv tugagach, hisob egasiga email keladi.</p>
 <p>Google buni tezlashtirish yoʻlini eʼlon qilmagan. Bir haftadan keyin yana bir necha kun kutish gʻayrioddiy emas, qoʻllab-quvvatlash xizmatiga murojaat qilish esa odatda muddatni oʻzgartirmaydi. Vaqtdan test qilish va xatolarni tuzatish uchun foydalaning; testerlar yopiq trekingizda qoladi.</p>
+
 
 
 
@@ -121,6 +124,7 @@
 <ul><li><b>Tasdiqlandi:</b> Production sahifasiga kirib, ilovangizni Google Play’da nashr eta olasiz. Ochiq test (open testing) ham mavjud boʻladi.</li><li><b>Qoʻshimcha test kerak:</b> Google yopiq testni davom ettirishingiz kerak boʻlishi mumkinligini aytadi, masalan, opt-in qilgan testerlar 12 tadan kam boʻlsa yoki faollik yetarli boʻlmasa. Production ruxsati rad etilganda nima qilish haqidagi qoʻllanmaga qarang.</li></ul>
 
 
+
 </section>
 
 <section id="release">
@@ -128,6 +132,7 @@
 <p>Production ruxsati ilova jonli (live) boʻlishi bilan bir xil emas. Baribir production relizini yaratishingiz kerak va u har qanday boshqa ilova kabi Google’ning odatiy ilova tekshiruvidan oʻtadi. Google bu tekshiruv uchun aniq vaqtni va'da qilmaydi. Yangi hisobdagi yangi ilovalar koʻpincha mavjud hisoblardagi yangilanishlarga qaraganda uzoqroq vaqt oladi, shuning uchun bir necha kun ajrating va ishga tushirish sanangizni zaxira bilan rejalashtiring.</p>
 
 <ol><li>Test and release → Production → Create new release yoʻlidan boring.</li><li>Build’ni yopiq trekdan koʻtaring (promote) yoki yangi .aab yuklang. Testerlaringiz allaqachon ishlatgan build’dan foydalanish xavfsizroq.</li><li>Reliz izohlarini yozing va mamlakatlarni tanlang.</li><li>Bosqichma-bosqich chiqarishni (staged rollout) koʻrib chiqing (masalan, foydalanuvchilarning 20 foizi), shunda muammolarni erta payqaysiz.</li><li>Publishing overview’da oʻzgarishlarni tekshiruvga yuboring. Managed publishing yoqilgan boʻlsa, tasdiqlangandan keyin oʻzingiz tanlagan paytda jonli qilish uchun Publish tugmasini bosing.</li><li>Tasdiqlanib, nashr etilgandan keyin ilovaning Play Store qidiruvida paydo boʻlishi biroz vaqt olishi mumkin. Shu orada toʻgʻridan-toʻgʻri havolani ulashing.</li></ol>
+
 
 </section>
 
@@ -137,12 +142,14 @@
 <ul><li><b>Yopiq trekni sozlash va birinchi tekshiruv:</b> bir necha soatdan bir necha kungacha.</li><li><b>Yopiq test:</b> 12 tester opt-in qilgandan keyin kamida 14 kun.</li><li><b>Production ruxsati tekshiruvi:</b> Google yozishicha, odatda yetti kun yoki kam.</li><li><b>Birinchi production relizi tekshiruvi:</b> koʻpincha bir necha kun; uzoqroq boʻlishi mumkin.</li><li><b>Jami:</b> birinchi yopiq test yuklashidan ommaviy roʻyxatga olinishgacha taxminan toʻrt hafta rejalashtiring, biror narsani tuzatish kerak boʻlsa, koʻproq.</li></ul>
 
 
+
 </section>
 
 <section id="after">
 <h2>Ishga tushirilgandan keyin</h2>
 <p>Google production yangilanishlarini nashr etishdan oldin ilovani test qilishda davom etishni maslahat beradi. Yopiq trekni dastlabki testerlaringiz uchun beta kanal sifatida saqlang va kengroq auditoriya uchun ochiq testni koʻrib chiqing.</p>
 <p>14-kunga hali yetmagan boʻlsangiz, vaqtni eng koʻp tejaydigan narsa — yetarli testerlar bilan boshlash. Tester Exchange oʻz Android telefonlaridagi haqiqiy odamlarni yuboradi: 12 tasi uchun $19.99, 15 tasi uchun $29.99 yoki 25 tasi uchun $59.99, bir marta toʻlanadi, yoki https://testerexchange.com/earn sahifasida boshqa dasturchilarning ilovalarini test qilsangiz, bepul. Ariza berishdan oldin chiqib ketgan tester sizni 12 tadan pastga tushirmasligi uchun 15 tani tavsiya qilamiz.</p>
+
 
 
 

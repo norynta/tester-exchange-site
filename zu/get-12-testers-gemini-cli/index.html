@@ -96,6 +96,7 @@
 
 <ol><li>Cela umeleli we-Gemini CLI asethe ukusayina kokukhishwa ku-build.gradle.kts yemojuli yakho (ibhlokhi ye-signingConfigs ene-storeFile, storePassword, keyAlias ne-keyPassword, esethwe ohlotsheni lwe-release build). Gcina amaphasiwedi ngaphandle kwe-git (imibhalo yokwakha ye-Android: https://developer.android.com/build/building-cmdline).</li><li>Qhuba ./gradlew bundleRelease ku-terminal. I-Gradle yakha futhi isayine iphakheji; i-.aab ivame ukubonakala ku-app/build/outputs/bundle/release/, kodwa hlola umphumela wokwakha kwakho.</li><li>Dala i-keystore nge-keytool uma ungenayo, bese uyigcina ikhophi. I-Google Play App Signing iyanikezwa lapho ulayisha ukukhishwa kwakho kokuqala.</li></ol>
 
+
 </section>
 
 <section id="track">
@@ -104,12 +105,14 @@
 
 <ol><li>Vula i-Test and release &gt; Testing &gt; Closed testing, bese i-Create track (noma i-Manage track).</li><li>Chofoza i-Create new release, layisha i-.aab, engeza igama nezinothi zokukhishwa, i-Save as draft, i-Next, bese i-Start rollout (izinyathelo ezivela ku-https://support.google.com/googleplay/android-developer/answer/9859348).</li><li>Qala uphothule imisebenzi yokusetha uhlelo lokusebenza ku-Dashboard, uma kungenjalo inkinobho yokukhishwa ihlala ivaliwe.</li></ol>
 
+
 </section>
 
 <section id="testers">
 <h2>3. Thola abahloli bakho abangu-12: mahhala kuqala, ngokukhokha kamuva</h2>
 
 <ul><li><b>Indlela yamahhala:</b> vula i-https://testerexchange.com/earn efonini lakho bese uhlola izinhlelo zokusebenza ozinikezwayo. Uhlelo lokusebenza ngalunye oluhlolayo lilethela owakho umhloli.</li><li><b>Indlela yokukhokha:</b> khokha kanye futhi abahloli abelwa ngokuzenzakalelayo. Amanani wamanje abhalwe ku-https://testerexchange.com/llms.txt.</li><li>Cela abahloli abangu-15 esikhundleni sabangu-12 ukuze oyedwa ophumayo angakushiyi ngaphansi kobuncane be-Google.</li></ul>
+
 
 
 </section>
@@ -122,6 +125,7 @@
 
 
 
+
 </section>
 
 <section id="ask">
@@ -130,11 +134,13 @@
 <ul><li>“Sebenzisa i-Tester Exchange ukuthola abahloli abangu-15 be-com.example.app bese ungitshela engifanele ukukwenza ku-Play Console.”</li><li>“Hlola umkhankaso wami we-Tester Exchange we-com.example.app bese ungitshela ukuthi bangaki abahloli ababesebenza izolo.”</li><li>“Thola umbiko womkhankaso bese ubhala izimpendulo zami zokufinyelela ekukhiqizweni ezivela kunombolo zangempela.”</li></ul>
 
 <p>Ithuluzi eliyinhloko yi-get_testers: iyengeza uhlelo lokusebenza, ivule ukuhlolwa kwalo futhi ibuyise izinyathelo okungenziwa umuntu kuphela, njengokwengeza i-Google Group yabahloli ku-Play Console. Umeleli akakwazi ukukhokha noma ukuchofoza i-Apply for production esikhundleni sakho.</p>
+
 </section>
 
 <section id="rest">
 <h2>Awunayo i-MCP? Sebenzisa i-HTTP API</h2>
 <p>I-POST ku-https://vvrlxzbngxfxddywidoq.supabase.co/rest/v1/rpc/agent_call nenhloko ye-apikey yomphakathi ebhalwe ku-https://testerexchange.com/agents/ nomzimba {&quot;p_token&quot;:&quot;tx_YOUR_TOKEN&quot;,&quot;p_action&quot;:&quot;get_testers&quot;,&quot;p_args&quot;:{&quot;package_name&quot;:&quot;com.example.app&quot;}}. I-schema iku-https://testerexchange.com/openapi.json. Amanye amathuluzi: https://testerexchange.com/guide/ai-builders/.</p>
+
 
 
 

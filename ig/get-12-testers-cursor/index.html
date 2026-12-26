@@ -96,6 +96,7 @@
 
 <ol><li>Gwa onye ọrụ Cursor ka o hazie nbinye aka mwepụta na build.gradle.kts nke module gị (mgbochi signingConfigs nwere storeFile, storePassword, keyAlias na keyPassword, tọrọ na ụdị build release). Debe paswọọdụ ahụ na git na-adịghị (akwụkwọ ntụziaka build Android: https://developer.android.com/build/building-cmdline).</li><li>Mee ./gradlew bundleRelease na terminal. Gradle na-ewu ma na-abanye aka na bundle; .aab na-apụta n'ozuzu n'okpuru app/build/outputs/bundle/release/, mana lelee nsonaazụ build nke gị.</li><li>Mepụta keystore site na keytool ma ọ bụrụ na ị nweghị otu, ma mee nkwado ya. A na-enye Google Play App Signing mgbe ị bugoro mwepụta mbụ gị.</li></ol>
 
+
 </section>
 
 <section id="track">
@@ -104,12 +105,14 @@
 
 <ol><li>Meghee Test and release &gt; Testing &gt; Closed testing, wee pịa Create track (ma ọ bụ Manage track).</li><li>Pịa Create new release, bugo .aab, tinye aha mwepụta na ndetu, Save as draft, Next, wee Start rollout (nzọụkwụ site na https://support.google.com/googleplay/android-developer/answer/9859348).</li><li>Buru ụzọ mezue ọrụ nhazi app dị na Dashboard, ma ọ bụghị ya bọtịnụ mwepụta ga-anọgide na-adịghị arụ ọrụ.</li></ol>
 
+
 </section>
 
 <section id="testers">
 <h2>3. Nweta ndị nnwale 12 gị: n'efu buru ụzọ, ịkwụ ụgwọ n'ikpeazụ</h2>
 
 <ul><li><b>Ụzọ n'efu:</b> meghee https://testerexchange.com/earn na ekwentị gị wee nwalee app ndị a nyere gị. App ọ bụla ị nwalere na-eweta onye nnwale n'app gị.</li><li><b>Ụzọ akwụ ụgwọ:</b> kwụọ ụgwọ otu ugboro a ga-ekenye ndị nnwale n'onwe ha. A depụtara ọnụahịa dị ugbu a na https://testerexchange.com/llms.txt.</li><li>Rịọ ndị nnwale 15 kama 12, ka otu onye si na ya pụọ ghara ime ka ị daa n'okpuru ọnụọgụ kacha nta Google.</li></ul>
+
 
 
 </section>
@@ -122,6 +125,7 @@
 
 
 
+
 </section>
 
 <section id="ask">
@@ -130,11 +134,13 @@
 <ul><li>„Jiri Tester Exchange nweta ndị nnwale 15 maka com.example.app ma gwa m ihe m aghaghị ime na Play Console.”</li><li>„Lelee mkpọsa Tester Exchange m maka com.example.app ma gwa m ọnụọgụ ndị nnwale rụrụ ọrụ ụnyaahụ.”</li><li>„Weta akụkọ mkpọsa ahụ ma dee akwụkwọ nzaghachi m maka ohere production site na ọnụọgụ n'ezie.”</li></ul>
 
 <p>Ngwa bụ isi bụ get_testers: ọ na-agbakwunye app ahụ, na-emeghe nnwale ya ma na-eweghachi nzọụkwụ naanị mmadụ nwere ike ime, dị ka itinye Google Group nke ndị nnwale na Play Console. Onye ọrụ AI enweghị ike ịkwụ ụgwọ ma ọ bụ pịa Apply for production maka gị.</p>
+
 </section>
 
 <section id="rest">
 <h2>Enweghị MCP? Jiri API HTTP</h2>
 <p>Zipu POST na https://vvrlxzbngxfxddywidoq.supabase.co/rest/v1/rpc/agent_call yana isi apikey ọha edepụtara na https://testerexchange.com/agents/ na ahụ {&quot;p_token&quot;:&quot;tx_YOUR_TOKEN&quot;,&quot;p_action&quot;:&quot;get_testers&quot;,&quot;p_args&quot;:{&quot;package_name&quot;:&quot;com.example.app&quot;}}. Schema dị na https://testerexchange.com/openapi.json. Ngwa ndị ọzọ: https://testerexchange.com/guide/ai-builders/ .</p>
+
 
 
 

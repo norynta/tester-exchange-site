@@ -97,6 +97,7 @@
 <ul><li><b>Cihaz uyumluluğu:</b> test kullanıcıları “your device isn't compatible” (cihazınız uyumlu değil) mesajını görür ve yükleyemez.</li><li><b>İndirme boyutu:</b> mobil veride büyük bir ilk indirme test kullanıcılarını soğutur.</li><li><b>Oturum uzunluğu:</b> insanlar iki hafta boyunca her gün 20 dakikalık bir bölüm oynamaz.</li><li><b>İçerik boşlukları:</b> tek bölümlük bir dikey dilim üçüncü güne kadar yapacak bir şey bırakmaz.</li></ul>
 
 
+
 </section>
 
 <section id="build">
@@ -105,6 +106,7 @@
 <ul><li><b>Unity:</b> Android App Bundle (.aab) derleyin, ARM64 etkin IL2CPP kullanın (Google Play 64 bit desteği şart koşar) ve gereğinden fazla telefonu dışarıda bırakmayan bir en düşük API düzeyi belirleyin. Derlemeniz büyükse tek bir dev indirme yerine Play Asset Delivery kullanın.</li><li><b>Unreal Engine:</b> Android için arm64 ile App Bundle olarak paketleyin, Project Settings'te hedef ve en düşük SDK düzeylerini kontrol edin ve isteğe bağlı içeriği varlık paketlerine taşıyarak ilk indirmeyi küçük tutun.</li><li><b>Godot:</b> Gradle derlemesi etkin Android dışa aktarma şablonunu kullanın ve AAB olarak dışa aktarın. arm64-v8a'nın dahil olduğundan emin olun ve oluşturucuyu (renderer) düşük seviye bir telefonda test edin; çünkü bazı cihazlar Compatibility oluşturucusunu Forward+ veya Mobile'dan daha iyi çalıştırır.</li><li><b>Tüm motorlar:</b> Google Play'in yeni uygulamalar için şu anda şart koştuğu API düzeyini hedefleyin ve Play App Signing ile imzalayın.</li></ul>
 
 <p>Yükledikten sonra derlemenizin kaç cihazı desteklediğini görmek için Play Console'daki Device catalog'u açın. Büyük bir kısım dışarıda kalıyorsa test kullanıcıları gelmeden önce düzeltin.</p>
+
 </section>
 
 <section id="setup">
@@ -113,6 +115,7 @@
 
 <ol><li>Kapalı test kanalını oluşturun veya açın: Test and release, ardından Testing, Closed testing.</li><li>Test kullanıcılarınızın yaşadığı ülkeleri ekleyin.</li><li>Test kullanıcılarını bir e-posta listesi veya Google Group ile ekleyin. Tester Exchange ile testerexchange-testers@googlegroups.com adresini ekleyin.</li><li>.aab dosyasını yükleyin, sürümü incelemeye gönderin ve Published görünene kadar bekleyin.</li><li>Katılım bağlantısını paylaşın. İlk seferde çalışmaya başlaması birkaç saat sürebilir.</li></ol>
 <p>Test kullanıcıları “app not available” bildirirse bunu çözme rehberine bakın. Yanlış hesapları, ülkeleri ve yayınlanmamış kanalları kapsar.</p>
+
 </section>
 
 <section id="players">
@@ -121,12 +124,14 @@
 <ul><li><b>1. ile 3. günler:</b> eğitimi ve ilk bölümü bitirsinler. Kafa karıştıran her şeyi bildirsinler.</li><li><b>4. ile 7. günler:</b> günde bir kısa oturum oynasınlar; ayarları, sesi, kontrolleri ve duraklatmayı denesinler.</li><li><b>8. ile 11. günler:</b> düzeltmeler içeren yeni bir derlemeyi denesinler; daha iyi hissettirip hissettirmediğini görmek için bir bölümü yeniden oynasınlar.</li><li><b>12. ile 14. günler:</b> mevcut en zor içeriği oynasınlar ve çökmeleri, takılmaları veya pil tüketimini bildirsinler.</li></ul>
 
 <p>Oyununuzda günlük ödüller, kısa bir günlük görev veya hızlı bir mod varsa test kullanıcılarını oraya yönlendirin. Günlük ritme doğal olarak uyar.</p>
+
 </section>
 
 <section id="engage">
 <h2>Etkileşimi gösterin</h2>
 
 <ul><li>Test sırasında en az bir, tercihen iki güncelleme yayınlayın. Bildirilen bir çökmeyi düzeltmek, üretim formu için en iyi hikâyedir.</li><li>Gerçek cihazlardaki çökmeleri ve ANR'leri bulmak için Play Console'daki Android vitals'ı ve pre-launch raporunu kullanın.</li><li>Yazılı geri bildirimi basit bir formla toplayın: cihaz modeli, ne yaptıkları, ne olduğu.</li><li>Günlük aktif test kullanıcılarının, oturumların, bulunan hataların ve yayınlanan derlemelerin kaydını tutun.</li></ul>
+
 
 
 </section>
@@ -138,11 +143,13 @@
 
 
 
+
 </section>
 
 <section id="testers">
 <h2>Yeterli oyuncuyu bulmak</h2>
 <p>12 yerine 15 test kullanıcısı isteyin; çünkü bazı oyuncular oyunları hızla bırakır. Tester Exchange, kendi Android telefonlarında oynayan gerçek insanlar gönderir ve her test kullanıcısının günlük kullanımını gösterir: 12 için 19,99 dolar, 15 için 29,99 dolar veya 25 için 59,99 dolar, bir kez ödenir. Ayrıca https://testerexchange.com/earn adresinde diğer geliştiricilerin uygulamalarını ve oyunlarını test ederek ücretsiz test kullanıcısı kazanabilirsiniz.</p>
+
 
 
 

@@ -97,6 +97,7 @@
 <ul><li><b>Qurilma mosligi:</b> testerlar &quot;your device isn't compatible&quot; xabarini koʻrib, oʻrnata olmaydi.</li><li><b>Yuklab olish hajmi:</b> mobil internetda katta birinchi yuklash testerlarni qaytaradi.</li><li><b>Sessiya davomiyligi:</b> odamlar ikki hafta davomida har kuni 20 daqiqalik darajani oʻynamaydi.</li><li><b>Kontent yetishmasligi:</b> bitta darajali vertical slice uchinchi kunga kelib tugab qoladi.</li></ul>
 
 
+
 </section>
 
 <section id="build">
@@ -105,6 +106,7 @@
 <ul><li><b>Unity:</b> Android App Bundle (.aab) yarating, ARM64 yoqilgan IL2CPP’dan foydalaning (Google Play 64-bit qoʻllab-quvvatlashni talab qiladi) va keraksiz telefonlarni chiqarib tashlamaydigan minimal API darajasini belgilang. Build’ingiz katta boʻlsa, bitta ulkan yuklash oʻrniga Play Asset Delivery’dan foydalaning.</li><li><b>Unreal Engine:</b> Android uchun arm64 bilan App Bundle sifatida paketlang, Project Settings’da target va minimal SDK darajalarini tekshiring va ixtiyoriy kontentni asset pack’larga olib, birinchi yuklashni kichik saqlang.</li><li><b>Godot:</b> Gradle build yoqilgan Android export template’dan foydalaning va AAB sifatida eksport qiling. arm64-v8a kiritilganiga ishonch hosil qiling va renderer’ni past sinfli telefonda sinab koʻring, chunki ayrim qurilmalar Compatibility renderer bilan Forward+ yoki Mobile’ga qaraganda yaxshiroq ishlaydi.</li><li><b>Barcha dvigatellar:</b> Google Play hozir yangi ilovalar uchun talab qilayotgan API darajasini maqsad qiling va Play App Signing bilan imzolang.</li></ul>
 
 <p>Yuklagandan keyin, build’ingiz nechta qurilmani qoʻllab-quvvatlashini koʻrish uchun Play Console’dagi Device catalog’ni oching. Katta qismi chiqarib tashlangan boʻlsa, testerlar kelishidan oldin buni tuzating.</p>
+
 </section>
 
 <section id="setup">
@@ -113,6 +115,7 @@
 
 <ol><li>Yopiq trek yarating yoki oching: Test and release → Testing → Closed testing.</li><li>Testerlaringiz yashaydigan mamlakatlarni qoʻshing.</li><li>Testerlarni email roʻyxati yoki Google Group orqali qoʻshing. Tester Exchange bilan testerexchange-testers@googlegroups.com’ni qoʻshing.</li><li>.aab’ni yuklang, relizni tekshiruvga yuboring va u Published holatiga oʻtguncha kuting.</li><li>Opt-in havolasini ulashing. Birinchi marta uning ishga tushishiga bir necha soat ketishi mumkin.</li></ol>
 <p>Testerlar &quot;app not available&quot; haqida xabar bersa, uni tuzatish boʻyicha qoʻllanmaga qarang. U notoʻgʻri hisoblar, mamlakatlar va nashr etilmagan treklarni qamrab oladi.</p>
+
 </section>
 
 <section id="players">
@@ -121,12 +124,14 @@
 <ul><li><b>1–3-kunlar:</b> trening va birinchi darajani tugatish. Tushunarsiz narsalar haqida xabar berish.</li><li><b>4–7-kunlar:</b> kuniga bitta qisqa sessiya oʻynash; sozlamalar, ovoz, boshqaruv va pauzani sinash.</li><li><b>8–11-kunlar:</b> tuzatishlar bilan yangi build’ni sinash; darajani qayta oʻynab, yaxshilanganini baholash.</li><li><b>12–14-kunlar:</b> mavjud eng qiyin kontentni oʻynash va qotishlar, lag yoki batareya tez tugashi haqida xabar berish.</li></ul>
 
 <p>Oʻyiningizda kundalik mukofotlar, qisqa kundalik topshiriq yoki tezkor rejim boʻlsa, testerlarni oʻshanga yoʻnaltiring. Bu kundalik ritmga tabiiy mos keladi.</p>
+
 </section>
 
 <section id="engage">
 <h2>Faollikni koʻrsating</h2>
 
 <ul><li>Test davomida kamida bitta, yaxshisi ikkita yangilanish chiqaring. Xabar qilingan qotishni tuzatish production shakli uchun eng yaxshi hikoya.</li><li>Haqiqiy qurilmalardagi crash va ANR’larni topish uchun Play Console’dagi Android vitals va pre-launch report’dan foydalaning.</li><li>Yozma fikr-mulohazani oddiy shaklda yigʻing: qurilma modeli, nima qilgani, nima boʻlgani.</li><li>Kunlik faol testerlar, sessiyalar, topilgan xatolar va chiqarilgan build’lar jurnalini yuriting.</li></ul>
+
 
 
 </section>
@@ -138,11 +143,13 @@
 
 
 
+
 </section>
 
 <section id="testers">
 <h2>Yetarlicha oʻyinchi topish</h2>
 <p>12 emas, 15 ta tester soʻrang, chunki ayrim oʻyinchilar tez ketib qoladi. Tester Exchange oʻz Android telefonlarida oʻynaydigan haqiqiy odamlarni yuboradi va har bir tester uchun kundalik foydalanishni koʻrsatadi: 12 tasi uchun $19.99, 15 tasi uchun $29.99 yoki 25 tasi uchun $59.99, bir marta toʻlanadi. Shuningdek, https://testerexchange.com/earn sahifasida boshqa dasturchilarning ilova va oʻyinlarini test qilib, testerlarni bepul ishlab olishingiz mumkin.</p>
+
 
 
 

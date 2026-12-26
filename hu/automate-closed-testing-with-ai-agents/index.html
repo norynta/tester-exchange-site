@@ -96,6 +96,7 @@
 <ul><li><b>Az ügynök meg tudja:</b> felvenni az appodat, tesztelői kampányt indítani, felhasználni a krediteidet, ellenőrizni, hány tesztelő aktív, szüneteltetni vagy lezárni egy kampányt, lekérni a napi aktivitási riportot, és ez alapján segíteni az éles hozzáférési válaszok megfogalmazásában.</li><li><b>Embernek kell megtennie:</b> hozzáadni a tesztelők Google Groupját a zárt sávhoz a Play Console-ban, közzétenni a kiadást, kifizetni a krediteket (a fizetés mindig egy ember böngészőjében történik), és rákattintani az Éles hozzáférés kérése gombra.</li><li><b>Senki sem tudja automatizálni:</b> a 14 nap valódi használatát. Ezt valódi emberek végzik a saját Android-telefonjukon, és a Google szabályának éppen ez a lényege.</li></ul>
 
 
+
 </section>
 
 <section id="token">
@@ -103,6 +104,7 @@
 
 
 <ol><li>Jelentkezz be a https://testerexchange.com/api oldalon.</li><li>Hozz létre egy személyes tokent. Ez tx_ előtaggal kezdődik. Másold ki most, és jelszóként tárold.</li><li>A tokenek bármikor visszavonhatók. Egy token költhet krediteket kampányokra, de nem tud fizetni, pénzt kivenni vagy törölni a fiókodat.</li></ol>
+
 
 </section>
 
@@ -116,12 +118,14 @@
 
 
 
+
 </section>
 
 <section id="tool">
 <h2>3. Az egyetlen eszköz, amivel érdemes kezdeni: get_testers</h2>
 <p>Nem kell megtanulnod az egész eszközlistát. A fő eszköz a <b>get_testers(package_name, name?)</b>. Egyetlen hívás felveszi az appodat, elindítja a tesztjét, felhasználja a krediteidet, és visszaadja az előrehaladásodat, valamint azokat a lépéseket, amelyeket csak ember tehet meg, például a Google Group hozzáadását a Play Console-ban. Bármikor hívd meg újra az előrehaladás ellenőrzéséhez.</p>
 <p>A többi eszköz a részleteket fedi le: my_apps, campaign_report (tesztelők, napi aktivitás, visszajelzések és éles hozzáférési adatok), add_testers, set_campaign_status (szüneteltetés, folytatás vagy lezárás; a fel nem használt kreditek visszakerülnek az egyenlegedre), share_kit és buy_credits_links, amely fizetési linkeket ad vissza, hogy ember fizethessen.</p>
+
 
 
 
@@ -133,12 +137,14 @@
 <ul><li>&quot;Get 15 testers for com.example.app and tell me what I need to do in Play Console.&quot;</li><li>&quot;Check my Tester Exchange campaign for com.example.app. How many testers were active each day this week?&quot;</li><li>&quot;Pull the campaign report and draft my production access answers. Use only the real numbers.&quot;</li><li>&quot;Close the campaign for com.example.app now that production access is approved.&quot;</li></ul>
 
 <p>Kérj 15 tesztelőt 12 helyett, hogy egy kieső tesztelő ne vigyen a Google minimuma alá.</p>
+
 </section>
 
 <section id="http">
 <h2>HTTP API szkriptekhez és CI-hoz</h2>
 <p>Ha az eszközöd nem beszél MCP-t, használd a HTTP-végpontot: POST https://vvrlxzbngxfxddywidoq.supabase.co/rest/v1/rpc/agent_call. A törzs JSON a p_token (a tx_ tokened), a p_action (például help, my_apps vagy start_campaign) és a p_args (például egy package_name és egy tesztelőszám) mezőkkel. Küldd el a dokumentációban megadott nyilvános apikey fejlécet.</p>
 <p>Először a help műveletet hívd meg: ez visszaadja az összes műveletet és azok argumentumait. A teljes séma a https://testerexchange.com/openapi.json címen van, amely működik a ChatGPT egyéni GPT-műveleteivel és más OpenAPI-eszközökkel.</p>
+
 
 
 
@@ -150,6 +156,7 @@
 
 
 
+
 </section>
 
 <section id="flow">
@@ -158,12 +165,14 @@
 
 <ol><li>Feltöltöd az első .aab fájlodat a zárt sávra a Play Console-ban.</li><li>Az ügynököd meghívja a get_testers eszközt a csomagneveddel, és megmondja, hogy add hozzá a testerexchange-testers@googlegroups.com címet a zárt sáv Google Groups mezőjéhez.</li><li>Hozzáadod a csoportot, mentesz, és meggyőződsz róla, hogy a kiadás közzé van téve.</li><li>Ha nincs elég kredited, az ügynök ad egy fizetési linket. Fizetsz (19,99 dollár 12 tesztelőért, 29,99 dollár 15-ért, 59,99 dollár 25-ért), vagy ingyen szerzel krediteket más appok tesztelésével a https://testerexchange.com/earn oldalon.</li><li>Valódi tesztelők telepítik és használják az appodat 14 napig. Az ügynököd naponta ellenőrzi az előrehaladást, és szól, ha az aktív tesztelők száma csökken.</li><li>A 15. napon az ügynök lekéri a kampányriportot, és megfogalmazza az éles hozzáférési válaszaidat. Te átnézed őket, és rákattintasz az Éles hozzáférés kérése gombra.</li></ol>
 
+
 </section>
 
 <section id="safety">
 <h2>Biztonsági tudnivalók</h2>
 
 <ul><li>Ne tedd a tokeneket gitbe. Tárold őket a kliensed titoktárolójában vagy egy környezeti változóban.</li><li>A tokeneket nálunk csak hash formájában tároljuk, és fiókonként legfeljebb 10 lehet. Vond vissza azt a tokent, amelyet már nem használsz.</li><li>Beküldés előtt olvasd el, mit ír az ügynök az éles hozzáférési űrlapodba. A Google azt kéri, hogy igazat írj a tesztedről.</li></ul>
+
 
 
 </section>

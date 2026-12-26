@@ -96,6 +96,7 @@
 
 <ol><li>உங்கள் module இன் build.gradle.kts இல் release கையொப்பமிடலை அமைக்குமாறு Gemini CLI இன் ஏஜென்ட்டிடம் கேளுங்கள் (storeFile, storePassword, keyAlias மற்றும் keyPassword கொண்ட signingConfigs தொகுதி, release build type இல் அமைக்கப்படும்). கடவுச்சொற்களை git இல் சேர்க்காதீர்கள் (Android build ஆவணங்கள்: https://developer.android.com/build/building-cmdline).</li><li>டெர்மினலில் ./gradlew bundleRelease ஐ இயக்குங்கள். Gradle bundle ஐ உருவாக்கி கையொப்பமிடும்; .aab பொதுவாக app/build/outputs/bundle/release/ இல் தோன்றும், ஆனால் உங்கள் சொந்த build வெளியீட்டைச் சரிபாருங்கள்.</li><li>உங்களிடம் keystore இல்லையெனில் keytool மூலம் உருவாக்கி அதன் காப்புப்பிரதியை வைத்திருங்கள். முதல் release ஐப் பதிவேற்றும்போது Google Play App Signing வழங்கப்படும்.</li></ol>
 
+
 </section>
 
 <section id="track">
@@ -104,12 +105,14 @@
 
 <ol><li>Test and release &gt; Testing &gt; Closed testing ஐத் திறந்து, பிறகு Create track (அல்லது Manage track) ஐத் தேர்ந்தெடுங்கள்.</li><li>Create new release ஐக் கிளிக் செய்யுங்கள், .aab ஐப் பதிவேற்றுங்கள், release பெயரையும் குறிப்புகளையும் சேர்த்து, Save as draft, Next, பிறகு Start rollout (படிகள் https://support.google.com/googleplay/android-developer/answer/9859348 இலிருந்து).</li><li>முதலில் Dashboard இல் உள்ள ஆப் அமைப்புப் பணிகளை முடியுங்கள்; இல்லையெனில் release பொத்தான் முடக்கப்பட்டே இருக்கும்.</li></ol>
 
+
 </section>
 
 <section id="testers">
 <h2>3. உங்கள் 12 டெஸ்டர்களைப் பெறுங்கள்: முதலில் இலவசம், பிறகு கட்டணம்</h2>
 
 <ul><li><b>இலவச வழி:</b> உங்கள் போனில் https://testerexchange.com/earn ஐத் திறந்து, உங்களுக்குத் தரப்படும் ஆப்களைச் சோதியுங்கள். நீங்கள் சோதிக்கும் ஒவ்வொரு ஆப்பும் உங்கள் ஆப்புக்கு ஒரு டெஸ்டரைக் கொண்டுவருகிறது.</li><li><b>கட்டண வழி:</b> ஒருமுறை கட்டணம் செலுத்துங்கள், டெஸ்டர்கள் தானாக ஒதுக்கப்படுவார்கள். தற்போதைய விலைகள் https://testerexchange.com/llms.txt இல் பட்டியலிடப்பட்டுள்ளன.</li><li>12 க்குப் பதிலாக 15 டெஸ்டர்களைக் கேளுங்கள்; ஒருவர் விலகினாலும் Google இன் குறைந்தபட்சத்துக்குக் கீழே நீங்கள் செல்லாதிருக்க.</li></ul>
+
 
 
 </section>
@@ -122,6 +125,7 @@
 
 
 
+
 </section>
 
 <section id="ask">
@@ -130,11 +134,13 @@
 <ul><li>&quot;Tester Exchange ஐப் பயன்படுத்தி com.example.app க்கு 15 டெஸ்டர்களைப் பெற்று, Play Console இல் நான் என்ன செய்ய வேண்டும் எனச் சொல்.&quot;</li><li>&quot;com.example.app க்கான என் Tester Exchange பிரச்சாரத்தைச் சரிபார்த்து, நேற்று எத்தனை டெஸ்டர்கள் செயலில் இருந்தனர் எனச் சொல்.&quot;</li><li>&quot;பிரச்சார அறிக்கையை எடுத்து, உண்மையான எண்களை வைத்து என் production அணுகல் பதில்களை வரைவாக எழுது.&quot;</li></ul>
 
 <p>முக்கியக் கருவி get_testers: இது ஆப்பைச் சேர்க்கிறது, அதன் டெஸ்டைத் திறக்கிறது, மனிதர் மட்டுமே செய்யக்கூடிய படிகளைத் திருப்பித் தருகிறது, எ.கா. Play Console இல் டெஸ்டர்களின் Google Group ஐச் சேர்த்தல். ஏஜென்ட் உங்களுக்காகப் பணம் செலுத்தவோ Apply for production ஐக் கிளிக் செய்யவோ முடியாது.</p>
+
 </section>
 
 <section id="rest">
 <h2>MCP இல்லையா? HTTP API ஐப் பயன்படுத்துங்கள்</h2>
 <p>https://testerexchange.com/agents/ இல் பட்டியலிடப்பட்ட பொது apikey header உடனும் {&quot;p_token&quot;:&quot;tx_YOUR_TOKEN&quot;,&quot;p_action&quot;:&quot;get_testers&quot;,&quot;p_args&quot;:{&quot;package_name&quot;:&quot;com.example.app&quot;}} body உடனும் https://vvrlxzbngxfxddywidoq.supabase.co/rest/v1/rpc/agent_call க்கு POST செய்யுங்கள். ஸ்கீமா https://testerexchange.com/openapi.json இல் உள்ளது. மேலும் கருவிகள்: https://testerexchange.com/guide/ai-builders/.</p>
+
 
 
 

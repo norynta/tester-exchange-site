@@ -96,6 +96,7 @@
 
 <ol><li>သင့် module ၏ build.gradle.kts တွင် release signing ကို ပြင်ဆင်ရန် VS Code + Copilot ၏ agent ကို တောင်းဆိုပါ (release build type တွင် သတ်မှတ်ထားသော storeFile၊ storePassword၊ keyAlias နှင့် keyPassword ပါသော signingConfigs block)။ စကားဝှက်များကို git ပြင်ပတွင် ထားပါ (Android ၏ build စာရွက်စာတမ်း- https://developer.android.com/build/building-cmdline)။</li><li>terminal တွင် ./gradlew bundleRelease ကို ပြေးပါ။ Gradle က bundle ကို build လုပ်၍ signing လုပ်ပေးသည်။ .aab သည် ပုံမှန်အားဖြင့် app/build/outputs/bundle/release/ အောက်တွင် ပေါ်လာသော်လည်း သင့်ကိုယ်ပိုင် build output ကို စစ်ပါ။</li><li>keystore မရှိလျှင် keytool ဖြင့် တစ်ခုဖန်တီး၍ backup လုပ်ထားပါ။ ပထမဆုံး release ကို upload လုပ်သောအခါ Google Play App Signing ကို ကမ်းလှမ်းလိမ့်မည်။</li></ol>
 
+
 </section>
 
 <section id="track">
@@ -104,12 +105,14 @@
 
 <ol><li>Test and release &gt; Testing &gt; Closed testing ကိုဖွင့်ပြီး Create track (သို့မဟုတ် Manage track) ကို နှိပ်ပါ။</li><li>Create new release ကိုနှိပ်ပါ၊ .aab ကို upload လုပ်ပါ၊ release အမည်နှင့် မှတ်စုများထည့်ပါ၊ Save as draft၊ Next၊ ထို့နောက် Start rollout (အဆင့်များ- https://support.google.com/googleplay/android-developer/answer/9859348)။</li><li>Dashboard ရှိ app တပ်ဆင်မှုလုပ်ငန်းများကို အရင်ပြီးစီးပါ၊ မဟုတ်ပါက release ခလုတ်သည် ပိတ်ထားဆဲဖြစ်လိမ့်မည်။</li></ol>
 
+
 </section>
 
 <section id="testers">
 <h2>၃။ tester ၁၂ ဦးကို ရယူပါ- အခမဲ့အရင်၊ ငွေပေးနောက်</h2>
 
 <ul><li><b>အခမဲ့လမ်းကြောင်း-</b> သင့်ဖုန်းတွင် https://testerexchange.com/earn ကိုဖွင့်ပြီး သင့်အား ပေးထားသော app များကို စမ်းသပ်ပါ။ သင်စမ်းသပ်သော app တစ်ခုတိုင်းက သင့် app သို့ tester တစ်ဦးကို ယူဆောင်လာသည်။</li><li><b>ငွေပေးလမ်းကြောင်း-</b> တစ်ကြိမ်ပေးချေလိုက်လျှင် tester များကို အလိုအလျောက် သတ်မှတ်ပေးသည်။ လက်ရှိစျေးနှုန်းများကို https://testerexchange.com/llms.txt တွင် စာရင်းပြထားသည်။</li><li>တစ်ဦးထွက်သွားလျှင် Google ၏ အနည်းဆုံးကန့်သတ်ချက်အောက် မကျစေရန် tester ၁၂ ဦးအစား ၁၅ ဦး တောင်းပါ။</li></ul>
+
 
 
 </section>
@@ -122,6 +125,7 @@
 
 
 
+
 </section>
 
 <section id="ask">
@@ -130,11 +134,13 @@
 <ul><li>“Tester Exchange ကိုသုံး၍ com.example.app အတွက် tester ၁၅ ဦးရယူပြီး Play Console တွင် ကျွန်ုပ်ဘာလုပ်ရမည်ကို ပြောပြပါ။”</li><li>“com.example.app အတွက် ကျွန်ုပ်၏ Tester Exchange campaign ကိုစစ်ပြီး မနေ့က tester ဘယ်နှစ်ဦး လှုပ်ရှားခဲ့သည်ကို ပြောပြပါ။”</li><li>“campaign report ကိုယူပြီး တကယ့်ကိန်းဂဏန်းများအပေါ် အခြေခံ၍ production ဝင်ရောက်ခွင့် အဖြေများကို မူကြမ်းရေးပေးပါ။”</li></ul>
 
 <p>အဓိကကိရိယာမှာ get_testers ဖြစ်သည်- ၎င်းက app ကိုထည့်ပြီး စမ်းသပ်မှုကိုဖွင့်ကာ Play Console တွင် tester များ၏ Google Group ထည့်ခြင်းကဲ့သို့ လူသာလုပ်နိုင်သော အဆင့်များကို ပြန်ပေးသည်။ agent သည် သင့်အစား ငွေပေးချေခြင်း သို့မဟုတ် Apply for production ကို နှိပ်ခြင်း မလုပ်နိုင်ပါ။</p>
+
 </section>
 
 <section id="rest">
 <h2>MCP မရှိဘူးလား။ HTTP API ကို သုံးပါ</h2>
 <p>https://testerexchange.com/agents/ တွင် စာရင်းပြထားသော အများသုံး apikey header နှင့် {&quot;p_token&quot;:&quot;tx_YOUR_TOKEN&quot;,&quot;p_action&quot;:&quot;get_testers&quot;,&quot;p_args&quot;:{&quot;package_name&quot;:&quot;com.example.app&quot;}} body ဖြင့် https://vvrlxzbngxfxddywidoq.supabase.co/rest/v1/rpc/agent_call သို့ POST လုပ်ပါ။ schema သည် https://testerexchange.com/openapi.json တွင် ရှိသည်။ ကိရိယာများ ပိုမိုလိုလျှင်- https://testerexchange.com/guide/ai-builders/ ။</p>
+
 
 
 

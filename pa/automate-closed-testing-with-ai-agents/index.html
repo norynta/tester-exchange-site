@@ -96,6 +96,7 @@
 <ul><li><b>Agent ਕਰ ਸਕਦਾ ਹੈ:</b> ਤੁਹਾਡੀ ਐਪ ਜੋੜਨਾ, tester campaign ਖੋਲ੍ਹਣਾ, ਤੁਹਾਡੇ credits ਲਾਗੂ ਕਰਨਾ, ਕਿੰਨੇ testers ਸਰਗਰਮ ਹਨ ਇਹ ਵੇਖਣਾ, campaign ਨੂੰ ਰੋਕਣਾ ਜਾਂ ਬੰਦ ਕਰਨਾ, ਰੋਜ਼ਾਨਾ ਗਤੀਵਿਧੀ ਦੀ ਰਿਪੋਰਟ ਲਿਆਉਣਾ ਅਤੇ ਉਸ ਤੋਂ production access ਦੇ ਜਵਾਬਾਂ ਦਾ ਡਰਾਫ਼ਟ ਬਣਾਉਣ ਵਿੱਚ ਮਦਦ ਕਰਨਾ।</li><li><b>ਇਨਸਾਨ ਨੂੰ ਕਰਨਾ ਪਵੇਗਾ:</b> Play Console ਵਿੱਚ closed track ਉੱਤੇ testers ਦਾ Google Group ਜੋੜਨਾ, release publish ਕਰਨਾ, credits ਦਾ ਭੁਗਤਾਨ ਕਰਨਾ (checkout ਹਮੇਸ਼ਾ ਕਿਸੇ ਵਿਅਕਤੀ ਦੇ ਬ੍ਰਾਊਜ਼ਰ ਵਿੱਚ ਹੁੰਦਾ ਹੈ) ਅਤੇ Apply for production ਦਬਾਉਣਾ।</li><li><b>ਜੋ ਕੋਈ ਆਟੋਮੇਟ ਨਹੀਂ ਕਰ ਸਕਦਾ:</b> 14 ਦਿਨਾਂ ਦੀ ਅਸਲ ਵਰਤੋਂ। ਇਹ ਅਸਲੀ ਲੋਕ ਆਪਣੇ Android ਫ਼ੋਨਾਂ ਉੱਤੇ ਕਰਦੇ ਹਨ, ਅਤੇ Google ਦੇ ਨਿਯਮ ਦਾ ਪੂਰਾ ਮਕਸਦ ਇਹੀ ਹੈ।</li></ul>
 
 
+
 </section>
 
 <section id="token">
@@ -103,6 +104,7 @@
 
 
 <ol><li>https://testerexchange.com/api ਉੱਤੇ ਸਾਈਨ ਇਨ ਕਰੋ।</li><li>ਇੱਕ ਨਿੱਜੀ token ਬਣਾਓ। ਇਹ tx_ ਨਾਲ ਸ਼ੁਰੂ ਹੁੰਦਾ ਹੈ। ਇਸਨੂੰ ਹੁਣੇ ਕਾਪੀ ਕਰੋ ਅਤੇ ਪਾਸਵਰਡ ਵਾਂਗ ਸੰਭਾਲੋ।</li><li>Tokens ਕਿਸੇ ਵੀ ਸਮੇਂ ਰੱਦ ਕੀਤੇ ਜਾ ਸਕਦੇ ਹਨ। ਇੱਕ token campaigns ਉੱਤੇ credits ਖਰਚ ਸਕਦਾ ਹੈ, ਪਰ ਉਹ ਭੁਗਤਾਨ ਨਹੀਂ ਕਰ ਸਕਦਾ, ਪੈਸੇ ਨਹੀਂ ਕਢਵਾ ਸਕਦਾ ਅਤੇ ਤੁਹਾਡਾ ਖਾਤਾ ਨਹੀਂ ਮਿਟਾ ਸਕਦਾ।</li></ol>
+
 
 </section>
 
@@ -116,12 +118,14 @@
 
 
 
+
 </section>
 
 <section id="tool">
 <h2>3. ਸ਼ੁਰੂ ਕਰਨ ਲਈ ਇੱਕ tool: get_testers</h2>
 <p>ਤੁਹਾਨੂੰ ਪੂਰੀ tools ਸੂਚੀ ਸਿੱਖਣ ਦੀ ਲੋੜ ਨਹੀਂ। ਮੁੱਖ tool <b>get_testers(package_name, name?)</b> ਹੈ। ਇੱਕ ਕਾਲ ਤੁਹਾਡੀ ਐਪ ਜੋੜਦੀ ਹੈ, ਉਸਦਾ test ਖੋਲ੍ਹਦੀ ਹੈ, ਤੁਹਾਡੇ credits ਲਾਗੂ ਕਰਦੀ ਹੈ ਅਤੇ ਤੁਹਾਡੀ ਤਰੱਕੀ ਦੇ ਨਾਲ ਉਹ ਕਦਮ ਵੀ ਦੱਸਦੀ ਹੈ ਜੋ ਸਿਰਫ਼ ਇਨਸਾਨ ਕਰ ਸਕਦਾ ਹੈ, ਜਿਵੇਂ Play Console ਵਿੱਚ Google Group ਜੋੜਨਾ। ਤਰੱਕੀ ਵੇਖਣ ਲਈ ਇਸਨੂੰ ਕਦੇ ਵੀ ਦੁਬਾਰਾ ਕਾਲ ਕਰੋ।</p>
 <p>ਬਾਕੀ tools ਵੇਰਵਿਆਂ ਲਈ ਹਨ: my_apps, campaign_report (testers, ਰੋਜ਼ਾਨਾ ਗਤੀਵਿਧੀ, feedback ਅਤੇ production-access ਦਾ ਡਾਟਾ), add_testers, set_campaign_status (ਰੋਕੋ, ਮੁੜ ਚਾਲੂ ਕਰੋ ਜਾਂ ਬੰਦ ਕਰੋ; ਨਾ ਵਰਤੇ credits ਤੁਹਾਡੇ ਬੈਲੈਂਸ ਵਿੱਚ ਵਾਪਸ ਆਉਂਦੇ ਹਨ), share_kit ਅਤੇ buy_credits_links, ਜੋ ਭੁਗਤਾਨ ਲਈ checkout ਲਿੰਕ ਦਿੰਦਾ ਹੈ ਤਾਂ ਜੋ ਕੋਈ ਇਨਸਾਨ ਪੈਸੇ ਦੇਵੇ।</p>
+
 
 
 
@@ -133,12 +137,14 @@
 <ul><li>“com.example.app ਲਈ 15 testers ਲਓ ਅਤੇ ਦੱਸੋ ਕਿ ਮੈਨੂੰ Play Console ਵਿੱਚ ਕੀ ਕਰਨਾ ਹੈ।”</li><li>“com.example.app ਲਈ ਮੇਰੀ Tester Exchange campaign ਵੇਖੋ। ਇਸ ਹਫ਼ਤੇ ਹਰ ਦਿਨ ਕਿੰਨੇ testers ਸਰਗਰਮ ਸਨ?”</li><li>“Campaign report ਕੱਢੋ ਅਤੇ ਮੇਰੇ production access ਦੇ ਜਵਾਬਾਂ ਦਾ ਡਰਾਫ਼ਟ ਬਣਾਓ। ਸਿਰਫ਼ ਅਸਲੀ ਅੰਕੜੇ ਵਰਤੋ।”</li><li>“ਹੁਣ ਜਦੋਂ production access ਮਨਜ਼ੂਰ ਹੋ ਗਈ ਹੈ, com.example.app ਦੀ campaign ਬੰਦ ਕਰ ਦਿਓ।”</li></ul>
 
 <p>12 ਦੀ ਥਾਂ 15 testers ਮੰਗੋ, ਤਾਂ ਜੋ ਕਿਸੇ ਦੇ ਛੱਡ ਜਾਣ ਨਾਲ ਤੁਸੀਂ Google ਦੇ ਘੱਟੋ-ਘੱਟ ਤੋਂ ਹੇਠਾਂ ਨਾ ਜਾਓ।</p>
+
 </section>
 
 <section id="http">
 <h2>Scripts ਅਤੇ CI ਲਈ HTTP API</h2>
 <p>ਜੇ ਤੁਹਾਡਾ tool MCP ਨਹੀਂ ਸਮਝਦਾ, ਤਾਂ HTTP endpoint ਵਰਤੋ: POST https://vvrlxzbngxfxddywidoq.supabase.co/rest/v1/rpc/agent_call। Body JSON ਹੈ, ਜਿਸ ਵਿੱਚ p_token (ਤੁਹਾਡਾ tx_ token), p_action (ਜਿਵੇਂ help, my_apps ਜਾਂ start_campaign) ਅਤੇ p_args (ਜਿਵੇਂ package_name ਅਤੇ testers ਦੀ ਗਿਣਤੀ) ਹੁੰਦੇ ਹਨ। ਦਸਤਾਵੇਜ਼ਾਂ ਵਿੱਚ ਦਿਖਾਇਆ ਜਨਤਕ apikey header ਭੇਜੋ।</p>
 <p>ਪਹਿਲਾਂ help action ਕਾਲ ਕਰੋ: ਇਹ ਹਰ action ਅਤੇ ਉਸਦੇ arguments ਦੱਸਦਾ ਹੈ। ਪੂਰਾ schema https://testerexchange.com/openapi.json ਉੱਤੇ ਹੈ, ਜੋ ChatGPT custom GPT actions ਅਤੇ ਹੋਰ OpenAPI tools ਨਾਲ ਚੱਲਦਾ ਹੈ।</p>
+
 
 
 
@@ -150,6 +156,7 @@
 
 
 
+
 </section>
 
 <section id="flow">
@@ -158,12 +165,14 @@
 
 <ol><li>ਤੁਸੀਂ Play Console ਵਿੱਚ closed track ਉੱਤੇ ਆਪਣੀ ਪਹਿਲੀ .aab ਅੱਪਲੋਡ ਕਰਦੇ ਹੋ।</li><li>ਤੁਹਾਡਾ agent ਤੁਹਾਡੇ package name ਲਈ get_testers ਕਾਲ ਕਰਦਾ ਹੈ ਅਤੇ ਦੱਸਦਾ ਹੈ ਕਿ closed track ਉੱਤੇ Google Groups ਹੇਠ testerexchange-testers@googlegroups.com ਜੋੜੋ।</li><li>ਤੁਸੀਂ group ਜੋੜਦੇ ਹੋ, ਸੇਵ ਕਰਦੇ ਹੋ, ਅਤੇ ਪੱਕਾ ਕਰਦੇ ਹੋ ਕਿ release publish ਹੈ।</li><li>ਜੇ credits ਘੱਟ ਹਨ, ਤਾਂ agent ਤੁਹਾਨੂੰ checkout ਲਿੰਕ ਦਿੰਦਾ ਹੈ। ਤੁਸੀਂ ਭੁਗਤਾਨ ਕਰਦੇ ਹੋ (12 testers ਲਈ $19.99, 15 ਲਈ $29.99, 25 ਲਈ $59.99) ਜਾਂ https://testerexchange.com/earn ਉੱਤੇ ਹੋਰ ਐਪਾਂ ਟੈਸਟ ਕਰਕੇ ਮੁਫ਼ਤ credits ਕਮਾਉਂਦੇ ਹੋ।</li><li>ਅਸਲੀ testers 14 ਦਿਨ ਤੁਹਾਡੀ ਐਪ install ਕਰਕੇ ਵਰਤਦੇ ਹਨ। ਤੁਹਾਡਾ agent ਹਰ ਰੋਜ਼ ਤਰੱਕੀ ਜਾਂਚਦਾ ਹੈ ਅਤੇ ਜੇ ਸਰਗਰਮ testers ਘਟਣ ਤਾਂ ਚੇਤਾਵਨੀ ਦਿੰਦਾ ਹੈ।</li><li>ਦਿਨ 15 ਨੂੰ agent campaign report ਕੱਢਦਾ ਹੈ ਅਤੇ ਤੁਹਾਡੇ production access ਦੇ ਜਵਾਬਾਂ ਦਾ ਡਰਾਫ਼ਟ ਬਣਾਉਂਦਾ ਹੈ। ਤੁਸੀਂ ਉਨ੍ਹਾਂ ਨੂੰ ਪੜ੍ਹ ਕੇ Apply for production ਦਬਾਉਂਦੇ ਹੋ।</li></ol>
 
+
 </section>
 
 <section id="safety">
 <h2>ਸੁਰੱਖਿਆ ਬਾਰੇ ਨੋਟ</h2>
 
 <ul><li>Tokens ਨੂੰ git ਤੋਂ ਬਾਹਰ ਰੱਖੋ। ਉਨ੍ਹਾਂ ਨੂੰ ਆਪਣੇ client ਦੇ secret store ਜਾਂ environment variable ਵਿੱਚ ਰੱਖੋ।</li><li>ਸਾਡੇ ਪਾਸੇ tokens ਸਿਰਫ਼ hashes ਵਜੋਂ ਸੰਭਾਲੇ ਜਾਂਦੇ ਹਨ ਅਤੇ ਇੱਕ ਖਾਤੇ ਲਈ 10 ਤੱਕ ਸੀਮਤ ਹਨ। ਜੋ token ਹੁਣ ਨਹੀਂ ਵਰਤ ਰਹੇ ਉਸਨੂੰ ਰੱਦ ਕਰ ਦਿਓ।</li><li>ਜੋ ਕੁਝ agent ਤੁਹਾਡੇ production ਫਾਰਮ ਲਈ ਲਿਖਦਾ ਹੈ, ਜਮ੍ਹਾ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ ਉਹ ਪੜ੍ਹੋ। Google ਚਾਹੁੰਦਾ ਹੈ ਕਿ ਤੁਸੀਂ ਆਪਣੇ test ਦਾ ਸੱਚਾ ਵੇਰਵਾ ਦਿਓ।</li></ul>
+
 
 
 </section>

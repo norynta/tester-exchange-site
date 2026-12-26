@@ -97,6 +97,7 @@
 <ul><li><b>Kompatibilitas perangkat:</b> tester melihat &quot;your device isn't compatible&quot; dan tidak bisa menginstal.</li><li><b>Ukuran unduhan:</b> unduhan pertama yang besar lewat data seluler membuat tester mundur.</li><li><b>Durasi sesi:</b> orang tidak mau memainkan level 20 menit setiap hari selama dua minggu.</li><li><b>Konten kurang:</b> vertical slice dengan satu level kehabisan hal untuk dilakukan pada hari ketiga.</li></ul>
 
 
+
 </section>
 
 <section id="build">
@@ -105,6 +106,7 @@
 <ul><li><b>Unity:</b> buat Android App Bundle (.aab), gunakan IL2CPP dengan ARM64 diaktifkan (Google Play mewajibkan dukungan 64-bit), dan tetapkan API level minimum yang tidak mengecualikan lebih banyak ponsel dari yang perlu. Jika build Anda besar, gunakan Play Asset Delivery, bukan satu unduhan raksasa.</li><li><b>Unreal Engine:</b> kemas untuk Android sebagai App Bundle dengan arm64, periksa level SDK target dan minimum di Project Settings, dan jaga unduhan pertama tetap kecil dengan memindahkan konten opsional ke asset pack.</li><li><b>Godot:</b> gunakan template ekspor Android dengan build Gradle diaktifkan dan ekspor sebagai AAB. Pastikan arm64-v8a disertakan, dan uji renderer di ponsel kelas bawah, karena sebagian perangkat menangani renderer Compatibility lebih baik daripada Forward+ atau Mobile.</li><li><b>Semua engine:</b> targetkan API level yang saat ini diwajibkan Google Play untuk aplikasi baru, dan tanda tangani dengan Play App Signing.</li></ul>
 
 <p>Setelah mengunggah, buka Device catalog di Play Console untuk melihat berapa banyak perangkat yang didukung build Anda. Jika sebagian besar dikecualikan, perbaiki sebelum tester datang.</p>
+
 </section>
 
 <section id="setup">
@@ -113,6 +115,7 @@
 
 <ol><li>Buat atau buka track uji tertutup: Test and release, lalu Testing, lalu Closed testing.</li><li>Tambahkan negara tempat tester Anda tinggal.</li><li>Tambahkan tester dengan daftar email atau Google Group. Dengan Tester Exchange, tambahkan testerexchange-testers@googlegroups.com.</li><li>Unggah .aab, kirim rilis untuk review, dan tunggu sampai berstatus Published.</li><li>Bagikan tautan opt-in. Pada awalnya, tautan ini bisa butuh beberapa jam sebelum berfungsi.</li></ol>
 <p>Jika tester melaporkan &quot;app not available&quot;, lihat panduan untuk mengatasinya. Panduan itu membahas akun yang salah, negara, dan track yang belum dipublikasikan.</p>
+
 </section>
 
 <section id="players">
@@ -121,12 +124,14 @@
 <ul><li><b>Hari 1 sampai 3:</b> selesaikan tutorial dan level pertama. Laporkan apa pun yang membingungkan.</li><li><b>Hari 4 sampai 7:</b> mainkan satu sesi singkat per hari; coba pengaturan, suara, kontrol, dan fitur jeda.</li><li><b>Hari 8 sampai 11:</b> coba build baru dengan perbaikan; mainkan ulang satu level untuk melihat apakah terasa lebih baik.</li><li><b>Hari 12 sampai 14:</b> mainkan konten tersulit yang tersedia dan laporkan crash, lag, atau baterai yang boros.</li></ul>
 
 <p>Jika game Anda punya hadiah harian, tantangan harian singkat, atau mode cepat, arahkan tester ke sana. Itu cocok secara alami dengan ritme harian.</p>
+
 </section>
 
 <section id="engage">
 <h2>Tunjukkan keterlibatan</h2>
 
 <ul><li>Rilis minimal satu pembaruan selama pengujian, idealnya dua. Memperbaiki crash yang dilaporkan adalah cerita terbaik untuk formulir produksi.</li><li>Gunakan Android vitals dan pre-launch report di Play Console untuk menemukan crash dan ANR di perangkat nyata.</li><li>Kumpulkan umpan balik tertulis lewat formulir sederhana: model perangkat, apa yang dilakukan, apa yang terjadi.</li><li>Simpan catatan jumlah tester aktif harian, sesi, bug yang ditemukan, dan build yang dirilis.</li></ul>
+
 
 
 </section>
@@ -138,11 +143,13 @@
 
 
 
+
 </section>
 
 <section id="testers">
 <h2>Mendapatkan cukup pemain</h2>
 <p>Minta 15 tester, bukan 12, karena sebagian pemain cepat berhenti dari game. Tester Exchange mengirim orang sungguhan yang bermain di ponsel Android mereka sendiri dan menampilkan penggunaan harian setiap tester: $19.99 untuk 12, $29.99 untuk 15, atau $59.99 untuk 25, dibayar sekali. Anda juga bisa mendapatkan tester secara gratis dengan menguji aplikasi dan game developer lain di https://testerexchange.com/earn.</p>
+
 
 
 

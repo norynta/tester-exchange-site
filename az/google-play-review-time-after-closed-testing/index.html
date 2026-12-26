@@ -96,6 +96,7 @@
 <ul><li>İndi ən azı 12 tester opt-in vəziyyətindədir. Google bunu müraciət etdiyiniz gün tələb edir, yalnız müəyyən bir anda yox.</li><li>Bu testerlər ən azı 14 ardıcıl gün opt-in qalıb.</li><li>Testerlər tətbiqdən həqiqətən istifadə edib və siz bunu təsvir edə bilirsiniz.</li><li>Ümumiləşdirəcəyiniz rəy və buna görə etdiyiniz ən azı bir dəyişiklik var.</li><li>App content bəyanatlarınızda, mağaza səhifənizdə və Policy status-da açıq problem yoxdur.</li></ul>
 
 <p>Müraciət edərkən qapalı testi bağlamayın və testerləri silməyin. Google daha çox test istəsə, onlar lazım olacaq.</p>
+
 </section>
 
 <section id="apply">
@@ -104,12 +105,14 @@
 
 <ol><li>Play Console-u açın və tətbiqinizin Dashboard-una keçin.</li><li>Apply for production düyməsini basın. Google bunu qapalı test tələbi yerinə yetirildikdən sonra göstərir.</li><li>Üç hissəyə cavab verin: qapalı testiniz haqqında (cəlb etmə, aktivlik, rəy), tətbiqiniz haqqında (auditoriya, dəyər, birinci ildə gözlənilən quraşdırmalar) və production hazırlığı haqqında (nəyi dəyişdiniz və hazır olduğunu necə bilirsiniz).</li><li>Apply düyməsini basın. Google xəbərdar edir ki, Next və ya Apply düyməsindən əvvəl səhifədən çıxsanız, cavablar itir, ona görə onları əvvəlcə başqa yerdə yazın.</li></ol>
 <p>Production giriş sualları bələdçisi hər sualı izah edir, https://testerexchange.com/tools/production-answers/ ünvanındakı pulsuz alət isə cavabların qaralamasını real rəqəmlərinizdən yazır.</p>
+
 </section>
 
 <section id="wait">
 <h2>Yoxlama nə qədər çəkir</h2>
 <p>Google Help Center bildirir ki, production giriş müraciətinin yoxlanması <b>adətən yeddi gün və ya az çəkir, amma bəzən daha uzun ola bilər</b>. Yoxlama bitəndə hesab sahibi e-poçt alır.</p>
 <p>Google bunu sürətləndirmək üçün yol dərc etmir. Bir həftədən sonra bir neçə əlavə gün gözləmək qeyri-adi deyil və dəstək xidmətinə müraciət adətən müddəti dəyişmir. Vaxtdan test etməyə və bugları düzəltməyə davam etmək üçün istifadə edin; testerlər qapalı trekinizdə qalır.</p>
+
 
 
 
@@ -121,6 +124,7 @@
 <ul><li><b>Təsdiqləndi:</b> Production səhifəsinə daxil ola və tətbiqinizi Google Play-də dərc edə bilərsiniz. Açıq test (open testing) də əlçatan olur.</li><li><b>Daha çox test lazımdır:</b> Google bildirir ki, qapalı testi davam etdirməli ola bilərsiniz, məsələn opt-in etmiş 12-dən az tester və ya kifayət qədər aktivlik olmadıqda. Production girişi rədd edildikdə nə etməli bələdçisinə baxın.</li></ul>
 
 
+
 </section>
 
 <section id="release">
@@ -128,6 +132,7 @@
 <p>Production giriş yayımda olmaq demək deyil. Hələ də production buraxılışı yaratmalısınız və o, hər hansı digər tətbiq kimi Google-un adi tətbiq yoxlamasından keçir. Google bu yoxlama üçün sabit müddət vəd etmir. Yeni hesablardan olan yeni tətbiqlər çox vaxt köklü hesabların yeniləmələrindən daha uzun çəkir, ona görə bir neçə gün ayırın və buraxılış tarixini ehtiyatla planlaşdırın.</p>
 
 <ol><li>Test and release, sonra Production, sonra Create new release bölməsinə keçin.</li><li>Build-i qapalı trekdən promote edin və ya yeni .aab yükləyin. Testerlərinizin artıq işlətdiyi build-dən istifadə etmək daha təhlükəsizdir.</li><li>Buraxılış qeydlərini yazın və ölkələri seçin.</li><li>Problemləri erkən tutmaq üçün mərhələli buraxılışı (staged rollout) nəzərdən keçirin (məsələn, istifadəçilərin 20%-i).</li><li>Dəyişiklikləri Publishing overview-da yoxlamaya göndərin. Managed publishing aktivdirsə, təsdiqdən sonra istədiyiniz vaxt yayımlamaq üçün Publish düyməsini basın.</li><li>Təsdiqlənib dərc edildikdən sonra tətbiqin Play Store axtarışında görünməsi bir qədər çəkə bilər. Bu arada birbaşa linki paylaşın.</li></ol>
+
 
 </section>
 
@@ -137,12 +142,14 @@
 <ul><li><b>Qapalı trekin qurulması və ilk yoxlama:</b> bir neçə saatdan bir neçə günə qədər.</li><li><b>Qapalı test:</b> 12 tester opt-in etdikdən sonra ən azı 14 gün.</li><li><b>Production giriş yoxlaması:</b> Google-a görə adətən yeddi gün və ya az.</li><li><b>İlk production buraxılışının yoxlanması:</b> çox vaxt bir neçə gün; daha uzun ola bilər.</li><li><b>Cəmi:</b> ilk qapalı test yükləməsindən ictimai siyahıya təxminən dörd həftə nəzərdə tutun, nəsə düzəldilməlidirsə, daha çox.</li></ul>
 
 
+
 </section>
 
 <section id="after">
 <h2>Buraxılışdan sonra</h2>
 <p>Google production yeniləmələrini dərc etməzdən əvvəl tətbiqinizi test etməyə davam etməyi məsləhət görür. Qapalı treki erkən testerləriniz üçün beta kanalı kimi saxlayın və daha geniş auditoriya üçün açıq testi (open testing) nəzərdən keçirin.</p>
 <p>Hələ 14-cü günə çatmamısınızsa, vaxta ən çox qənaət kifayət qədər testerlə başlamaqdır. Tester Exchange öz Android telefonlarında olan real insanlar göndərir: bir dəfə ödənişlə 12 üçün $19.99, 15 üçün $29.99 və ya 25 üçün $59.99, ya da https://testerexchange.com/earn ünvanında digər developerlərin tətbiqlərini test etsəniz, pulsuz. Müraciətdən əvvəl bir çıxış sizi 12-dən aşağı salmasın deyə 15 tövsiyə edirik.</p>
+
 
 
 

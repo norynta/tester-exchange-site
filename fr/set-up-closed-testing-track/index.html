@@ -96,6 +96,7 @@
 <ul><li>Un compte développeur Play Console dont la vérification d'identité est terminée.</li><li>Votre appli créée dans la Play Console, avec la fiche Play Store, la classification du contenu, le public cible, la sécurité des données et les autres déclarations sur le contenu de l'appli renseignés. La Play Console ne vous laisse pas envoyer une version pour examen tant qu'il manque des éléments obligatoires.</li><li>Un Android App Bundle (.aab) signé, avec un nom de package que vous êtes prêt à garder pour toujours. Vous ne pourrez plus le changer.</li><li>Un plan pour vos testeurs : au moins 12, idéalement 15, de vraies personnes avec un téléphone Android et un compte Google.</li></ul>
 
 
+
 </section>
 
 <section id="track">
@@ -104,12 +105,14 @@
 
 <ol><li>Dans la Play Console, sélectionnez votre appli.</li><li>Allez dans Test et publication, puis Tests, puis Tests fermés.</li><li>La Play Console vous propose un canal fermé par défaut (souvent appelé Alpha). Utilisez-le. Vous pouvez créer des canaux fermés supplémentaires, mais un seul suffit pour l'exigence.</li><li>Cliquez sur Gérer le canal.</li></ol>
 
+
 </section>
 
 <section id="countries">
 <h2>2. Choisir les pays et régions</h2>
 <p>Ouvrez l'onglet Pays/régions et ajoutez les pays où vivent vos testeurs. Un testeur situé dans un pays que vous n'avez pas sélectionné ne pourra pas installer l'appli.</p>
 <p>Google précise que les changements de pays de distribution s'appliquent à tous les canaux, et que les canaux fermés supplémentaires ne prennent pas en charge leur propre ciblage par pays. Si vos testeurs sont répartis dans le monde entier, le plus simple est d'ajouter tous les pays où vous pouvez légalement distribuer.</p>
+
 
 
 
@@ -121,11 +124,13 @@
 <ul><li><b>Liste d'e-mails :</b> cliquez sur Créer une liste d'e-mails, nommez-la, puis saisissez des adresses ou importez un CSV. Google autorise jusqu'à 2 000 utilisateurs par liste. Importer un CSV écrase les adresses déjà présentes dans cette liste. Chaque adresse doit être le compte Google que le testeur utilise dans le Play Store de son téléphone.</li><li><b>Google Group :</b> saisissez l'adresse du groupe, par exemple yourgroup@googlegroups.com. Seuls les membres du groupe peuvent rejoindre votre test, et ils doivent rejoindre le groupe avant de s'inscrire. Ajouter quelqu'un au groupe est tout ce que vous avez à faire ; vous ne retouchez plus à la Play Console.</li></ul>
 
 <p>Si vous utilisez Tester Exchange, ajoutez le groupe testerexchange-testers@googlegroups.com sous Google Groups et enregistrez. Cette seule adresse permet à chaque testeur que nous envoyons d'installer votre appli. Voir aussi le guide Google Group ou liste d'e-mails.</p>
+
 </section>
 
 <section id="feedback">
 <h2>4. Ajouter un canal de retours</h2>
 <p>Sur le même onglet Testeurs, ajoutez une URL de retours ou une adresse e-mail. Les testeurs la voient en rejoignant le test. Vous devrez résumer les retours des testeurs dans le formulaire d'accès à la production : facilitez-vous la tâche avec un court Google Form ou une adresse e-mail dédiée.</p>
+
 
 
 
@@ -137,6 +142,7 @@
 
 <ol><li>Sur le canal fermé, cliquez sur Créer une release.</li><li>Importez votre .aab. Laissez Play App Signing gérer votre clé, sauf raison contraire.</li><li>Ajoutez un nom de version et de courtes notes de version, par exemple « Premier build du test fermé ».</li><li>Cliquez sur Suivant, corrigez les erreurs éventuelles, puis Enregistrer.</li><li>Allez dans la Vue d'ensemble de la publication (Publishing overview) et envoyez les modifications pour examen. Si la publication gérée est activée, vous devez aussi cliquer sur Publier après l'approbation.</li></ol>
 <p>Sur les comptes récents, les versions de test fermé sont examinées avant d'être mises en ligne. Les délais vont de quelques heures à plusieurs jours.</p>
+
 </section>
 
 <section id="link">
@@ -146,12 +152,14 @@
 
 <ol><li>Le testeur se connecte avec le même compte Google que celui que vous avez ajouté (ou qui est dans votre Google Group).</li><li>Il ouvre le lien d'inscription et appuie pour devenir testeur.</li><li>Il installe votre appli depuis Google Play grâce au lien de cette page.</li><li>Il l'ouvre, et continue de l'ouvrir pendant les 14 jours.</li></ol>
 
+
 </section>
 
 <section id="check">
 <h2>7. Vérifier que les 14 jours comptent</h2>
 <p>Votre Tableau de bord affiche l'exigence de test fermé et le nombre de testeurs inscrits. Consultez-le tous les deux jours. Si le nombre tombe sous 12, recrutez immédiatement des remplaçants, car l'exigence compte 12 testeurs inscrits en continu.</p>
 <p>Pendant le test, importez au moins un nouveau build sur le même canal. Cela montre à Google que vous avez tenu compte des retours, et les testeurs du canal reçoivent la mise à jour automatiquement.</p>
+
 
 
 

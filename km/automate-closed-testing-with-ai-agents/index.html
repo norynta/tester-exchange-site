@@ -96,6 +96,7 @@
 <ul><li><b>Agent អាច៖</b> បន្ថែមកម្មវិធីរបស់អ្នក បើកយុទ្ធនាការ tester ប្រើក្រេឌីតរបស់អ្នក ពិនិត្យថា tester សកម្មប៉ុន្មាននាក់ ផ្អាក ឬបិទយុទ្ធនាការ ទាញយករបាយការណ៍សកម្មភាពប្រចាំថ្ងៃ និងជួយព្រាងចម្លើយ production access ពីវា។</li><li><b>មនុស្សត្រូវតែ៖</b> បន្ថែម Google Group របស់ tester ទៅ closed track ក្នុង Play Console, publish release, បង់ប្រាក់ទិញក្រេឌីត (ការទូទាត់តែងតែធ្វើក្នុង browser របស់មនុស្ស) និងចុច Apply for production។</li><li><b>គ្មាននរណាអាចធ្វើស្វ័យប្រវត្តិកម្មបាន៖</b> ការប្រើប្រាស់ពិតរយៈពេល 14 ថ្ងៃ។ វាធ្វើដោយមនុស្សពិតនៅលើទូរសព្ទ Android ផ្ទាល់ខ្លួនរបស់ពួកគេ ដែលជាចំណុចសំខាន់នៃច្បាប់របស់ Google។</li></ul>
 
 
+
 </section>
 
 <section id="token">
@@ -103,6 +104,7 @@
 
 
 <ol><li>ចូលគណនីនៅ https://testerexchange.com/api។</li><li>បង្កើត token ផ្ទាល់ខ្លួន។ វាចាប់ផ្តើមដោយ tx_។ ចម្លងវាឥឡូវនេះ ហើយរក្សាទុកដូចពាក្យសម្ងាត់។</li><li>Token អាចត្រូវបានដកហូតនៅពេលណាក៏បាន។ Token អាចចំណាយក្រេឌីតលើយុទ្ធនាការ ប៉ុន្តែវាមិនអាចទូទាត់ ដកលុយ ឬលុបគណនីរបស់អ្នកបានទេ។</li></ol>
+
 
 </section>
 
@@ -116,12 +118,14 @@
 
 
 
+
 </section>
 
 <section id="tool">
 <h2>3. ឧបករណ៍តែមួយដើម្បីចាប់ផ្តើម៖ get_testers</h2>
 <p>អ្នកមិនចាំបាច់រៀនបញ្ជីឧបករណ៍ទាំងមូលទេ។ ឧបករណ៍សំខាន់គឺ <b>get_testers(package_name, name?)</b>។ ការហៅតែមួយបន្ថែមកម្មវិធីរបស់អ្នក បើកការសាកល្បងរបស់វា ប្រើក្រេឌីតរបស់អ្នក ហើយបញ្ជូនមកវិញនូវវឌ្ឍនភាពរបស់អ្នក ព្រមទាំងជំហានដែលមានតែមនុស្សប៉ុណ្ណោះដែលអាចធ្វើបាន ដូចជាការបន្ថែម Google Group ក្នុង Play Console។ ហៅវាម្តងទៀតនៅពេលណាក៏បានដើម្បីពិនិត្យវឌ្ឍនភាព។</p>
 <p>ឧបករណ៍ផ្សេងទៀតគ្របដណ្តប់លម្អិត៖ my_apps, campaign_report (tester សកម្មភាពប្រចាំថ្ងៃ មតិកែលម្អ និងទិន្នន័យ production-access), add_testers, set_campaign_status (ផ្អាក បន្ត ឬបិទ ក្រេឌីតដែលមិនទាន់ប្រើត្រឡប់ទៅសមតុល្យរបស់អ្នក), share_kit និង buy_credits_links ដែលបញ្ជូនតំណទូទាត់ឱ្យមនុស្សបង់ប្រាក់។</p>
+
 
 
 
@@ -133,12 +137,14 @@
 <ul><li>&quot;ទទួលបាន tester 15 នាក់សម្រាប់ com.example.app ហើយប្រាប់ខ្ញុំថាត្រូវធ្វើអ្វីក្នុង Play Console។&quot;</li><li>&quot;ពិនិត្យយុទ្ធនាការ Tester Exchange របស់ខ្ញុំសម្រាប់ com.example.app។ សប្តាហ៍នេះមាន tester សកម្មប៉ុន្មាននាក់ក្នុងមួយថ្ងៃ?&quot;</li><li>&quot;ទាញយករបាយការណ៍យុទ្ធនាការ ហើយព្រាងចម្លើយ production access របស់ខ្ញុំ។ ប្រើតែលេខពិតប៉ុណ្ណោះ។&quot;</li><li>&quot;បិទយុទ្ធនាការសម្រាប់ com.example.app ឥឡូវនេះ ព្រោះ production access ត្រូវបានអនុម័តហើយ។&quot;</li></ul>
 
 <p>សូមស្នើសុំ tester 15 នាក់ ជាជាង 12 ដើម្បីកុំឱ្យអ្នកឈប់ម្នាក់ធ្វើឱ្យអ្នកធ្លាក់ក្រោមអប្បបរមារបស់ Google។</p>
+
 </section>
 
 <section id="http">
 <h2>HTTP API សម្រាប់ script និង CI</h2>
 <p>ប្រសិនបើឧបករណ៍របស់អ្នកមិនប្រើ MCP សូមប្រើ HTTP endpoint៖ POST https://vvrlxzbngxfxddywidoq.supabase.co/rest/v1/rpc/agent_call។ Body ជា JSON ដែលមាន p_token (token tx_ របស់អ្នក), p_action (ឧទាហរណ៍ help, my_apps ឬ start_campaign) និង p_args (ឧទាហរណ៍ package_name និងចំនួន tester)។ ផ្ញើ header apikey សាធារណៈដែលបង្ហាញក្នុងឯកសារ។</p>
 <p>ហៅ action ឈ្មោះ help មុនគេ៖ វាបញ្ជូនមកវិញនូវ action ទាំងអស់ និង argument របស់វា។ Schema ពេញលេញនៅ https://testerexchange.com/openapi.json ដែលដំណើរការជាមួយ custom GPT actions របស់ ChatGPT និងឧបករណ៍ OpenAPI ផ្សេងទៀត។</p>
+
 
 
 
@@ -150,6 +156,7 @@
 
 
 
+
 </section>
 
 <section id="flow">
@@ -158,12 +165,14 @@
 
 <ol><li>អ្នក upload .aab ដំបូងរបស់អ្នកទៅ closed track ក្នុង Play Console។</li><li>Agent របស់អ្នកហៅ get_testers សម្រាប់ package name របស់អ្នក ហើយប្រាប់អ្នកឱ្យបន្ថែម testerexchange-testers@googlegroups.com ក្រោម Google Groups នៅលើ closed track។</li><li>អ្នកបន្ថែមក្រុម រក្សាទុក ហើយត្រូវប្រាកដថា release ត្រូវបាន publish។</li><li>ប្រសិនបើអ្នកខ្វះក្រេឌីត agent ផ្តល់តំណទូទាត់ឱ្យអ្នក។ អ្នកបង់ ($19.99 សម្រាប់ tester 12 នាក់, $29.99 សម្រាប់ 15 នាក់, $59.99 សម្រាប់ 25 នាក់) ឬរកក្រេឌីតដោយឥតគិតថ្លៃដោយសាកល្បងកម្មវិធីផ្សេងទៀតនៅ https://testerexchange.com/earn។</li><li>Tester ពិតដំឡើង និងប្រើកម្មវិធីរបស់អ្នករយៈពេល 14 ថ្ងៃ។ Agent របស់អ្នកពិនិត្យវឌ្ឍនភាពរាល់ថ្ងៃ ហើយព្រមានអ្នកប្រសិនបើ tester សកម្មធ្លាក់ចុះ។</li><li>នៅថ្ងៃទី 15 agent ទាញយករបាយការណ៍យុទ្ធនាការ ហើយព្រាងចម្លើយ production access របស់អ្នក។ អ្នកពិនិត្យវា ហើយចុច Apply for production។</li></ol>
 
+
 </section>
 
 <section id="safety">
 <h2>កំណត់ចំណាំសុវត្ថិភាព</h2>
 
 <ul><li>រក្សា token ឱ្យឆ្ងាយពី git។ ដាក់វាក្នុងកន្លែងរក្សាទុកសម្ងាត់របស់ client ឬ environment variable។</li><li>Token ត្រូវបានរក្សាទុកជា hash ប៉ុណ្ណោះនៅខាងយើង ហើយកំណត់ត្រឹម 10 ក្នុងមួយគណនី។ ដកហូត token ណាដែលអ្នកលែងប្រើ។</li><li>អានអ្វីដែល agent សរសេរក្នុងទម្រង់បែបបទ production របស់អ្នកមុនពេលអ្នកដាក់ស្នើ។ Google ស្នើឱ្យអ្នកពិពណ៌នាការសាកល្បងរបស់អ្នកដោយស្មោះត្រង់។</li></ul>
+
 
 
 </section>

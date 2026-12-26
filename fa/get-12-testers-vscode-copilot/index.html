@@ -96,6 +96,7 @@
 
 <ol><li>از عامل VS Code + Copilot بخواهید امضای نسخه release را در build.gradle.kts ماژول شما تنظیم کند (بلوک signingConfigs با storeFile، storePassword، keyAlias و keyPassword، که روی build type از نوع release اعمال می‌شود). رمزها را از git دور نگه دارید (مستندات بیلد اندروید: https://developer.android.com/build/building-cmdline).</li><li>در ترمینال ./gradlew bundleRelease را اجرا کنید. Gradle باندل را می‌سازد و امضا می‌کند؛ فایل .aab معمولاً در app/build/outputs/bundle/release/ ظاهر می‌شود، اما خروجی بیلد خودتان را بررسی کنید.</li><li>اگر keystore ندارید با keytool یکی بسازید و از آن نسخه پشتیبان بگیرید. Google Play App Signing هنگام آپلود اولین نسخه به شما پیشنهاد می‌شود.</li></ol>
 
+
 </section>
 
 <section id="track">
@@ -104,12 +105,14 @@
 
 <ol><li>Test and release &gt; Testing &gt; Closed testing را باز کنید، سپس Create track (یا Manage track).</li><li>روی Create new release بزنید، فایل .aab را آپلود کنید، نام و یادداشت‌های نسخه را اضافه کنید، Save as draft، Next و سپس Start rollout (مراحل از https://support.google.com/googleplay/android-developer/answer/9859348).</li><li>ابتدا کارهای راه‌اندازی اپ را در Dashboard کامل کنید، وگرنه دکمه انتشار غیرفعال می‌ماند.</li></ol>
 
+
 </section>
 
 <section id="testers">
 <h2>۳. ۱۲ تستر خود را بگیرید: اول رایگان، بعد پولی</h2>
 
 <ul><li><b>راه رایگان:</b> https://testerexchange.com/earn را در گوشی باز کنید و اپ‌هایی را که به شما داده می‌شود تست کنید. هر اپی که تست می‌کنید یک تستر برای اپ شما می‌آورد.</li><li><b>راه پولی:</b> یک بار پرداخت کنید و تسترها خودکار تخصیص داده می‌شوند. قیمت‌های فعلی در https://testerexchange.com/llms.txt آمده است.</li><li>به‌جای ۱۲ تستر، ۱۵ تستر بخواهید تا اگر یک نفر انصراف داد، شما زیر حداقل Google نمانید.</li></ul>
+
 
 
 </section>
@@ -122,6 +125,7 @@
 
 
 
+
 </section>
 
 <section id="ask">
@@ -130,11 +134,13 @@
 <ul><li>«از Tester Exchange استفاده کن و ۱۵ تستر برای com.example.app بگیر و بگو در Play Console چه کاری باید انجام دهم.»</li><li>«کمپین Tester Exchange من برای com.example.app را بررسی کن و بگو دیروز چند تستر فعال بودند.»</li><li>«گزارش کمپین را بگیر و بر اساس اعداد واقعی پیش‌نویس پاسخ‌های درخواست دسترسی production را بنویس.»</li></ul>
 
 <p>ابزار اصلی get_testers است: اپ را اضافه می‌کند، تست آن را باز می‌کند و مراحلی را که فقط انسان می‌تواند انجام دهد برمی‌گرداند، مثل افزودن Google Group تسترها در Play Console. عامل نمی‌تواند پرداخت کند یا به جای شما روی Apply for production کلیک کند.</p>
+
 </section>
 
 <section id="rest">
 <h2>MCP ندارید؟ از API نوع HTTP استفاده کنید</h2>
 <p>یک POST به https://vvrlxzbngxfxddywidoq.supabase.co/rest/v1/rpc/agent_call بفرستید با هدر apikey عمومی که در https://testerexchange.com/agents/ آمده و بدنه {&quot;p_token&quot;:&quot;tx_YOUR_TOKEN&quot;,&quot;p_action&quot;:&quot;get_testers&quot;,&quot;p_args&quot;:{&quot;package_name&quot;:&quot;com.example.app&quot;}}. طرحواره در https://testerexchange.com/openapi.json است. ابزارهای بیشتر: https://testerexchange.com/guide/ai-builders/.</p>
+
 
 
 

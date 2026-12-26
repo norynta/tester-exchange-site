@@ -96,6 +96,7 @@
 
 <ol><li>Vraag de agent van Windsurf om release-ondertekening in te stellen in de build.gradle.kts van je module (een signingConfigs-blok met storeFile, storePassword, keyAlias en keyPassword, ingesteld op het release-buildtype). Houd wachtwoorden buiten git (Android-buildhandleiding: https://developer.android.com/build/building-cmdline).</li><li>Voer ./gradlew bundleRelease uit in de terminal. Gradle bouwt en ondertekent de bundel; de .aab staat normaal onder app/build/outputs/bundle/release/, maar controleer de uitvoer van je eigen build.</li><li>Maak met keytool een keystore als je er geen hebt, en bewaar een back-up. Google Play App Signing wordt aangeboden wanneer je je eerste release uploadt.</li></ol>
 
+
 </section>
 
 <section id="track">
@@ -104,12 +105,14 @@
 
 <ol><li>Open Testen en publiceren &gt; Testen &gt; Gesloten testen en kies dan Track maken (of Track beheren).</li><li>Klik op Nieuwe release maken, upload de .aab, voeg een releasenaam en opmerkingen toe, Opslaan als concept, Volgende en daarna Uitrol starten (stappen van https://support.google.com/googleplay/android-developer/answer/9859348).</li><li>Voltooi eerst de taken voor het instellen van de app op het Dashboard, anders blijft de releaseknop uitgeschakeld.</li></ol>
 
+
 </section>
 
 <section id="testers">
 <h2>3. Krijg je 12 testers: eerst gratis, dan betaald</h2>
 
 <ul><li><b>Gratis route:</b> open https://testerexchange.com/earn op je telefoon en test de apps die je krijgt toegewezen. Elke app die je test brengt een tester naar de jouwe.</li><li><b>Betaalde route:</b> betaal eenmalig en de testers worden automatisch toegewezen. De actuele prijzen staan op https://testerexchange.com/llms.txt.</li><li>Vraag om 15 testers in plaats van 12, zodat één afvaller je niet onder Googles minimum brengt.</li></ul>
+
 
 
 </section>
@@ -122,6 +125,7 @@
 
 
 
+
 </section>
 
 <section id="ask">
@@ -130,11 +134,13 @@
 <ul><li>“Gebruik Tester Exchange om 15 testers te krijgen voor com.example.app en vertel me wat ik in de Play Console moet doen.”</li><li>“Bekijk mijn Tester Exchange-campagne voor com.example.app en vertel me hoeveel testers gisteren actief waren.”</li><li>“Haal het campagnerapport op en schrijf een concept van mijn antwoorden voor toegang tot productie op basis van de echte cijfers.”</li></ul>
 
 <p>De belangrijkste tool is get_testers: hij voegt de app toe, opent de test en geeft de stappen terug die alleen een mens kan doen, zoals de Google-groep van de testers toevoegen in de Play Console. De agent kan niet voor je betalen of op Toegang tot productie aanvragen klikken.</p>
+
 </section>
 
 <section id="rest">
 <h2>Geen MCP? Gebruik de HTTP-API</h2>
 <p>Doe een POST naar https://vvrlxzbngxfxddywidoq.supabase.co/rest/v1/rpc/agent_call met de openbare apikey-header die staat op https://testerexchange.com/agents/ en de body {&quot;p_token&quot;:&quot;tx_YOUR_TOKEN&quot;,&quot;p_action&quot;:&quot;get_testers&quot;,&quot;p_args&quot;:{&quot;package_name&quot;:&quot;com.example.app&quot;}}. Het schema staat op https://testerexchange.com/openapi.json. Meer tools: https://testerexchange.com/guide/ai-builders/.</p>
+
 
 
 

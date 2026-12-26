@@ -43,6 +43,7 @@
 
 
 
+
 </section>
 
 <section id="build">
@@ -51,6 +52,7 @@
 
 <ol><li>Open your project settings and set the app name, a unique package name (for example com.yourname.yourapp), the icon and the version and build number. The package name cannot change after you upload.</li><li>Use FlutterFlow's deploy options to build the Android release, or download the code and run flutter build appbundle.</li><li>Let Google Play App Signing manage the final key when Play Console offers it, and keep your upload key safe.</li><li>Install the build on a real phone and check the main flows.</li><li>Create the app in Play Console and upload the .aab to a closed testing track.</li></ol>
 <pre class="prompt" tabindex="0">My app is built in FlutterFlow. I want to publish it on Google Play. List what I must set before building (app name, package name like com.yourname.yourapp, app icon, version and build number), then the exact steps to produce a signed Android App Bundle (.aab) and upload it to a Google Play closed testing track. Keep it short and in order.</pre><p><button type="button" class="ghost" data-copy="My app is built in FlutterFlow. I want to publish it on Google Play. List what I must set before building (app name, package name like com.yourname.yourapp, app icon, version and build number), then the exact steps to produce a signed Android App Bundle (.aab) and upload it to a Google Play closed testing track. Keep it short and in order." onclick="navigator.clipboard&&navigator.clipboard.writeText(this.dataset.copy);var t=this.textContent;this.textContent='Copied';setTimeout(()=>this.textContent=t,1500)">Copy</button></p><p>Before you upload the bundle: AI tools sometimes leave secret keys inside the app, where anyone can read them. <a href="https://norynta.com/app-key-check/?utm_source=testerexchange&amp;utm_campaign=get-12-testers-flutterflow">Check your AAB or APK for leaked keys</a>. The file stays on your device. The check is free, the full report costs $29. It is made by us.</p>
+
 </section>
 
 <section id="closed">
@@ -59,6 +61,7 @@
 
 <ol><li>In Play Console, create the app (name, default language, app or game, free or paid) and fill in the declarations Google asks for.</li><li>Open Test and release, then Testing, then Closed testing. Create a release and upload your signed .aab file.</li><li>Under Testers, add an email list or a Google Group. If you use Tester Exchange, the group to add is testerexchange-testers@googlegroups.com and we add our testers to it.</li><li>Check Countries / regions includes the countries your testers live in.</li><li>Send the release for review. When the app status is Published, share the opt-in link; each tester must open it and accept.</li><li>Keep at least 12 testers opted in for 14 consecutive days. Aim for 15 so one dropout does not move your date.</li><li>When the Dashboard shows the Apply for production button, apply and answer the three parts of the form.</li></ol>
 <p>No friends with Android phones? Tester Exchange gives you real people on their own phones, each day they open your app is recorded, and dropouts are replaced. You can also test other developers' apps free at https://testerexchange.com/earn and each app you test brings a tester to yours.</p><div class="cta pitch"><span>Recruit Android testers and follow their progress. Pay once or earn credits by testing other apps.</span><a class="btn" href="https://testerexchange.com/?lang=en&amp;testers=12#buy">Get 12 testers</a></div>
+
 </section>
 
 <section id="mistakes">
@@ -67,6 +70,7 @@
 <ul><li>Do not use the Play Console &quot;internal testing&quot; track for the 12-tester requirement. It has to be a closed (or equivalent) test with 12 testers opted in.</li><li>Do not change the application ID after the first upload. A new ID is a new app and restarts the 14 days.</li><li>Do not hand testers a debug build or an .apk. Upload a signed .aab to the track so testers install from Google Play.</li><li>Make sure the app does real work on first launch. Testers who see a blank page or login wall they cannot pass will not keep using it.</li><li>Plan for 15 testers, not 12: dropouts before day 14 push the date back.</li></ul>
 
 <p>From 1 February 2027 Google Play refuses updates that target Android 15 or higher and do not support 16 KB memory pages. One old package with a native library is enough to fail. <a href="https://norynta.com/play-16kb-fix/?utm_source=testerexchange&amp;utm_campaign=get-12-testers-flutterflow">Check your AAB or APK for 16 KB support</a>. The file stays on your device. The check is free, the fix plan costs $19. It is made by us.</p>
+
 </section>
 
 <section id="faq"><h2>Frequently asked questions</h2>

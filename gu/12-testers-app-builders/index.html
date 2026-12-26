@@ -97,6 +97,7 @@
 
 
 
+
 </section>
 
 <section id="export">
@@ -104,6 +105,7 @@
 
 
 <ol><li><b>Android App Bundle (.aab) export કરો.</b> નવી ઍપ્સ માટે Google Play ને .aab જોઈએ. મોટાભાગના builders અને engines એ export કરી શકે છે; તમારું ફક્ત APK આપતું હોય તો App Bundle વિકલ્પ માટે તેના docs જુઓ.</li><li><b>તમારી signing key સાચવીને રાખો.</b> App Inventor અને Kodular જેવા builders તમારા માટે keystore બનાવે છે. તેનું બૅકઅપ ડાઉનલોડ કરો. દરેક અપડેટ માટે એ જ key જોઈશે.</li><li><b>Package name સમજીને પસંદ કરો.</b> ઍપ Google Play પર આવ્યા પછી એ ક્યારેય બદલી શકાતું નથી.</li><li><b>Target API level પૂરું કરો.</b> Google Play ફક્ત તાજેતરના Android વર્ઝનને target કરતી builds જ સ્વીકારે છે. Target API level ને કારણે અપલોડ રિજેક્ટ થાય તો builder કે engine અપડેટ કરીને ફરી export કરો.</li></ol>
+
 
 </section>
 
@@ -113,12 +115,14 @@
 
 <ol><li>Play Console માં <b>Test and release → Testing → Closed testing</b> ખોલો અને track બનાવો.</li><li>ઇમેઇલ લિસ્ટને બદલે <b>Google Group</b> થી testers ઉમેરો: testers જાતે group માં જોડાય છે, અને તમારે ફરી ક્યારેય ઇમેઇલ પેસ્ટ કરવા પડતા નથી.</li><li>તમારી .aab closed track પર અપલોડ કરો, release notes ઉમેરો અને રિવ્યૂ માટે મોકલો.</li><li><b>opt-in લિંક</b> કૉપિ કરો. Testers group માં જોડાય, opt-in લિંક ખોલે, &quot;Become a tester&quot; પર ટૅપ કરે, પછી Google Play પરથી ઇન્સ્ટોલ કરે.</li></ol>
 
+
 </section>
 
 <section id="testers">
 <h2>પગલું 3: 14 દિવસ ટકે એવા 12 testers શોધો</h2>
 <p>લિસ્ટમાં બાર નામ પૂરતાં નથી. Testers એ ખરેખર ઍપ વાપરી કે નહીં એ Google તપાસે છે, અને 14 દિવસ ત્યારે જ ગણાય છે જ્યારે ઓછામાં ઓછા 12 testers opt-in હોય. 14 કે 15 લોકો લો, જેથી એક-બે છોડી જાય તો ઘડિયાળ ન અટકે.</p>
 <ul><li>Android ફોન ધરાવતા <b>મિત્રો અને પરિવાર</b>: મફત, પણ થોડા દિવસ પછી ઘણી વાર ઍપ ખોલવાનું બંધ કરી દે છે.</li><li><b>Builder કમ્યુનિટી અને ફોરમ:</b> સાથી builders નિયમ સમજે છે, અને ઘણા test swap કરે છે.</li><li><b>Test એક્સચેન્જ:</b> Tester Exchange પર તમે બીજા developers ની ઍપ્સ તમારા ફોનના browser માં ખોલો છો, દિવસની લગભગ એક મિનિટ, અને તમે ટેસ્ટ કરો એ દરેક દિવસ તમારી પોતાની ઍપ માટે testers મેળવવા ક્રેડિટ આપે છે.</li></ul>
+
 
 
 </section>
@@ -129,11 +133,13 @@
 <ul><li>Testers ને રોજ એક નાનું કામ આપો, જેથી ઍપ ખોલવાનું કારણ રહે.</li><li>દિવસ 7 આસપાસ સુધારા સાથે નવી build અપલોડ કરો અને શું બદલાયું એ કહો. Builders આ ઝડપી બનાવે છે: export કરો, એ જ closed track પર અપલોડ કરો, થઈ ગયું.</li><li>લેખિત feedback માગો અને જે સુધારી શકો એ સુધારો. એનાથી production પ્રશ્નો માટે સાચા જવાબો પણ મળે છે.</li></ul>
 
 
+
 </section>
 
 <section id="production">
 <h2>પગલું 5: production માટે અરજી કરો</h2>
 <p>14 દિવસ પછી Play Console dashboard માં production access માટે અરજી કરો. Google પૂછે છે કે testers કેવી રીતે મેળવ્યા, તેમણે ઍપ કેવી રીતે વાપરી અને તેમના feedback પરથી તમે શું બદલ્યું. તમારા ટેસ્ટના સાચા આંકડાથી જવાબ આપો. Google સામાન્ય રીતે લગભગ એક અઠવાડિયામાં જવાબ આપે છે.</p>
+
 
 
 

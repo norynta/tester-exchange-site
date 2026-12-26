@@ -96,6 +96,7 @@
 <ul><li><b>Agent anaweza:</b> kuongeza programu yako, kufungua kampeni ya wajaribu, kutumia krediti zako, kukagua wajaribu wangapi wako hai, kusimamisha au kufunga kampeni, kuvuta ripoti ya shughuli za kila siku na kusaidia kuandaa majibu ya ufikiaji wa production kutoka kwayo.</li><li><b>Binadamu lazima:</b> aongeze Google Group ya wajaribu kwenye njia ya jaribio la faragha kwenye Play Console, achapishe toleo, alipie krediti (malipo hufanyika kila mara kwenye kivinjari cha mtu) na abonyeze Apply for production.</li><li><b>Hakuna anayeweza kuotomatisha:</b> siku 14 za matumizi halisi. Hizo hufanywa na watu halisi kwenye simu zao za Android, na hiyo ndiyo maana nzima ya kanuni ya Google.</li></ul>
 
 
+
 </section>
 
 <section id="token">
@@ -103,6 +104,7 @@
 
 
 <ol><li>Ingia kwenye https://testerexchange.com/api.</li><li>Tengeneza token ya kibinafsi. Inaanza na tx_. Inakili sasa na iweke kama nenosiri.</li><li>Token zinaweza kufutwa wakati wowote. Token inaweza kutumia krediti kwenye kampeni, lakini haiwezi kulipa, kutoa pesa wala kufuta akaunti yako.</li></ol>
+
 
 </section>
 
@@ -116,12 +118,14 @@
 
 
 
+
 </section>
 
 <section id="tool">
 <h2>3. Zana moja ya kuanzia: get_testers</h2>
 <p>Huhitaji kujifunza orodha nzima ya zana. Zana kuu ni <b>get_testers(package_name, name?)</b>. Wito mmoja huongeza programu yako, hufungua jaribio lake, hutumia krediti zako na hurudisha maendeleo yako pamoja na hatua ambazo binadamu pekee anaweza kuzifanya, kama kuongeza Google Group kwenye Play Console. Iite tena wakati wowote kukagua maendeleo.</p>
 <p>Zana nyingine zinashughulikia maelezo: my_apps, campaign_report (wajaribu, shughuli za kila siku, maoni na data ya ufikiaji wa production), add_testers, set_campaign_status (simamisha, endelea au funga; krediti ambazo hazijatumika hurudi kwenye salio lako), share_kit na buy_credits_links, inayorudisha viungo vya malipo ili binadamu alipe.</p>
+
 
 
 
@@ -133,12 +137,14 @@
 <ul><li>&quot;Get 15 testers for com.example.app and tell me what I need to do in Play Console.&quot;</li><li>&quot;Check my Tester Exchange campaign for com.example.app. How many testers were active each day this week?&quot;</li><li>&quot;Pull the campaign report and draft my production access answers. Use only the real numbers.&quot;</li><li>&quot;Close the campaign for com.example.app now that production access is approved.&quot;</li></ul>
 
 <p>Omba wajaribu 15 badala ya 12, ili mjaribu mmoja akiacha usishuke chini ya kiwango cha chini cha Google.</p>
+
 </section>
 
 <section id="http">
 <h2>HTTP API kwa scripts na CI</h2>
 <p>Ikiwa zana yako haitumii MCP, tumia endpoint ya HTTP: POST https://vvrlxzbngxfxddywidoq.supabase.co/rest/v1/rpc/agent_call. Mwili (body) ni JSON wenye p_token (token yako ya tx_), p_action (kwa mfano help, my_apps au start_campaign) na p_args (kwa mfano package_name na idadi ya wajaribu). Tuma header ya umma ya apikey inayoonyeshwa kwenye nyaraka.</p>
 <p>Anza kwa kuita action ya help: inarudisha kila action na hoja zake. Schema kamili iko https://testerexchange.com/openapi.json, inayofanya kazi na ChatGPT custom GPT actions na zana nyingine za OpenAPI.</p>
+
 
 
 
@@ -150,6 +156,7 @@
 
 
 
+
 </section>
 
 <section id="flow">
@@ -158,12 +165,14 @@
 
 <ol><li>Unapakia .aab yako ya kwanza kwenye njia ya jaribio la faragha kwenye Play Console.</li><li>Agent wako anaita get_testers kwa package name yako na anakuambia uongeze testerexchange-testers@googlegroups.com chini ya Google Groups kwenye njia ya jaribio la faragha.</li><li>Unaongeza group, unahifadhi, na unahakikisha toleo limechapishwa.</li><li>Ikiwa huna krediti, agent anakupa kiungo cha malipo. Unalipa ($19.99 kwa wajaribu 12, $29.99 kwa 15, $59.99 kwa 25) au unapata krediti bure kwa kujaribu programu nyingine kwenye https://testerexchange.com/earn.</li><li>Wajaribu halisi wanasakinisha na kutumia programu yako kwa siku 14. Agent wako anakagua maendeleo kila siku na anakuonya wajaribu walio hai wakipungua.</li><li>Siku ya 15, agent anavuta ripoti ya kampeni na kuandaa rasimu ya majibu yako ya ufikiaji wa production. Unayapitia na kubonyeza Apply for production.</li></ol>
 
+
 </section>
 
 <section id="safety">
 <h2>Tahadhari za usalama</h2>
 
 <ul><li>Usiweke token kwenye git. Ziweke kwenye hifadhi ya siri ya client yako au kwenye environment variable.</li><li>Token huhifadhiwa upande wetu kama hashes pekee na zimewekewa kikomo cha 10 kwa kila akaunti. Futa token yoyote usiyoitumia tena.</li><li>Soma agent anachoandika kwenye fomu yako ya production kabla ya kuwasilisha. Google inakuomba ueleze jaribio lako kwa ukweli.</li></ul>
+
 
 
 </section>

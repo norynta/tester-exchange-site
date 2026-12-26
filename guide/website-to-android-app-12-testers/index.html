@@ -42,6 +42,7 @@
 <ul><li><b>WebView or Capacitor:</b> a native Android app loads your site (or a bundled copy) inside its own window. You can add native features. This is the route we recommend.</li><li><b>Trusted Web Activity (TWA):</b> Chrome shows your site full screen under your app name and you prove ownership with Digital Asset Links. Tools like PWABuilder generate one. See our TWA guide for the trade-offs.</li></ul>
 
 
+
 </section>
 
 <section id="wrap">
@@ -50,6 +51,7 @@
 
 <ol><li>Make sure your site builds to a folder of static files, or point Capacitor at your live HTTPS URL for a hosted site.</li><li>Install Node.js and Android Studio.</li><li>Choose an application ID like com.yourname.yourapp. It cannot change after upload.</li><li>Run npx cap add android, then npx cap sync android, then npx cap open android.</li><li>Create a signing key and build a signed Android App Bundle in Android Studio. Test it on a real phone.</li></ol>
 <pre class="prompt" tabindex="0">I have a website that I want to publish on Google Play as an Android app. Add Capacitor (@capacitor/core, @capacitor/cli, @capacitor/android) to my project, create capacitor.config.ts with appId com.yourname.yourapp (lowercase, permanent), appName and webDir pointing at my build output folder. Give me the exact commands to run and the Android Studio steps to build a signed Android App Bundle (.aab). Suggest two small native features I can add so the app is more than a website.</pre><p><button type="button" class="ghost" data-copy="I have a website that I want to publish on Google Play as an Android app. Add Capacitor (@capacitor/core, @capacitor/cli, @capacitor/android) to my project, create capacitor.config.ts with appId com.yourname.yourapp (lowercase, permanent), appName and webDir pointing at my build output folder. Give me the exact commands to run and the Android Studio steps to build a signed Android App Bundle (.aab). Suggest two small native features I can add so the app is more than a website." onclick="navigator.clipboard&&navigator.clipboard.writeText(this.dataset.copy);var t=this.textContent;this.textContent='Copied';setTimeout(()=>this.textContent=t,1500)">Copy</button></p>
+
 </section>
 
 <section id="closed">
@@ -58,12 +60,14 @@
 
 <ol><li>In Play Console, create the app (name, default language, app or game, free or paid) and fill in the declarations Google asks for.</li><li>Open Test and release, then Testing, then Closed testing. Create a release and upload your signed .aab file.</li><li>Under Testers, add an email list or a Google Group. If you use Tester Exchange, the group to add is testerexchange-testers@googlegroups.com and we add our testers to it.</li><li>Check Countries / regions includes the countries your testers live in.</li><li>Send the release for review. When the app status is Published, share the opt-in link; each tester must open it and accept.</li><li>Keep at least 12 testers opted in for 14 consecutive days. Aim for 15 so one dropout does not move your date.</li><li>When the Dashboard shows the Apply for production button, apply and answer the three parts of the form.</li></ol>
 <p>No friends with Android phones? Tester Exchange gives you real people on their own phones, each day they open your app is recorded, and dropouts are replaced. You can also test other developers' apps free at https://testerexchange.com/earn and each app you test brings a tester to yours.</p><p>People find an app by the words in its store page. Once your app is live, Play Console shows the search terms they used. <a href="https://norynta.com/play-listing-rewrite/?utm_source=testerexchange&amp;utm_campaign=website-to-android-app-12-testers">Check your title and descriptions against those terms and Google’s limits</a>. Your text stays on your device. The check is free, the rewrite help costs $19 once. It cannot promise a higher rank. It is made by us.</p><div class="cta pitch"><span>Recruit Android testers and follow their progress. Pay once or earn credits by testing other apps.</span><a class="btn" href="https://testerexchange.com/?lang=en&amp;testers=12#buy">Get 12 testers</a></div>
+
 </section>
 
 <section id="mistakes">
 <h2>Common mistakes</h2>
 
 <ul><li>Do not upload an app that only shows a &quot;this site is down&quot; or blank screen when offline; add a friendly offline state.</li><li>Do not change the application ID after upload.</li><li>Do not rely on a TWA if you want daily use measured per app; see the TWA guide.</li><li>Aim for 15 testers so a dropout does not move your date.</li></ul>
+
 
 
 </section>

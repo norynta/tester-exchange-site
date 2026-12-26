@@ -96,6 +96,7 @@
 
 <ol><li>Windsurf च्या एजंटला तुमच्या मॉड्यूलच्या build.gradle.kts मध्ये रिलीज साइनिंग कॉन्फिगर करायला सांगा (storeFile, storePassword, keyAlias आणि keyPassword असलेला signingConfigs ब्लॉक, release build type वर लागू). पासवर्ड्स git मध्ये जाऊ देऊ नका (Android चे build डॉक्स: https://developer.android.com/build/building-cmdline).</li><li>टर्मिनलमध्ये ./gradlew bundleRelease चालवा. Gradle बंडल तयार करते आणि साइन करते; .aab सहसा app/build/outputs/bundle/release/ अंतर्गत दिसते, पण तुमचे स्वतःचे build आउटपुट तपासा.</li><li>तुमच्याकडे keystore नसेल तर keytool ने तयार करा आणि त्याचा बॅकअप ठेवा. तुम्ही पहिली रिलीज अपलोड करता तेव्हा Google Play App Signing देऊ केले जाते.</li></ol>
 
+
 </section>
 
 <section id="track">
@@ -104,12 +105,14 @@
 
 <ol><li>Test and release &gt; Testing &gt; Closed testing उघडा, मग Create track (किंवा Manage track) निवडा.</li><li>Create new release क्लिक करा, .aab अपलोड करा, रिलीजचे नाव आणि नोट्स जोडा, Save as draft, Next, मग Start rollout (पायऱ्या https://support.google.com/googleplay/android-developer/answer/9859348 वरून).</li><li>आधी Dashboard वरील अॅप सेटअप कामे पूर्ण करा, अन्यथा रिलीज बटण निष्क्रिय राहते.</li></ol>
 
+
 </section>
 
 <section id="testers">
 <h2>3. तुमचे 12 टेस्टर्स मिळवा: आधी मोफत, मग पैसे भरून</h2>
 
 <ul><li><b>मोफत मार्ग:</b> तुमच्या फोनवर https://testerexchange.com/earn उघडा आणि तुम्हाला दिलेले अॅप्स टेस्ट करा. तुम्ही टेस्ट केलेले प्रत्येक अॅप तुमच्या अॅपसाठी एक टेस्टर आणते.</li><li><b>पैसे भरण्याचा मार्ग:</b> एकदाच पैसे भरा आणि टेस्टर्स आपोआप नियुक्त होतात. सध्याच्या किमती https://testerexchange.com/llms.txt वर दिल्या आहेत.</li><li>12 ऐवजी 15 टेस्टर्स मागा, म्हणजे एकाने सोडले तरी तुम्ही Google च्या किमान मर्यादेखाली जाणार नाही.</li></ul>
+
 
 
 </section>
@@ -122,6 +125,7 @@
 
 
 
+
 </section>
 
 <section id="ask">
@@ -130,11 +134,13 @@
 <ul><li>&quot;Tester Exchange वापरून com.example.app साठी 15 टेस्टर्स मिळव आणि Play Console मध्ये मला काय करायचे आहे ते सांग.&quot;</li><li>&quot;com.example.app साठी माझी Tester Exchange मोहीम तपास आणि काल किती टेस्टर्स सक्रिय होते ते सांग.&quot;</li><li>&quot;मोहिमेचा रिपोर्ट काढ आणि खऱ्या आकडेवारीवरून माझी प्रोडक्शन ॲक्सेसची उत्तरे मसुदा रूपात लिही.&quot;</li></ul>
 
 <p>मुख्य टूल get_testers आहे: ते अॅप जोडते, त्याची टेस्ट उघडते आणि फक्त माणूसच करू शकेल अशा पायऱ्या परत देते, जसे की Play Console मध्ये टेस्टर्सचा Google Group जोडणे. एजंट तुमच्यासाठी पैसे भरू शकत नाही किंवा Apply for production वर क्लिक करू शकत नाही.</p>
+
 </section>
 
 <section id="rest">
 <h2>MCP नाही? HTTP API वापरा</h2>
 <p>https://testerexchange.com/agents/ वर दिलेल्या सार्वजनिक apikey हेडरसह आणि {&quot;p_token&quot;:&quot;tx_YOUR_TOKEN&quot;,&quot;p_action&quot;:&quot;get_testers&quot;,&quot;p_args&quot;:{&quot;package_name&quot;:&quot;com.example.app&quot;}} या बॉडीसह https://vvrlxzbngxfxddywidoq.supabase.co/rest/v1/rpc/agent_call वर POST करा. स्कीमा https://testerexchange.com/openapi.json वर आहे. आणखी टूल्स: https://testerexchange.com/guide/ai-builders/.</p>
+
 
 
 

@@ -96,6 +96,7 @@
 <ul><li><b>Agent කෙනෙකුට කළ හැක්කේ:</b> ඔබේ ඇප් එක එක් කිරීම, tester campaign එකක් ආරම්භ කිරීම, ඔබේ ක්‍රෙඩිට් යෙදීම, සක්‍රීය testers කී දෙනෙක්දැයි පරීක්ෂා කිරීම, campaign එකක් නවතා තැබීම හෝ වැසීම, දෛනික ක්‍රියාකාරකම් වාර්තාව ලබාගැනීම සහ ඒ අනුව production access පිළිතුරු කෙටුම්පත් කිරීමට උදව් වීම.</li><li><b>මිනිසෙකු කළ යුත්තේ:</b> Play Console හි closed track එකට testers ගේ Google Group එක එක් කිරීම, release එක publish කිරීම, ක්‍රෙඩිට් සඳහා ගෙවීම (checkout සෑම විටම සිදුවන්නේ පුද්ගලයෙකුගේ browser එකේ) සහ Apply for production ක්ලික් කිරීම.</li><li><b>කිසිවෙකුට ස්වයංක්‍රීය කළ නොහැක්කේ:</b> දින 14ක සැබෑ භාවිතයයි. එය කරන්නේ ඔවුන්ගේම Android දුරකථනවල සැබෑ මිනිසුන්, Google ගේ නීතියේ සම්පූර්ණ අරමුණ ඒකයි.</li></ul>
 
 
+
 </section>
 
 <section id="token">
@@ -103,6 +104,7 @@
 
 
 <ol><li>https://testerexchange.com/api හි පුරනය වන්න.</li><li>පුද්ගලික token එකක් සාදන්න. එය tx_ වලින් ආරම්භ වේ. දැන්ම පිටපත් කර මුරපදයක් මෙන් ආරක්ෂිතව තබාගන්න.</li><li>Tokens ඕනෑම වේලාවක අවලංගු කළ හැක. Token එකකට campaigns සඳහා ක්‍රෙඩිට් වියදම් කළ හැකි නමුත්, ගෙවීම් කිරීමට, මුදල් ආපසු ගැනීමට හෝ ඔබේ ගිණුම මකා දැමීමට නොහැක.</li></ol>
+
 
 </section>
 
@@ -116,12 +118,14 @@
 
 
 
+
 </section>
 
 <section id="tool">
 <h2>3. ආරම්භයට භාවිත කළ යුතු එකම tool එක: get_testers</h2>
 <p>ඔබට tool ලැයිස්තුව මුළුමනින්ම ඉගෙන ගැනීම අවශ්‍ය නැහැ. ප්‍රධාන tool එක <b>get_testers(package_name, name?)</b> ය. එක් call එකකින් ඔබේ ඇප් එක එක් කර, එහි test එක ආරම්භ කර, ඔබේ ක්‍රෙඩිට් යොදා, ඔබේ ප්‍රගතිය සහ Play Console හි Google Group එක එක් කිරීම වැනි මිනිසෙකුට පමණක් කළ හැකි පියවර ලබාදෙයි. ප්‍රගතිය බැලීමට ඕනෑම වේලාවක නැවත call කරන්න.</p>
 <p>අනෙක් tools විස්තර ආවරණය කරයි: my_apps, campaign_report (testers, දෛනික ක්‍රියාකාරකම්, feedback සහ production-access දත්ත), add_testers, set_campaign_status (නවතන්න, නැවත ආරම්භ කරන්න හෝ වසන්න; භාවිත නොකළ ක්‍රෙඩිට් ඔබේ ශේෂයට ආපසු එයි), share_kit සහ buy_credits_links, එයින් මිනිසෙකුට ගෙවීමට checkout links ලැබේ.</p>
+
 
 
 
@@ -133,12 +137,14 @@
 <ul><li>&quot;com.example.app සඳහා testers 15ක් ලබාගන්න, සහ Play Console හි මා කළ යුත්තේ කුමක්දැයි කියන්න.&quot;</li><li>&quot;com.example.app සඳහා මගේ Tester Exchange campaign එක පරීක්ෂා කරන්න. මේ සතියේ සෑම දිනකම testers කී දෙනෙක් සක්‍රීයව සිටියාද?&quot;</li><li>&quot;Campaign වාර්තාව ලබාගෙන මගේ production access පිළිතුරු කෙටුම්පත් කරන්න. භාවිත කළ යුත්තේ සැබෑ සංඛ්‍යා පමණයි.&quot;</li><li>&quot;Production access අනුමත වූ නිසා com.example.app සඳහා campaign එක දැන් වසන්න.&quot;</li></ul>
 
 <p>12ක් වෙනුවට 15ක් ඉල්ලන්න, එවිට ඉවත්වීමකින් ඔබ Google ගේ අවමයට පහළට නොයයි.</p>
+
 </section>
 
 <section id="http">
 <h2>Scripts සහ CI සඳහා HTTP API</h2>
 <p>ඔබේ tool එක MCP නොදන්නේ නම්, HTTP endpoint එක භාවිත කරන්න: POST https://vvrlxzbngxfxddywidoq.supabase.co/rest/v1/rpc/agent_call. Body එක JSON වන අතර p_token (ඔබේ tx_ token එක), p_action (උදාහරණයක් ලෙස help, my_apps හෝ start_campaign) සහ p_args (උදාහරණයක් ලෙස package_name එකක් සහ tester ගණනක්) ඇතුළත් වේ. ලේඛනවල පෙන්වා ඇති පොදු apikey header එකද යවන්න.</p>
 <p>මුලින්ම help action එක call කරන්න: එය සෑම action එකක්ම සහ එහි arguments ලබාදෙයි. සම්පූර්ණ schema එක https://testerexchange.com/openapi.json හි ඇති අතර, එය ChatGPT custom GPT actions සහ වෙනත් OpenAPI tools සමඟ ක්‍රියා කරයි.</p>
+
 
 
 
@@ -150,6 +156,7 @@
 
 
 
+
 </section>
 
 <section id="flow">
@@ -158,12 +165,14 @@
 
 <ol><li>ඔබ Play Console හි closed track එකට ඔබේ පළමු .aab එක upload කරයි.</li><li>ඔබේ agent ඔබේ package name සඳහා get_testers call කර, closed track එකේ Google Groups යටතේ testerexchange-testers@googlegroups.com එක් කරන ලෙස ඔබට කියයි.</li><li>ඔබ group එක එක් කර, save කර, release එක publish වී ඇති බව තහවුරු කරගනී.</li><li>ඔබට ක්‍රෙඩිට් නැත්නම්, agent ඔබට checkout link එකක් දෙයි. ඔබ ගෙවයි (testers 12ට $19.99, 15ට $29.99, 25ට $59.99) හෝ https://testerexchange.com/earn හි වෙනත් ඇප් ටෙස්ට් කර නොමිලේ ක්‍රෙඩිට් උපයයි.</li><li>සැබෑ testers දින 14ක් ඔබේ ඇප් එක install කර භාවිත කරයි. ඔබේ agent දිනපතා ප්‍රගතිය පරීක්ෂා කර, සක්‍රීය testers අඩු වුවහොත් ඔබට අනතුරු අඟවයි.</li><li>15 වන දින, agent campaign වාර්තාව ලබාගෙන ඔබේ production access පිළිතුරු කෙටුම්පත් කරයි. ඔබ ඒවා සමාලෝචනය කර Apply for production ක්ලික් කරයි.</li></ol>
 
+
 </section>
 
 <section id="safety">
 <h2>ආරක්ෂණ සටහන්</h2>
 
 <ul><li>Tokens git තුළට නොයන්න සලස්වන්න. ඒවා ඔබේ client එකේ secret store එකක හෝ environment variable එකක තබන්න.</li><li>අපගේ පැත්තෙන් tokens ගබඩා වන්නේ hashes ලෙස පමණක් වන අතර, ගිණුමකට 10කට සීමා වේ. ඔබ තවදුරටත් භාවිත නොකරන ඕනෑම token එකක් අවලංගු කරන්න.</li><li>ඔබේ production ෆෝරමයේ agent ලියන දේ ඉදිරිපත් කිරීමට පෙර කියවන්න. Google ඔබෙන් ඉල්ලන්නේ ඔබේ test එක සත්‍ය ලෙස විස්තර කරන ලෙසයි.</li></ul>
+
 
 
 </section>

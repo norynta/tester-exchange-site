@@ -97,6 +97,7 @@
 <ul><li><b>Device compatibility:</b> nakikita ng testers ang &quot;your device isn't compatible&quot; at hindi makapag-install.</li><li><b>Laki ng download:</b> nakakawalang-gana sa testers ang malaking unang download gamit ang mobile data.</li><li><b>Haba ng session:</b> walang maglalaro ng 20-minutong level araw-araw sa loob ng dalawang linggo.</li><li><b>Kulang na content:</b> ang vertical slice na may isang level ay mauubusan ng gagawin pagdating ng ikatlong araw.</li></ul>
 
 
+
 </section>
 
 <section id="build">
@@ -105,6 +106,7 @@
 <ul><li><b>Unity:</b> mag-build ng Android App Bundle (.aab), gumamit ng IL2CPP na naka-enable ang ARM64 (kinakailangan ng Google Play ang 64-bit support), at magtakda ng minimum API level na hindi nag-e-exclude ng mas maraming phone kaysa sa kailangan. Kung malaki ang build mo, gamitin ang Play Asset Delivery sa halip na isang napakalaking download.</li><li><b>Unreal Engine:</b> i-package para sa Android bilang App Bundle na may arm64, tingnan ang target at minimum SDK levels sa Project Settings, at panatilihing maliit ang unang download sa paglipat ng optional content sa asset packs.</li><li><b>Godot:</b> gamitin ang Android export template na naka-enable ang Gradle build at mag-export bilang AAB. Tiyaking kasama ang arm64-v8a, at subukan ang renderer sa low-end na phone, dahil mas gumagana ang Compatibility renderer sa ilang device kaysa sa Forward+ o Mobile.</li><li><b>Lahat ng engine:</b> targetin ang API level na kasalukuyang hinihingi ng Google Play para sa mga bagong app, at mag-sign gamit ang Play App Signing.</li></ul>
 
 <p>Pagkatapos mag-upload, buksan ang Device catalog sa Play Console para makita kung ilang device ang suportado ng build mo. Kung malaking bahagi ang naka-exclude, ayusin ito bago dumating ang testers.</p>
+
 </section>
 
 <section id="setup">
@@ -113,6 +115,7 @@
 
 <ol><li>Gumawa o buksan ang closed track: Test and release, tapos Testing, tapos Closed testing.</li><li>Idagdag ang mga bansang tinitirhan ng testers mo.</li><li>Magdagdag ng testers gamit ang email list o Google Group. Kung Tester Exchange ang gamit, idagdag ang testerexchange-testers@googlegroups.com.</li><li>I-upload ang .aab, ipadala ang release para sa review at hintaying lumabas na Published.</li><li>Ibahagi ang opt-in link. Sa unang beses, maaaring abutin ng ilang oras bago ito gumana.</li></ol>
 <p>Kung may mag-report ng &quot;app not available&quot;, tingnan ang gabay para sa pag-aayos nito. Sakop nito ang maling accounts, bansa at hindi pa published na tracks.</p>
+
 </section>
 
 <section id="players">
@@ -121,12 +124,14 @@
 <ul><li><b>Day 1 hanggang 3:</b> tapusin ang tutorial at ang unang level. I-report ang anumang nakakalito.</li><li><b>Day 4 hanggang 7:</b> maglaro ng isang maikling session kada araw; subukan ang settings, tunog, controls at pag-pause.</li><li><b>Day 8 hanggang 11:</b> subukan ang bagong build na may mga ayos; ulitin ang isang level para makita kung gumanda ang pakiramdam.</li><li><b>Day 12 hanggang 14:</b> laruin ang pinakamahirap na content na available at i-report ang crashes, lag o mabilis na pagkaubos ng baterya.</li></ul>
 
 <p>Kung may daily rewards ang game mo, maikling daily challenge o mabilis na mode, ituro ito sa testers. Natural itong bumabagay sa pang-araw-araw na ritmo.</p>
+
 </section>
 
 <section id="engage">
 <h2>Ipakita ang engagement</h2>
 
 <ul><li>Mag-ship ng kahit isang update habang tumatakbo ang test, mas maganda kung dalawa. Ang pag-ayos ng na-report na crash ang pinakamagandang kuwento para sa production form.</li><li>Gamitin ang Android vitals at ang pre-launch report sa Play Console para makita ang crashes at ANRs sa totoong devices.</li><li>Mangolekta ng written feedback sa simpleng form: modelo ng device, ano ang ginawa nila, ano ang nangyari.</li><li>Magtago ng log ng araw-araw na aktibong testers, sessions, bugs na natagpuan at builds na na-ship.</li></ul>
+
 
 
 </section>
@@ -138,11 +143,13 @@
 
 
 
+
 </section>
 
 <section id="testers">
 <h2>Pagkuha ng sapat na players</h2>
 <p>Humingi ng 15 testers sa halip na 12, dahil mabilis na umaalis ang ilang players sa games. Nagpapadala ang Tester Exchange ng totoong tao na naglalaro sa sarili nilang Android phones at ipinapakita ang araw-araw na paggamit ng bawat tester: $19.99 para sa 12, $29.99 para sa 15 o $59.99 para sa 25, isang beses lang bayaran. Puwede ka ring kumita ng testers nang libre sa pag-test ng apps at games ng ibang developers sa https://testerexchange.com/earn.</p>
+
 
 
 

@@ -96,6 +96,7 @@
 
 <ol><li>Požiadaj agenta Gemini CLIu, aby nastavil podpisovanie vydania v build.gradle.kts tvojho modulu (blok signingConfigs so storeFile, storePassword, keyAlias a keyPassword, nastavený pre typ zostavenia release). Heslá nedávaj do gitu (dokumentácia zostavovania Androidu: https://developer.android.com/build/building-cmdline).</li><li>Spusti ./gradlew bundleRelease v termináli. Gradle zostaví a podpíše balík; súbor .aab sa zvyčajne objaví v app/build/outputs/bundle/release/, no skontroluj výstup vlastného zostavenia.</li><li>Ak keystore nemáš, vytvor ho pomocou keytool a zálohuj ho. Google Play App Signing sa ponúka pri nahraní prvého vydania.</li></ol>
 
+
 </section>
 
 <section id="track">
@@ -104,12 +105,14 @@
 
 <ol><li>Otvor Test and release &gt; Testing &gt; Closed testing a potom Create track (alebo Manage track).</li><li>Klikni na Create new release, nahraj .aab, pridaj názov a poznámky k vydaniu, Save as draft, Next a potom Start rollout (kroky z https://support.google.com/googleplay/android-developer/answer/9859348).</li><li>Najprv dokonči úlohy nastavenia aplikácie na Dashboard, inak zostane tlačidlo vydania neaktívne.</li></ol>
 
+
 </section>
 
 <section id="testers">
 <h2>3. Získaj 12 testerov: najprv zadarmo, potom platene</h2>
 
 <ul><li><b>Bezplatná cesta:</b> otvor https://testerexchange.com/earn vo svojom telefóne a testuj pridelené aplikácie. Každá aplikácia, ktorú otestuješ, privedie testera do tvojej.</li><li><b>Platená cesta:</b> zaplať raz a testeri sa pridelia automaticky. Aktuálne ceny sú uvedené na https://testerexchange.com/llms.txt.</li><li>Pýtaj 15 testerov namiesto 12, aby ťa jeden odídenec nepripravil o minimum, ktoré Google vyžaduje.</li></ul>
+
 
 
 </section>
@@ -122,6 +125,7 @@
 
 
 
+
 </section>
 
 <section id="ask">
@@ -130,11 +134,13 @@
 <ul><li>„Použi Tester Exchange na získanie 15 testerov pre com.example.app a povedz mi, čo musím urobiť v Play Console.“</li><li>„Skontroluj moju kampaň v Tester Exchange pre com.example.app a povedz mi, koľko testerov bolo včera aktívnych.“</li><li>„Stiahni správu kampane a priprav moje odpovede k žiadosti o prístup do produkcie zo skutočných čísel.“</li></ul>
 
 <p>Hlavný nástroj je get_testers: pridá aplikáciu, otvorí jej test a vráti kroky, ktoré zvládne len človek, napríklad pridanie Google skupiny testerov v Play Console. Agent nemôže zaplatiť ani kliknúť na Apply for production za teba.</p>
+
 </section>
 
 <section id="rest">
 <h2>Bez MCP? Použi HTTP API</h2>
 <p>Pošli POST na https://vvrlxzbngxfxddywidoq.supabase.co/rest/v1/rpc/agent_call s verejnou hlavičkou apikey uvedenou na https://testerexchange.com/agents/ a telom {&quot;p_token&quot;:&quot;tx_YOUR_TOKEN&quot;,&quot;p_action&quot;:&quot;get_testers&quot;,&quot;p_args&quot;:{&quot;package_name&quot;:&quot;com.example.app&quot;}}. Schéma je na https://testerexchange.com/openapi.json. Ďalšie nástroje: https://testerexchange.com/guide/ai-builders/.</p>
+
 
 
 

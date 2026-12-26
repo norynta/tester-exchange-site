@@ -96,6 +96,7 @@
 
 <ol><li>Claude Code'ın ajanından modülünüzün build.gradle.kts dosyasında sürüm imzalamayı yapılandırmasını isteyin (storeFile, storePassword, keyAlias ve keyPassword içeren bir signingConfigs bloğu, release derleme türüne uygulanır). Parolaları git dışında tutun (Android derleme belgeleri: https://developer.android.com/build/building-cmdline ).</li><li>Terminalde ./gradlew bundleRelease komutunu çalıştırın. Gradle paketi derler ve imzalar; .aab dosyası normalde app/build/outputs/bundle/release/ altında görünür, ancak kendi derleme çıktınızı kontrol edin.</li><li>Anahtar deponuz yoksa keytool ile bir tane oluşturun ve yedekleyin. Google Play Uygulama İmzalama, ilk sürümünüzü yüklerken sunulur.</li></ol>
 
+
 </section>
 
 <section id="track">
@@ -104,12 +105,14 @@
 
 <ol><li>Test ve yayın &gt; Test &gt; Kapalı test bölümünü açın, ardından Kanal oluştur'u (veya Kanalı yönet'i) seçin.</li><li>Yeni sürüm oluştur'a tıklayın, .aab dosyasını yükleyin, sürüm adı ve notları ekleyin, Taslak olarak kaydet, İleri ve ardından Kullanıma sunmayı başlat'a basın (adımlar https://support.google.com/googleplay/android-developer/answer/9859348 adresinden).</li><li>Önce Kontrol paneli'ndeki uygulama kurulum görevlerini tamamlayın; aksi halde sürüm düğmesi devre dışı kalır.</li></ol>
 
+
 </section>
 
 <section id="testers">
 <h2>3. 12 test kullanıcınızı edinin: önce ücretsiz, sonra ücretli</h2>
 
 <ul><li><b>Ücretsiz yol:</b> telefonunuzda https://testerexchange.com/earn adresini açın ve size verilen uygulamaları test edin. Test ettiğiniz her uygulama sizinkine bir test kullanıcısı kazandırır.</li><li><b>Ücretli yol:</b> bir kez ödeyin, test kullanıcıları otomatik atanır. Güncel fiyatlar https://testerexchange.com/llms.txt adresinde listelenir.</li><li>12 yerine 15 test kullanıcısı isteyin; böylece biri ayrılırsa Google'ın asgari sayısının altında kalmazsınız.</li></ul>
+
 
 
 </section>
@@ -122,6 +125,7 @@
 
 
 
+
 </section>
 
 <section id="ask">
@@ -130,11 +134,13 @@
 <ul><li>“Tester Exchange'i kullanarak com.example.app için 15 test kullanıcısı al ve Play Console'da ne yapmam gerektiğini söyle.”</li><li>“com.example.app için Tester Exchange kampanyamı kontrol et ve dün kaç test kullanıcısının aktif olduğunu söyle.”</li><li>“Kampanya raporunu çek ve gerçek rakamlara dayanarak üretim erişimi yanıtlarımın taslağını yaz.”</li></ul>
 
 <p>Ana araç get_testers'tır: uygulamayı ekler, testini açar ve yalnızca bir insanın yapabileceği adımları döndürür, örneğin test kullanıcılarının Google Grubunu Play Console'a eklemek gibi. Ajan sizin yerinize ödeme yapamaz ya da Üretim için başvur'a tıklayamaz.</p>
+
 </section>
 
 <section id="rest">
 <h2>MCP yok mu? HTTP API'yi kullanın</h2>
 <p>https://vvrlxzbngxfxddywidoq.supabase.co/rest/v1/rpc/agent_call adresine, https://testerexchange.com/agents/ sayfasında listelenen herkese açık apikey başlığıyla ve {&quot;p_token&quot;:&quot;tx_YOUR_TOKEN&quot;,&quot;p_action&quot;:&quot;get_testers&quot;,&quot;p_args&quot;:{&quot;package_name&quot;:&quot;com.example.app&quot;}} gövdesiyle POST gönderin. Şema https://testerexchange.com/openapi.json adresindedir. Daha fazla araç: https://testerexchange.com/guide/ai-builders/ .</p>
+
 
 
 

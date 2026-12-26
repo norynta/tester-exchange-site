@@ -96,6 +96,7 @@
 
 <ol><li>Ask Cursor's agent to configure release signing in your module's build.gradle.kts (a signingConfigs block with storeFile, storePassword, keyAlias and keyPassword, set on the release build type). Keep passwords out of git (Android's build docs: https://developer.android.com/build/building-cmdline).</li><li>Run ./gradlew bundleRelease in the terminal. Gradle builds and signs the bundle; the .aab normally appears under app/build/outputs/bundle/release/, but check your own build output.</li><li>Create a keystore with keytool if you don't have one, and back it up. Google Play App Signing is offered when you upload your first release.</li></ol>
 <p>Before you upload the bundle: AI tools sometimes leave secret keys inside the app, where anyone can read them. <a href="https://norynta.com/app-key-check/?utm_source=testerexchange&amp;utm_campaign=get-12-testers-cursor">Check your AAB or APK for leaked keys</a>. The file stays on your device. The check is free, the full report costs $29. It is made by us.</p>
+
 </section>
 
 <section id="track">
@@ -104,6 +105,7 @@
 
 <ol><li>Open Test and release &gt; Testing &gt; Closed testing, then Create track (or Manage track).</li><li>Click Create new release, upload the .aab, add a release name and notes, Save as draft, Next, then Start rollout (steps from https://support.google.com/googleplay/android-developer/answer/9859348).</li><li>Complete the app setup tasks on the Dashboard first, or the release button stays disabled.</li></ol>
 <p>From April 2027 Google Play asks for 3 foldable screenshots with every new app and update. <a href="https://norynta.com/foldable-screenshots/?utm_source=testerexchange&amp;utm_campaign=get-12-testers-cursor">Check yours, or see how to take them without a foldable phone</a>. Your pictures stay on your device. The check is free, the workflow that takes the pictures costs $19. It is made by us.</p>
+
 </section>
 
 <section id="testers">
@@ -112,6 +114,7 @@
 <ul><li><b>Free route:</b> open https://testerexchange.com/earn on your phone and test the apps you are given. Each app you test brings a tester to yours.</li><li><b>Paid route:</b> pay once and testers are assigned automatically. Current prices are listed at https://testerexchange.com/llms.txt.</li><li>Ask for 15 testers rather than 12 so one dropout can't leave you under Google's minimum.</li></ul>
 
 <div class="cta pitch"><span>Recruit Android testers and follow their progress. Pay once or earn credits by testing other apps.</span><a class="btn" href="https://testerexchange.com/?lang=en&amp;testers=12#buy">Get 12 testers</a></div>
+
 </section>
 
 <section id="mcp">
@@ -119,6 +122,7 @@
 <p>First create an API key at https://testerexchange.com/api. Then put this in .cursor/mcp.json in your project, or in ~/.cursor/mcp.json to use it everywhere (file locations from Cursor's MCP docs, https://cursor.com/docs/context/mcp). Set TESTER_EXCHANGE_KEY in your shell environment first, so the key is not committed:</p>
 <p>{&quot;mcpServers&quot;:{&quot;tester-exchange&quot;:{&quot;url&quot;:&quot;https://vvrlxzbngxfxddywidoq.supabase.co/functions/v1/mcp&quot;,&quot;headers&quot;:{&quot;Authorization&quot;:&quot;Bearer ${env:TESTER_EXCHANGE_KEY}&quot;}}}}</p>
 <p>Cursor resolves ${env:NAME} in the url and headers fields. If a server fails to load, open the Output panel and choose MCP Logs. The server is plain MCP over Streamable HTTP without OAuth; the public tools (about, pricing, platform_stats) work without a key.</p>
+
 
 
 
@@ -130,11 +134,13 @@
 <ul><li>&quot;Use Tester Exchange to get 15 testers for com.example.app and tell me what I must do in Play Console.&quot;</li><li>&quot;Check my Tester Exchange campaign for com.example.app and tell me how many testers were active yesterday.&quot;</li><li>&quot;Pull the campaign report and draft my production access answers from the real numbers.&quot;</li></ul>
 
 <p>The main tool is get_testers: it adds the app, opens its test and returns the steps only a human can do, such as adding the testers' Google Group in Play Console. The agent cannot pay or click Apply for production for you.</p>
+
 </section>
 
 <section id="rest">
 <h2>No MCP? Use the HTTP API</h2>
 <p>POST https://vvrlxzbngxfxddywidoq.supabase.co/rest/v1/rpc/agent_call with the public apikey header listed at https://testerexchange.com/agents/ and the body {&quot;p_token&quot;:&quot;tx_YOUR_TOKEN&quot;,&quot;p_action&quot;:&quot;get_testers&quot;,&quot;p_args&quot;:{&quot;package_name&quot;:&quot;com.example.app&quot;}}. The schema is at https://testerexchange.com/openapi.json. More tools: https://testerexchange.com/guide/ai-builders/.</p>
+
 
 
 

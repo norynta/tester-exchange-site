@@ -97,6 +97,7 @@
 <ul><li><b>Keserasian peranti:</b> penguji nampak &quot;your device isn't compatible&quot; dan tidak dapat memasang.</li><li><b>Saiz muat turun:</b> muat turun pertama yang besar menggunakan data mudah alih membuatkan penguji berundur.</li><li><b>Tempoh sesi:</b> orang tidak akan bermain tahap 20 minit setiap hari selama dua minggu.</li><li><b>Kekurangan kandungan:</b> vertical slice dengan satu tahap kehabisan perkara untuk dibuat menjelang hari ketiga.</li></ul>
 
 
+
 </section>
 
 <section id="build">
@@ -105,6 +106,7 @@
 <ul><li><b>Unity:</b> bina Android App Bundle (.aab), gunakan IL2CPP dengan ARM64 didayakan (Google Play mewajibkan sokongan 64-bit), dan tetapkan tahap API minimum yang tidak mengecualikan lebih banyak telefon daripada yang perlu. Jika binaan anda besar, gunakan Play Asset Delivery dan bukannya satu muat turun yang sangat besar.</li><li><b>Unreal Engine:</b> bungkus untuk Android sebagai App Bundle dengan arm64, semak tahap SDK sasaran dan minimum dalam Project Settings, dan kekalkan muat turun pertama kecil dengan memindahkan kandungan pilihan ke dalam asset pack.</li><li><b>Godot:</b> gunakan templat eksport Android dengan binaan Gradle didayakan dan eksport sebagai AAB. Pastikan arm64-v8a disertakan, dan uji penyaji (renderer) pada telefon kelas rendah, kerana sesetengah peranti mengendalikan penyaji Compatibility dengan lebih baik daripada Forward+ atau Mobile.</li><li><b>Semua enjin:</b> sasarkan tahap API yang kini diwajibkan Google Play untuk aplikasi baharu, dan tandatangan dengan Play App Signing.</li></ul>
 
 <p>Selepas memuat naik, buka Device catalog dalam Play Console untuk melihat berapa banyak peranti yang disokong binaan anda. Jika sebahagian besar dikecualikan, betulkannya sebelum penguji tiba.</p>
+
 </section>
 
 <section id="setup">
@@ -113,6 +115,7 @@
 
 <ol><li>Cipta atau buka trek tertutup: Test and release, kemudian Testing, kemudian Closed testing.</li><li>Tambah negara tempat penguji anda tinggal.</li><li>Tambah penguji dengan senarai e-mel atau Google Group. Dengan Tester Exchange, tambah testerexchange-testers@googlegroups.com.</li><li>Muat naik .aab, hantar keluaran untuk semakan dan tunggu sehingga statusnya Published.</li><li>Kongsikan pautan opt-in. Buat kali pertama, ia boleh mengambil masa beberapa jam untuk mula berfungsi.</li></ol>
 <p>Jika penguji melaporkan &quot;app not available&quot;, lihat panduan untuk membetulkannya. Ia merangkumi akaun yang salah, negara dan trek yang belum diterbitkan.</p>
+
 </section>
 
 <section id="players">
@@ -121,12 +124,14 @@
 <ul><li><b>Hari 1 hingga 3:</b> habiskan tutorial dan tahap pertama. Laporkan apa-apa yang mengelirukan.</li><li><b>Hari 4 hingga 7:</b> main satu sesi pendek sehari; cuba tetapan, bunyi, kawalan dan jeda.</li><li><b>Hari 8 hingga 11:</b> cuba binaan baharu dengan pembetulan; main semula satu tahap untuk melihat sama ada rasanya lebih baik.</li><li><b>Hari 12 hingga 14:</b> main kandungan paling sukar yang ada dan laporkan ranap, lag atau bateri cepat habis.</li></ul>
 
 <p>Jika permainan anda ada ganjaran harian, cabaran harian yang pendek atau mod pantas, tunjukkannya kepada penguji. Ia sesuai secara semula jadi dengan rentak harian.</p>
+
 </section>
 
 <section id="engage">
 <h2>Tunjukkan penglibatan</h2>
 
 <ul><li>Keluarkan sekurang-kurangnya satu kemas kini semasa ujian, sebaik-baiknya dua. Membetulkan ranap yang dilaporkan ialah cerita terbaik untuk borang pengeluaran.</li><li>Gunakan Android vitals dan pre-launch report dalam Play Console untuk mencari ranap dan ANR pada peranti sebenar.</li><li>Kumpulkan maklum balas bertulis dalam borang ringkas: model peranti, apa yang mereka lakukan, apa yang berlaku.</li><li>Simpan log penguji aktif harian, sesi, pepijat yang ditemui dan binaan yang dikeluarkan.</li></ul>
+
 
 
 </section>
@@ -138,11 +143,13 @@
 
 
 
+
 </section>
 
 <section id="testers">
 <h2>Mendapatkan pemain yang cukup</h2>
 <p>Minta 15 penguji dan bukan 12, kerana sesetengah pemain berhenti dengan cepat dalam permainan. Tester Exchange menghantar orang sebenar yang bermain pada telefon Android mereka sendiri dan menunjukkan penggunaan harian bagi setiap penguji: $19.99 untuk 12, $29.99 untuk 15 atau $59.99 untuk 25, dibayar sekali. Anda juga boleh memperoleh penguji secara percuma dengan menguji aplikasi dan permainan pembangun lain di https://testerexchange.com/earn.</p>
+
 
 
 

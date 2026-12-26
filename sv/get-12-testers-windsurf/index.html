@@ -96,6 +96,7 @@
 
 <ol><li>Be Windsurfs agent konfigurera release-signering i modulens build.gradle.kts (ett signingConfigs-block med storeFile, storePassword, keyAlias och keyPassword, kopplat till build-typen release). Håll lösenord utanför git (Androids byggdokumentation: https://developer.android.com/build/building-cmdline ).</li><li>Kör ./gradlew bundleRelease i terminalen. Gradle bygger och signerar paketet; .aab-filen hamnar normalt under app/build/outputs/bundle/release/, men kontrollera din egen build-utdata.</li><li>Skapa ett nyckellager med keytool om du inte har något, och ta en säkerhetskopia. Google Play App Signing erbjuds när du laddar upp din första release.</li></ol>
 
+
 </section>
 
 <section id="track">
@@ -104,12 +105,14 @@
 
 <ol><li>Öppna Test och release &gt; Testning &gt; Sluten testning och välj sedan Skapa spår (eller Hantera spår).</li><li>Klicka på Skapa ny release, ladda upp .aab, lägg till ett releasenamn och anteckningar, Spara som utkast, Nästa och sedan Starta utrullning (steg från https://support.google.com/googleplay/android-developer/answer/9859348 ).</li><li>Slutför appens inställningsuppgifter på Översikten först, annars förblir release-knappen inaktiverad.</li></ol>
 
+
 </section>
 
 <section id="testers">
 <h2>3. Skaffa dina 12 testare: gratis först, betalt som andra val</h2>
 
 <ul><li><b>Gratis väg:</b> öppna https://testerexchange.com/earn på telefonen och testa de appar du tilldelas. Varje app du testar ger din app en testare.</li><li><b>Betald väg:</b> betala en gång så tilldelas testare automatiskt. Aktuella priser finns på https://testerexchange.com/llms.txt .</li><li>Be om 15 testare i stället för 12 så att ett avhopp inte lämnar dig under Googles minimum.</li></ul>
+
 
 
 </section>
@@ -122,6 +125,7 @@
 
 
 
+
 </section>
 
 <section id="ask">
@@ -130,11 +134,13 @@
 <ul><li>”Använd Tester Exchange för att skaffa 15 testare till com.example.app och tala om vad jag måste göra i Play Console.”</li><li>”Kontrollera min Tester Exchange-kampanj för com.example.app och tala om hur många testare som var aktiva igår.”</li><li>”Hämta kampanjrapporten och skriv ett utkast till mina svar för produktionsåtkomst utifrån de verkliga siffrorna.”</li></ul>
 
 <p>Huvudverktyget är get_testers: det lägger till appen, öppnar dess test och returnerar de steg som bara en människa kan göra, till exempel att lägga till testarnas Google-grupp i Play Console. Agenten kan inte betala eller klicka på Ansök om produktion åt dig.</p>
+
 </section>
 
 <section id="rest">
 <h2>Inget MCP? Använd HTTP-API:et</h2>
 <p>Skicka POST till https://vvrlxzbngxfxddywidoq.supabase.co/rest/v1/rpc/agent_call med den publika apikey-headern som listas på https://testerexchange.com/agents/ och bodyn {&quot;p_token&quot;:&quot;tx_YOUR_TOKEN&quot;,&quot;p_action&quot;:&quot;get_testers&quot;,&quot;p_args&quot;:{&quot;package_name&quot;:&quot;com.example.app&quot;}} . Schemat finns på https://testerexchange.com/openapi.json . Fler verktyg: https://testerexchange.com/guide/ai-builders/ .</p>
+
 
 
 

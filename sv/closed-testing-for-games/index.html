@@ -97,6 +97,7 @@
 <ul><li><b>Enhetskompatibilitet:</b> testare ser ”din enhet är inte kompatibel” och kan inte installera.</li><li><b>Nedladdningsstorlek:</b> en stor första nedladdning på mobildata skrämmer bort testare.</li><li><b>Speltid per session:</b> ingen spelar en bana på 20 minuter varje dag i två veckor.</li><li><b>Innehållsluckor:</b> en vertikal skiva med en enda bana har inget kvar att göra vid dag tre.</li></ul>
 
 
+
 </section>
 
 <section id="build">
@@ -105,6 +106,7 @@
 <ul><li><b>Unity:</b> bygg ett Android App Bundle (.aab), använd IL2CPP med ARM64 aktiverat (Google Play kräver stöd för 64 bitar) och sätt en lägsta API-nivå som inte utesluter fler telefoner än nödvändigt. Om bygget är stort, använd Play Asset Delivery i stället för en enda enorm nedladdning.</li><li><b>Unreal Engine:</b> paketera för Android som App Bundle med arm64, kontrollera mål- och lägsta SDK-nivå i Project Settings och håll den första nedladdningen liten genom att flytta valfritt innehåll till tillgångspaket.</li><li><b>Godot:</b> använd Android-exportmallen med Gradle-bygge aktiverat och exportera som AAB. Se till att arm64-v8a ingår och testa renderaren på en enklare telefon, eftersom vissa enheter hanterar Compatibility-renderaren bättre än Forward+ eller Mobile.</li><li><b>Alla motorer:</b> sikta på den API-nivå som Google Play just nu kräver för nya appar och signera med Play App Signing.</li></ul>
 
 <p>Efter uppladdningen öppnar du Enhetskatalogen (Device catalog) i Play Console för att se hur många enheter ditt bygge stöder. Om en stor andel är utesluten, åtgärda det innan testarna kommer.</p>
+
 </section>
 
 <section id="setup">
@@ -113,6 +115,7 @@
 
 <ol><li>Skapa eller öppna det slutna spåret: Testa och släpp, sedan Testning, sedan Sluten testning.</li><li>Lägg till länderna där dina testare bor.</li><li>Lägg till testare med en e-postlista eller en Google Group. Med Tester Exchange lägger du till testerexchange-testers@googlegroups.com.</li><li>Ladda upp .aab-filen, skicka utgåvan för granskning och vänta tills den visar Publicerad.</li><li>Dela anmälningslänken. Första gången kan det ta flera timmar innan den fungerar.</li></ol>
 <p>Om testare rapporterar ”appen är inte tillgänglig”, se guiden om hur du åtgärdar det. Den täcker fel konton, länder och opublicerade spår.</p>
+
 </section>
 
 <section id="players">
@@ -121,12 +124,14 @@
 <ul><li><b>Dag 1 till 3:</b> klara handledningen och första banan. Rapportera allt som är förvirrande.</li><li><b>Dag 4 till 7:</b> spela en kort session om dagen; prova inställningar, ljud, kontroller och paus.</li><li><b>Dag 8 till 11:</b> prova ett nytt bygge med korrigeringar; spela om en bana och se om den känns bättre.</li><li><b>Dag 12 till 14:</b> spela det svåraste innehållet som finns och rapportera krascher, lagg eller batteriåtgång.</li></ul>
 
 <p>Om ditt spel har dagliga belöningar, en kort daglig utmaning eller ett snabbläge, peka testarna dit. Det passar den dagliga rytmen naturligt.</p>
+
 </section>
 
 <section id="engage">
 <h2>Visa engagemang</h2>
 
 <ul><li>Släpp minst en uppdatering under testet, helst två. Att åtgärda en rapporterad krasch är den bästa historien för produktionsformuläret.</li><li>Använd Android vitals och förhandsrapporten (pre-launch report) i Play Console för att hitta krascher och ANR på riktiga enheter.</li><li>Samla skriftlig feedback i ett enkelt formulär: enhetsmodell, vad de gjorde, vad som hände.</li><li>För logg över dagligen aktiva testare, sessioner, hittade buggar och släppta byggen.</li></ul>
+
 
 
 </section>
@@ -138,11 +143,13 @@
 
 
 
+
 </section>
 
 <section id="testers">
 <h2>Få tillräckligt många spelare</h2>
 <p>Be om 15 testare i stället för 12, eftersom vissa spelare hoppar av snabbt. Tester Exchange skickar riktiga människor som spelar på sina egna Android-telefoner och visar daglig användning för varje testare: 19,99 USD för 12, 29,99 USD för 15 eller 59,99 USD för 25, betalt en gång. Du kan också tjäna testare gratis genom att testa andra utvecklares appar och spel på https://testerexchange.com/earn.</p>
+
 
 
 

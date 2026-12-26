@@ -96,6 +96,7 @@
 
 <ol><li>Cere agentului din Claude Code să configureze semnarea release în build.gradle.kts al modulului tău (un bloc signingConfigs cu storeFile, storePassword, keyAlias și keyPassword, aplicat tipului de build release). Ține parolele în afara git (documentația Android despre build: https://developer.android.com/build/building-cmdline ).</li><li>Rulează ./gradlew bundleRelease în terminal. Gradle construiește și semnează bundle-ul; de obicei fișierul .aab apare în app/build/outputs/bundle/release/, dar verifică rezultatul build-ului tău.</li><li>Dacă nu ai un keystore, creează unul cu keytool și fă-i o copie de rezervă. Google Play App Signing ți se oferă la încărcarea primei versiuni.</li></ol>
 
+
 </section>
 
 <section id="track">
@@ -104,12 +105,14 @@
 
 <ol><li>Deschide Test și lansare &gt; Testare &gt; Testare închisă, apoi Creează un canal (sau Gestionează canalul).</li><li>Apasă Creează o versiune nouă, încarcă .aab-ul, adaugă numele și notele versiunii, Salvează ca ciornă, Înainte, apoi Începe lansarea (pași din https://support.google.com/googleplay/android-developer/answer/9859348 ).</li><li>Finalizează mai întâi sarcinile de configurare a aplicației din Tabloul de bord, altfel butonul versiunii rămâne dezactivat.</li></ol>
 
+
 </section>
 
 <section id="testers">
 <h2>3. Obține cei 12 testeri: întâi gratuit, apoi contra cost</h2>
 
 <ul><li><b>Varianta gratuită:</b> deschide https://testerexchange.com/earn pe telefon și testează aplicațiile primite. Fiecare aplicație testată aduce un tester aplicației tale.</li><li><b>Varianta plătită:</b> plătești o singură dată, iar testerii sunt alocați automat. Prețurile actuale sunt listate la https://testerexchange.com/llms.txt .</li><li>Cere 15 testeri în loc de 12, ca un abandon să nu te lase sub minimul Google.</li></ul>
+
 
 
 </section>
@@ -122,6 +125,7 @@
 
 
 
+
 </section>
 
 <section id="ask">
@@ -130,11 +134,13 @@
 <ul><li>„Folosește Tester Exchange ca să obții 15 testeri pentru com.example.app și spune-mi ce trebuie să fac în Play Console.”</li><li>„Verifică campania mea Tester Exchange pentru com.example.app și spune-mi câți testeri au fost activi ieri.”</li><li>„Ia raportul campaniei și redactează răspunsurile mele pentru accesul la producție pe baza cifrelor reale.”</li></ul>
 
 <p>Instrumentul principal este get_testers: adaugă aplicația, deschide testul ei și returnează pașii pe care îi poate face doar un om, cum ar fi adăugarea grupului Google al testerilor în Play Console. Agentul nu poate plăti și nici nu poate apăsa Solicită acces la producție în locul tău.</p>
+
 </section>
 
 <section id="rest">
 <h2>Fără MCP? Folosește API-ul HTTP</h2>
 <p>Trimite POST la https://vvrlxzbngxfxddywidoq.supabase.co/rest/v1/rpc/agent_call cu antetul apikey public listat la https://testerexchange.com/agents/ și corpul {&quot;p_token&quot;:&quot;tx_YOUR_TOKEN&quot;,&quot;p_action&quot;:&quot;get_testers&quot;,&quot;p_args&quot;:{&quot;package_name&quot;:&quot;com.example.app&quot;}} . Schema este la https://testerexchange.com/openapi.json . Mai multe instrumente: https://testerexchange.com/guide/ai-builders/ .</p>
+
 
 
 

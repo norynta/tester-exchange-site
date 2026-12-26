@@ -96,6 +96,7 @@
 <ul><li><b>Um agente pode:</b> adicionar seu app, abrir uma campanha de testadores, aplicar seus créditos, verificar quantos testadores estão ativos, pausar ou encerrar uma campanha, buscar o relatório de atividade diária e ajudar a redigir as respostas do pedido de acesso à produção a partir dele.</li><li><b>Uma pessoa precisa:</b> adicionar o Google Group dos testadores à faixa fechada no Play Console, publicar a versão, pagar pelos créditos (o checkout sempre acontece no navegador de uma pessoa) e clicar em Solicitar acesso à produção.</li><li><b>Ninguém pode automatizar:</b> os 14 dias de uso real. Isso é feito por pessoas reais nos próprios celulares Android, que é justamente o objetivo da regra do Google.</li></ul>
 
 
+
 </section>
 
 <section id="token">
@@ -103,6 +104,7 @@
 
 
 <ol><li>Entre em https://testerexchange.com/api.</li><li>Crie um token pessoal. Ele começa com tx_. Copie agora e guarde como uma senha.</li><li>Os tokens podem ser revogados a qualquer momento. Um token pode gastar créditos em campanhas, mas não pode pagar, sacar dinheiro nem excluir sua conta.</li></ol>
+
 
 </section>
 
@@ -116,12 +118,14 @@
 
 
 
+
 </section>
 
 <section id="tool">
 <h2>3. A ferramenta para começar: get_testers</h2>
 <p>Você não precisa aprender a lista inteira de ferramentas. A principal é <b>get_testers(package_name, name?)</b>. Uma chamada adiciona seu app, abre o teste, aplica seus créditos e devolve seu progresso mais as etapas que só uma pessoa pode fazer, como adicionar o Google Group no Play Console. Chame de novo quando quiser ver o progresso.</p>
 <p>Outras ferramentas cobrem os detalhes: my_apps, campaign_report (testadores, atividade diária, feedback e dados de acesso à produção), add_testers, set_campaign_status (pausar, retomar ou encerrar; créditos não usados voltam ao seu saldo), share_kit e buy_credits_links, que devolve links de checkout para uma pessoa pagar.</p>
+
 
 
 
@@ -133,12 +137,14 @@
 <ul><li>&quot;Consiga 15 testadores para com.example.app e me diga o que preciso fazer no Play Console.&quot;</li><li>&quot;Verifique minha campanha do Tester Exchange para com.example.app. Quantos testadores ficaram ativos a cada dia nesta semana?&quot;</li><li>&quot;Puxe o relatório da campanha e redija minhas respostas para o acesso à produção. Use apenas os números reais.&quot;</li><li>&quot;Encerre a campanha de com.example.app agora que o acesso à produção foi aprovado.&quot;</li></ul>
 
 <p>Peça 15 testadores em vez de 12, para que uma desistência não deixe você abaixo do mínimo do Google.</p>
+
 </section>
 
 <section id="http">
 <h2>API HTTP para scripts e CI</h2>
 <p>Se sua ferramenta não fala MCP, use o endpoint HTTP: POST https://vvrlxzbngxfxddywidoq.supabase.co/rest/v1/rpc/agent_call. O corpo é JSON com p_token (seu token tx_), p_action (por exemplo help, my_apps ou start_campaign) e p_args (por exemplo um package_name e uma quantidade de testadores). Envie o cabeçalho público apikey mostrado na documentação.</p>
 <p>Chame primeiro a ação help: ela devolve todas as ações e seus argumentos. O esquema completo está em https://testerexchange.com/openapi.json, que funciona com ações de GPT personalizado do ChatGPT e outras ferramentas OpenAPI.</p>
+
 
 
 
@@ -150,6 +156,7 @@
 
 
 
+
 </section>
 
 <section id="flow">
@@ -158,12 +165,14 @@
 
 <ol><li>Você envia seu primeiro .aab para a faixa fechada no Play Console.</li><li>Seu agente chama get_testers com o nome do pacote e diz para você adicionar testerexchange-testers@googlegroups.com em Google Groups na faixa fechada.</li><li>Você adiciona o grupo, salva e confirma que a versão está publicada.</li><li>Se faltarem créditos, o agente entrega um link de checkout. Você paga (US$ 19,99 por 12 testadores, US$ 29,99 por 15, US$ 59,99 por 25) ou ganha créditos de graça testando outros apps em https://testerexchange.com/earn.</li><li>Testadores reais instalam e usam seu app por 14 dias. Seu agente acompanha o progresso todo dia e avisa se os testadores ativos diminuírem.</li><li>No dia 15, o agente puxa o relatório da campanha e redige suas respostas de acesso à produção. Você revisa e clica em Solicitar acesso à produção.</li></ol>
 
+
 </section>
 
 <section id="safety">
 <h2>Notas de segurança</h2>
 
 <ul><li>Mantenha os tokens fora do git. Coloque-os no cofre de segredos do seu cliente ou em uma variável de ambiente.</li><li>Do nosso lado, os tokens são guardados apenas como hashes e são limitados a 10 por conta. Revogue qualquer token que não use mais.</li><li>Leia o que o agente escreve no seu formulário de produção antes de enviar. O Google pede que você descreva seu teste com sinceridade.</li></ul>
+
 
 
 </section>

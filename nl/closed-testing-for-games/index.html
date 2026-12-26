@@ -97,6 +97,7 @@
 <ul><li><b>Apparaatcompatibiliteit:</b> testers zien &quot;je apparaat is niet compatibel&quot; en kunnen niet installeren.</li><li><b>Downloadgrootte:</b> een grote eerste download via mobiele data schrikt testers af.</li><li><b>Sessielengte:</b> niemand speelt twee weken lang elke dag een level van 20 minuten.</li><li><b>Gaten in de inhoud:</b> met een vertical slice met één level is er op dag drie niets meer te doen.</li></ul>
 
 
+
 </section>
 
 <section id="build">
@@ -105,6 +106,7 @@
 <ul><li><b>Unity:</b> bouw een Android App Bundle (.aab), gebruik IL2CPP met ARM64 ingeschakeld (Google Play eist 64-bits ondersteuning) en kies een minimaal API-niveau dat niet meer telefoons uitsluit dan nodig. Is je build groot, gebruik dan Play Asset Delivery in plaats van één enorme download.</li><li><b>Unreal Engine:</b> verpak voor Android als App Bundle met arm64, controleer het doel- en minimale SDK-niveau in Project Settings en houd de eerste download klein door optionele inhoud in assetpakketten te zetten.</li><li><b>Godot:</b> gebruik de Android-exportsjabloon met Gradle-build ingeschakeld en exporteer als AAB. Zorg dat arm64-v8a erbij zit en test de renderer op een goedkope telefoon, want sommige apparaten kunnen beter overweg met de Compatibility-renderer dan met Forward+ of Mobile.</li><li><b>Alle engines:</b> richt je op het API-niveau dat Google Play nu voor nieuwe apps vereist en onderteken met Play App Signing.</li></ul>
 
 <p>Open na het uploaden de Apparaatcatalogus in Play Console om te zien hoeveel apparaten je build ondersteunt. Wordt een groot deel uitgesloten, los dat dan op voordat de testers komen.</p>
+
 </section>
 
 <section id="setup">
@@ -113,6 +115,7 @@
 
 <ol><li>Maak de track voor gesloten tests aan of open hem: Testen en releasen, dan Testen, dan Gesloten test.</li><li>Voeg de landen toe waar je testers wonen.</li><li>Voeg testers toe met een e-maillijst of een Google Group. Met Tester Exchange voeg je testerexchange-testers@googlegroups.com toe.</li><li>Upload de .aab, stuur de release ter beoordeling in en wacht tot hij Gepubliceerd toont.</li><li>Deel de aanmeldlink. De eerste keer kan het enkele uren duren voordat hij werkt.</li></ol>
 <p>Melden testers &quot;app niet beschikbaar&quot;, lees dan de gids om dat op te lossen. Die behandelt verkeerde accounts, landen en niet-gepubliceerde tracks.</p>
+
 </section>
 
 <section id="players">
@@ -121,12 +124,14 @@
 <ul><li><b>Dag 1 tot 3:</b> de tutorial en het eerste level uitspelen. Meld alles wat onduidelijk is.</li><li><b>Dag 4 tot 7:</b> elke dag een korte sessie spelen; probeer instellingen, geluid, besturing en pauzeren.</li><li><b>Dag 8 tot 11:</b> een nieuwe build met fixes proberen; een level opnieuw spelen om te zien of het beter aanvoelt.</li><li><b>Dag 12 tot 14:</b> de moeilijkste beschikbare inhoud spelen en crashes, lag of accuverbruik melden.</li></ul>
 
 <p>Heeft je game dagelijkse beloningen, een korte dagelijkse uitdaging of een snelle modus, wijs testers erop. Dat sluit vanzelf aan op het dagelijkse ritme.</p>
+
 </section>
 
 <section id="engage">
 <h2>Laat betrokkenheid zien</h2>
 
 <ul><li>Breng tijdens de test minstens één update uit, liefst twee. Een gemelde crash verhelpen is het beste verhaal voor het formulier voor productie.</li><li>Gebruik Android vitals en het pre-launchrapport in Play Console om crashes en ANR's op echte apparaten te vinden.</li><li>Verzamel schriftelijke feedback in een eenvoudig formulier: apparaatmodel, wat ze deden, wat er gebeurde.</li><li>Houd een logboek bij van dagelijks actieve testers, sessies, gevonden bugs en uitgebrachte builds.</li></ul>
+
 
 
 </section>
@@ -138,11 +143,13 @@
 
 
 
+
 </section>
 
 <section id="testers">
 <h2>Genoeg spelers krijgen</h2>
 <p>Vraag om 15 testers in plaats van 12, want spelers haken bij games snel af. Tester Exchange stuurt echte mensen die op hun eigen Android-telefoon spelen en toont het dagelijks gebruik per tester: $19.99 voor 12, $29.99 voor 15 of $59.99 voor 25, eenmalig betaald. Je kunt ook gratis testers verdienen door apps en games van andere ontwikkelaars te testen op https://testerexchange.com/earn.</p>
+
 
 
 

@@ -96,6 +96,7 @@
 <ul><li><b>Agent လုပ်နိုင်သည်:</b> သင့် app ကိုထည့်ခြင်း၊ tester campaign ဖွင့်ခြင်း၊ သင့် credit များကို သုံးခြင်း၊ tester မည်မျှ တက်ကြွနေသည်ကို စစ်ခြင်း၊ campaign ကို pause သို့မဟုတ် ပိတ်ခြင်း၊ နေ့စဉ်လှုပ်ရှားမှု report ကို ယူခြင်းနှင့် ၎င်းမှ production access အဖြေများကို ရေးကူခြင်း။</li><li><b>လူက လုပ်ရမည်:</b> Play Console ရှိ closed track တွင် tester များ၏ Google Group ကို ထည့်ခြင်း၊ release ကို publish လုပ်ခြင်း၊ credit အတွက် ငွေပေးချေခြင်း (checkout ကို လူ၏ browser ထဲတွင်သာ လုပ်သည်) နှင့် Apply for production ကို နှိပ်ခြင်း။</li><li><b>မည်သူမျှ automate မလုပ်နိုင်သည်:</b> တကယ့်အသုံးပြုမှု ၁၄ ရက်။ ၎င်းကို လူအစစ်များက ကိုယ်ပိုင် Android ဖုန်းများပေါ်တွင် လုပ်ပေးသည်၊ ထိုအချက်ကပင် Google ၏ စည်းမျဉ်း၏ ရည်ရွယ်ချက်ဖြစ်သည်။</li></ul>
 
 
+
 </section>
 
 <section id="token">
@@ -103,6 +104,7 @@
 
 
 <ol><li>https://testerexchange.com/api တွင် sign in ဝင်ပါ။</li><li>Personal token တစ်ခု ဖန်တီးပါ။ ၎င်းသည် tx_ ဖြင့် စသည်။ ယခုပင် copy ကူးပြီး password ကဲ့သို့ သိမ်းထားပါ။</li><li>Token များကို မည်သည့်အချိန်တွင်မဆို revoke လုပ်နိုင်သည်။ Token တစ်ခုက campaign များအတွက် credit သုံးနိုင်သော်လည်း ငွေပေးချေ၊ ငွေထုတ် သို့မဟုတ် သင့် account ကို ဖျက်၍ မရပါ။</li></ol>
+
 
 </section>
 
@@ -116,12 +118,14 @@
 
 
 
+
 </section>
 
 <section id="tool">
 <h2>၃။ စတင်ရန် tool တစ်ခု: get_testers</h2>
 <p>Tool စာရင်းတစ်ခုလုံးကို လေ့လာစရာ မလိုပါ။ အဓိက tool မှာ <b>get_testers(package_name, name?)</b> ဖြစ်သည်။ ခေါ်ဆိုမှုတစ်ခုတည်းဖြင့် သင့် app ကို ထည့်ပြီး test ကိုဖွင့်ကာ သင့် credit များကို သုံးပြီး သင့်တိုးတက်မှုနှင့်အတူ Play Console တွင် Google Group ထည့်ခြင်းကဲ့သို့ လူကသာ လုပ်နိုင်သော အဆင့်များကို ပြန်ပေးသည်။ တိုးတက်မှု စစ်ရန် မည်သည့်အချိန်တွင်မဆို ထပ်ခေါ်နိုင်သည်။</p>
 <p>အခြား tool များက အသေးစိတ်ကို ဖုံးအုပ်ထားသည်: my_apps၊ campaign_report (tester များ၊ နေ့စဉ်လှုပ်ရှားမှု၊ feedback နှင့် production-access ဒေတာ)၊ add_testers၊ set_campaign_status (pause၊ resume သို့မဟုတ် ပိတ်ခြင်း၊ မသုံးရသေးသော credit များ သင့်လက်ကျန်သို့ ပြန်ရောက်သည်)၊ share_kit နှင့် လူက ငွေပေးချေရန် checkout link များ ပြန်ပေးသော buy_credits_links။</p>
+
 
 
 
@@ -133,12 +137,14 @@
 <ul><li>&quot;com.example.app အတွက် tester ၁၅ ယောက် ရယူပေးပြီး Play Console တွင် ကျွန်ုပ် ဘာလုပ်ရမလဲ ပြောပါ။&quot;</li><li>&quot;com.example.app အတွက် ကျွန်ုပ်၏ Tester Exchange campaign ကို စစ်ပါ။ ဤအပတ်တွင် နေ့တိုင်း tester ဘယ်နှစ်ယောက် တက်ကြွခဲ့သလဲ?&quot;</li><li>&quot;Campaign report ကို ထုတ်ပြီး ကျွန်ုပ်၏ production access အဖြေများကို ရေးကူပါ။ တကယ့်ကိန်းဂဏန်းများကိုသာ သုံးပါ။&quot;</li><li>&quot;Production access ခွင့်ပြုပြီးပြီဖြစ်သောကြောင့် com.example.app အတွက် campaign ကို ယခု ပိတ်ပါ။&quot;</li></ul>
 
 <p>၁၂ ယောက်အစား ၁၅ ယောက်ကို တောင်းပါ၊ ထိုအခါ ထွက်သွားသူတစ်ယောက်ကြောင့် Google ၏ အနည်းဆုံးအောက် မရောက်တော့ပါ။</p>
+
 </section>
 
 <section id="http">
 <h2>Script များနှင့် CI အတွက် HTTP API</h2>
 <p>သင့် tool က MCP ကို မသုံးလျှင် HTTP endpoint ကို သုံးပါ: POST https://vvrlxzbngxfxddywidoq.supabase.co/rest/v1/rpc/agent_call။ Body သည် JSON ဖြစ်ပြီး p_token (သင့် tx_ token)၊ p_action (ဥပမာ help၊ my_apps သို့မဟုတ် start_campaign) နှင့် p_args (ဥပမာ package_name နှင့် tester အရေအတွက်) ပါသည်။ Docs တွင် ပြထားသော public apikey header ကိုလည်း ပို့ပါ။</p>
 <p>ပထမဦးစွာ help action ကို ခေါ်ပါ: ၎င်းက action အားလုံးနှင့် ၎င်းတို့၏ argument များကို ပြန်ပေးသည်။ Schema အပြည့်အစုံသည် https://testerexchange.com/openapi.json တွင် ရှိပြီး ChatGPT custom GPT action များနှင့် အခြား OpenAPI tool များနှင့် အလုပ်လုပ်သည်။</p>
+
 
 
 
@@ -150,6 +156,7 @@
 
 
 
+
 </section>
 
 <section id="flow">
@@ -158,12 +165,14 @@
 
 <ol><li>Play Console ရှိ closed track သို့ သင်၏ ပထမဆုံး .aab ကို upload လုပ်ပါ။</li><li>သင့် agent က သင့် package name အတွက် get_testers ကိုခေါ်ပြီး closed track ၏ Google Groups အောက်တွင် testerexchange-testers@googlegroups.com ကို ထည့်ရန် ပြောပြသည်။</li><li>Group ကိုထည့်ပြီး သိမ်းကာ release ကို publish လုပ်ထားကြောင်း သေချာစေပါ။</li><li>Credit မလုံလောက်လျှင် agent က checkout link တစ်ခု ပေးသည်။ သင်ပေးချေပါ ($19.99 က tester ၁၂ ယောက်၊ $29.99 က ၁၅ ယောက်၊ $59.99 က ၂၅ ယောက်)၊ သို့မဟုတ် https://testerexchange.com/earn တွင် အခြား app များကို စမ်းသပ်ပြီး credit ကို အခမဲ့ ရယူပါ။</li><li>တကယ့် tester များက သင့် app ကို ၁၄ ရက် install လုပ်ပြီး အသုံးပြုသည်။ သင့် agent က နေ့စဉ် တိုးတက်မှုကို စစ်ပြီး တက်ကြွသော tester များ ကျဆင်းလျှင် သတိပေးသည်။</li><li>၁၅ ရက်မြောက်နေ့တွင် agent က campaign report ကို ထုတ်ယူပြီး သင့် production access အဖြေများကို ရေးကူပေးသည်။ သင်က ပြန်ကြည့်ပြီး Apply for production ကို နှိပ်ပါ။</li></ol>
 
+
 </section>
 
 <section id="safety">
 <h2>လုံခြုံရေး မှတ်ချက်များ</h2>
 
 <ul><li>Token များကို git ထဲ မထည့်ပါနှင့်။ သင့် client ၏ secret store သို့မဟုတ် environment variable တွင် ထားပါ။</li><li>ကျွန်ုပ်တို့ဘက်တွင် token များကို hash အဖြစ်သာ သိမ်းဆည်းပြီး account တစ်ခုလျှင် ၁၀ ခုအထိသာ ခွင့်ပြုသည်။ မသုံးတော့သော token ကို revoke လုပ်ပါ။</li><li>သင်မတင်သွင်းမီ production form တွင် agent ရေးထားသည်ကို ဖတ်ပါ။ Google က သင့် test ကို ရိုးသားစွာ ဖော်ပြရန် တောင်းဆိုသည်။</li></ul>
+
 
 
 </section>

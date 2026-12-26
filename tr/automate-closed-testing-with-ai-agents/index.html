@@ -96,6 +96,7 @@
 <ul><li><b>Bir ajan şunları yapabilir:</b> uygulamanızı eklemek, bir test kullanıcısı kampanyası açmak, kredilerinizi uygulamak, kaç test kullanıcısının aktif olduğunu kontrol etmek, kampanyayı duraklatmak veya kapatmak, günlük etkinlik raporunu çekmek ve ondan yola çıkarak üretim erişimi cevaplarını taslak hâline getirmeye yardımcı olmak.</li><li><b>Bir insan şunları yapmalıdır:</b> test kullanıcılarının Google Group'unu Play Console'da kapalı test kanalına eklemek, sürümü yayınlamak, kredileri satın almak (ödeme her zaman bir kişinin tarayıcısında yapılır) ve Apply for production'a tıklamak.</li><li><b>Hiç kimsenin otomatikleştiremeyeceği şey:</b> 14 günlük gerçek kullanım. Bunu gerçek insanlar kendi Android telefonlarında yapar ve Google'ın kuralının tüm amacı da budur.</li></ul>
 
 
+
 </section>
 
 <section id="token">
@@ -103,6 +104,7 @@
 
 
 <ol><li>https://testerexchange.com/api adresinde oturum açın.</li><li>Kişisel bir token oluşturun. tx_ ile başlar. Hemen kopyalayın ve bir parola gibi saklayın.</li><li>Token'lar istediğiniz zaman iptal edilebilir. Bir token kampanyalar için kredi harcayabilir ama ödeme yapamaz, para çekemez veya hesabınızı silemez.</li></ol>
+
 
 </section>
 
@@ -116,12 +118,14 @@
 
 
 
+
 </section>
 
 <section id="tool">
 <h2>3. Başlamak için tek araç: get_testers</h2>
 <p>Araç listesinin tamamını öğrenmeniz gerekmez. Ana araç <b>get_testers(package_name, name?)</b> aracıdır. Tek bir çağrı uygulamanızı ekler, testini açar, kredilerinizi uygular ve ilerlemenizi, bir de yalnızca insanın yapabileceği adımları (örneğin Play Console'da Google Group'u eklemek) döndürür. İlerlemeyi kontrol etmek için istediğiniz zaman yeniden çağırın.</p>
 <p>Diğer araçlar ayrıntıları kapsar: my_apps, campaign_report (test kullanıcıları, günlük etkinlik, geri bildirim ve üretim erişimi verileri), add_testers, set_campaign_status (duraklat, sürdür veya kapat; kullanılmayan krediler bakiyenize döner), share_kit ve bir insanın ödemesi için ödeme bağlantıları döndüren buy_credits_links.</p>
+
 
 
 
@@ -133,12 +137,14 @@
 <ul><li>“com.example.app için 15 test kullanıcısı bul ve Play Console'da ne yapmam gerektiğini söyle.”</li><li>“com.example.app için Tester Exchange kampanyamı kontrol et. Bu hafta her gün kaç test kullanıcısı aktifti?”</li><li>“Kampanya raporunu çek ve üretim erişimi cevaplarımın taslağını yaz. Yalnızca gerçek rakamları kullan.”</li><li>“Üretim erişimi onaylandığına göre com.example.app kampanyasını kapat.”</li></ul>
 
 <p>12 yerine 15 test kullanıcısı isteyin ki bir ayrılma sizi Google'ın asgari sayısının altına düşürmesin.</p>
+
 </section>
 
 <section id="http">
 <h2>Betikler ve CI için HTTP API</h2>
 <p>Aracınız MCP konuşmuyorsa HTTP uç noktasını kullanın: POST https://vvrlxzbngxfxddywidoq.supabase.co/rest/v1/rpc/agent_call. Gövde, p_token (tx_ token'ınız), p_action (örneğin help, my_apps veya start_campaign) ve p_args (örneğin bir package_name ve test kullanıcısı sayısı) içeren bir JSON'dur. Belgelerde gösterilen herkese açık apikey başlığını gönderin.</p>
 <p>Önce help eylemini çağırın: tüm eylemleri ve argümanlarını döndürür. Tam şema https://testerexchange.com/openapi.json adresindedir ve ChatGPT özel GPT eylemleri ile diğer OpenAPI araçlarıyla çalışır.</p>
+
 
 
 
@@ -150,6 +156,7 @@
 
 
 
+
 </section>
 
 <section id="flow">
@@ -158,12 +165,14 @@
 
 <ol><li>İlk .aab dosyanızı Play Console'da kapalı test kanalına yüklersiniz.</li><li>Ajanınız paket adınız için get_testers'ı çağırır ve kapalı test kanalında Google Groups altına testerexchange-testers@googlegroups.com adresini eklemenizi söyler.</li><li>Grubu eklersiniz, kaydedersiniz ve sürümün yayınlandığından emin olursunuz.</li><li>Krediniz yoksa ajan size bir ödeme bağlantısı verir. Ödersiniz (12 test kullanıcısı için 19,99 dolar, 15 için 29,99 dolar, 25 için 59,99 dolar) ya da https://testerexchange.com/earn adresinde başka uygulamaları test ederek ücretsiz kredi kazanırsınız.</li><li>Gerçek test kullanıcıları 14 gün boyunca uygulamanızı yükler ve kullanır. Ajanınız ilerlemeyi her gün kontrol eder ve aktif test kullanıcıları azalırsa sizi uyarır.</li><li>15. günde ajan kampanya raporunu çeker ve üretim erişimi cevaplarınızın taslağını yazar. Siz gözden geçirir ve Apply for production'a tıklarsınız.</li></ol>
 
+
 </section>
 
 <section id="safety">
 <h2>Güvenlik notları</h2>
 
 <ul><li>Token'ları git dışında tutun. İstemcinizin gizli bilgi deposuna veya bir ortam değişkenine koyun.</li><li>Token'lar bizim tarafımızda yalnızca karma (hash) olarak saklanır ve hesap başına 10 ile sınırlıdır. Artık kullanmadığınız token'ları iptal edin.</li><li>Göndermeden önce ajanın üretim formunuza yazdıklarını okuyun. Google, testinizi dürüstçe anlatmanızı ister.</li></ul>
+
 
 
 </section>

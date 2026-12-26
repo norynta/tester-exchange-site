@@ -96,6 +96,7 @@
 <ul><li><b>Agent செய்யக்கூடியவை:</b> உங்கள் ஆப்பைச் சேர்ப்பது, tester campaign தொடங்குவது, உங்கள் credit-களைப் பயன்படுத்துவது, எத்தனை tester-கள் செயலில் உள்ளனர் என்று பார்ப்பது, campaign-ஐ pause செய்வது அல்லது மூடுவது, தினசரி-செயல்பாட்டு அறிக்கையைப் பெறுவது, அதிலிருந்து production access பதில்களை வரைய உதவுவது.</li><li><b>மனிதர் செய்ய வேண்டியவை:</b> Play Console-ல் closed track-ல் tester-களின் Google Group-ஐச் சேர்ப்பது, release-ஐ publish செய்வது, credit-களுக்குப் பணம் செலுத்துவது (checkout எப்போதும் ஒருவரின் browser-ல் நடக்கும்), Apply for production என்பதைக் கிளிக் செய்வது.</li><li><b>யாராலும் தானியக்கமாக்க முடியாதது:</b> 14 நாட்கள் உண்மையான பயன்பாடு. அதை உண்மையான மனிதர்கள் தங்கள் சொந்த Android போன்களில் செய்கிறார்கள்; Google-ன் விதியின் நோக்கமே அதுதான்.</li></ul>
 
 
+
 </section>
 
 <section id="token">
@@ -103,6 +104,7 @@
 
 
 <ol><li>https://testerexchange.com/api-ல் உள்நுழையுங்கள்.</li><li>ஒரு தனிப்பட்ட token உருவாக்குங்கள். அது tx_ என்று தொடங்கும். இப்போதே நகலெடுத்து, கடவுச்சொல்லைப் போலப் பாதுகாப்பாக வைத்துக்கொள்ளுங்கள்.</li><li>Token-களை எப்போது வேண்டுமானாலும் ரத்து செய்யலாம். ஒரு token campaign-களில் credit-களைச் செலவிட முடியும், ஆனால் பணம் செலுத்தவோ, பணத்தை எடுக்கவோ, உங்கள் கணக்கை நீக்கவோ முடியாது.</li></ol>
+
 
 </section>
 
@@ -116,12 +118,14 @@
 
 
 
+
 </section>
 
 <section id="tool">
 <h2>3. தொடங்க ஒரே கருவி: get_testers</h2>
 <p>முழுக் கருவிப் பட்டியலையும் கற்க வேண்டியதில்லை. முக்கியக் கருவி <b>get_testers(package_name, name?)</b>. ஒரே அழைப்பில் அது உங்கள் ஆப்பைச் சேர்க்கும், அதன் test-ஐத் தொடங்கும், உங்கள் credit-களைப் பயன்படுத்தும், உங்கள் முன்னேற்றத்தையும், Play Console-ல் Google Group-ஐச் சேர்ப்பது போன்ற மனிதர் மட்டுமே செய்யக்கூடிய படிகளையும் திருப்பித் தரும். முன்னேற்றம் அறிய எப்போது வேண்டுமானாலும் மீண்டும் அழைக்கலாம்.</p>
 <p>மற்ற கருவிகள் விவரங்களைக் கையாளும்: my_apps, campaign_report (tester-கள், தினசரி செயல்பாடு, கருத்துகள், production-access தரவு), add_testers, set_campaign_status (pause, resume அல்லது close; பயன்படுத்தப்படாத credit-கள் உங்கள் இருப்புக்குத் திரும்பும்), share_kit, மற்றும் மனிதர் பணம் செலுத்துவதற்கான checkout link-களைத் தரும் buy_credits_links.</p>
+
 
 
 
@@ -133,12 +137,14 @@
 <ul><li>“com.example.app-க்கு 15 tester-களைப் பெறு, Play Console-ல் நான் என்ன செய்ய வேண்டும் என்றும் சொல்.”</li><li>“com.example.app-க்கான என் Tester Exchange campaign-ஐச் சரிபார். இந்த வாரம் ஒவ்வொரு நாளும் எத்தனை tester-கள் செயலில் இருந்தனர்?”</li><li>“Campaign அறிக்கையை எடுத்து என் production access பதில்களை வரை. உண்மையான எண்களை மட்டும் பயன்படுத்து.”</li><li>“Production access அங்கீகரிக்கப்பட்டுவிட்டதால் com.example.app-க்கான campaign-ஐ இப்போது மூடு.”</li></ul>
 
 <p>12-க்குப் பதிலாக 15 tester-களைக் கேளுங்கள்; ஒருவர் விலகினாலும் Google-ன் குறைந்தபட்சத்துக்குக் கீழே போகாமல் இருக்கும்.</p>
+
 </section>
 
 <section id="http">
 <h2>Script-கள் மற்றும் CI-க்கான HTTP API</h2>
 <p>உங்கள் கருவி MCP-ஐப் புரிந்துகொள்ளவில்லை என்றால், HTTP endpoint-ஐப் பயன்படுத்துங்கள்: POST https://vvrlxzbngxfxddywidoq.supabase.co/rest/v1/rpc/agent_call. Body என்பது p_token (உங்கள் tx_ token), p_action (எ.கா. help, my_apps அல்லது start_campaign), p_args (எ.கா. package_name மற்றும் tester எண்ணிக்கை) கொண்ட JSON. ஆவணங்களில் காட்டப்பட்டுள்ள பொது apikey header-ஐயும் அனுப்புங்கள்.</p>
 <p>முதலில் help action-ஐ அழைக்கவும்: அது ஒவ்வொரு action-ஐயும் அதன் arguments-ஐயும் தரும். முழு schema https://testerexchange.com/openapi.json-ல் உள்ளது; இது ChatGPT custom GPT action-கள் மற்றும் பிற OpenAPI கருவிகளுடன் வேலை செய்யும்.</p>
+
 
 
 
@@ -150,6 +156,7 @@
 
 
 
+
 </section>
 
 <section id="flow">
@@ -158,12 +165,14 @@
 
 <ol><li>Play Console-ல் closed track-க்கு உங்கள் முதல் .aab-ஐப் பதிவேற்றுகிறீர்கள்.</li><li>உங்கள் agent உங்கள் package name-க்கு get_testers-ஐ அழைத்து, closed track-ல் Google Groups கீழ் testerexchange-testers@googlegroups.com-ஐச் சேர்க்கச் சொல்கிறது.</li><li>நீங்கள் அந்த group-ஐச் சேர்த்து, சேமித்து, release publish ஆகிவிட்டதா என்று உறுதிசெய்கிறீர்கள்.</li><li>Credit-கள் இல்லையென்றால், agent உங்களுக்கு ஒரு checkout link தரும். நீங்கள் பணம் செலுத்தலாம் (12 tester-களுக்கு $19.99, 15-க்கு $29.99, 25-க்கு $59.99), அல்லது https://testerexchange.com/earn-ல் மற்ற ஆப்களை டெஸ்ட் செய்து credit-களை இலவசமாகச் சம்பாதிக்கலாம்.</li><li>உண்மையான tester-கள் 14 நாட்கள் உங்கள் ஆப்பை install செய்து பயன்படுத்துகிறார்கள். உங்கள் agent தினமும் முன்னேற்றத்தைச் சரிபார்த்து, செயலில் உள்ள tester-கள் குறைந்தால் எச்சரிக்கிறது.</li><li>15-ஆம் நாளில், agent campaign அறிக்கையை எடுத்து உங்கள் production access பதில்களை வரைகிறது. நீங்கள் அவற்றைச் சரிபார்த்து Apply for production-ஐக் கிளிக் செய்கிறீர்கள்.</li></ol>
 
+
 </section>
 
 <section id="safety">
 <h2>பாதுகாப்புக் குறிப்புகள்</h2>
 
 <ul><li>Token-களை git-ல் சேர்க்காதீர்கள். உங்கள் client-ன் secret store-ல் அல்லது ஒரு environment variable-ல் வையுங்கள்.</li><li>எங்கள் பக்கத்தில் token-கள் hash வடிவில் மட்டுமே சேமிக்கப்படுகின்றன; ஒரு கணக்குக்கு 10 வரை மட்டுமே அனுமதி. இனி பயன்படுத்தாத token-களை ரத்து செய்யுங்கள்.</li><li>Agent உங்கள் production படிவத்தில் எழுதுவதைச் சமர்ப்பிக்கும் முன் படியுங்கள். உங்கள் test-ஐ உண்மையாக விவரிக்க வேண்டும் என்று Google கேட்கிறது.</li></ul>
+
 
 
 </section>

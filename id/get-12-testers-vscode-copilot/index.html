@@ -96,6 +96,7 @@
 
 <ol><li>Minta agen VS Code + Copilot untuk mengonfigurasi penandatanganan rilis di build.gradle.kts modul Anda (blok signingConfigs berisi storeFile, storePassword, keyAlias, dan keyPassword, diterapkan pada build type release). Jangan simpan kata sandi di git (dokumentasi build Android: https://developer.android.com/build/building-cmdline).</li><li>Jalankan ./gradlew bundleRelease di terminal. Gradle membangun dan menandatangani bundle; file .aab biasanya muncul di app/build/outputs/bundle/release/, tetapi periksa output build Anda sendiri.</li><li>Buat keystore dengan keytool jika belum punya, dan cadangkan. Google Play App Signing ditawarkan saat Anda mengunggah rilis pertama.</li></ol>
 
+
 </section>
 
 <section id="track">
@@ -104,12 +105,14 @@
 
 <ol><li>Buka Test and release &gt; Testing &gt; Closed testing, lalu Create track (atau Manage track).</li><li>Klik Create new release, unggah .aab, tambahkan nama dan catatan rilis, Save as draft, Next, lalu Start rollout (langkah dari https://support.google.com/googleplay/android-developer/answer/9859348).</li><li>Selesaikan dulu tugas penyiapan aplikasi di Dashboard, atau tombol rilis akan tetap nonaktif.</li></ol>
 
+
 </section>
 
 <section id="testers">
 <h2>3. Dapatkan 12 tester: gratis dulu, berbayar kemudian</h2>
 
 <ul><li><b>Jalur gratis:</b> buka https://testerexchange.com/earn di ponsel Anda dan uji aplikasi yang diberikan. Setiap aplikasi yang Anda uji mendatangkan satu tester ke aplikasi Anda.</li><li><b>Jalur berbayar:</b> bayar sekali dan tester ditugaskan otomatis. Harga terkini tercantum di https://testerexchange.com/llms.txt.</li><li>Minta 15 tester, bukan 12, agar satu orang yang keluar tidak membuat Anda berada di bawah batas minimum Google.</li></ul>
+
 
 
 </section>
@@ -122,6 +125,7 @@
 
 
 
+
 </section>
 
 <section id="ask">
@@ -130,11 +134,13 @@
 <ul><li>“Gunakan Tester Exchange untuk mendapatkan 15 tester bagi com.example.app dan beri tahu saya apa yang harus saya lakukan di Play Console.”</li><li>“Periksa kampanye Tester Exchange saya untuk com.example.app dan beri tahu berapa tester yang aktif kemarin.”</li><li>“Ambil laporan kampanye dan susun jawaban akses produksi saya dari angka yang sebenarnya.”</li></ul>
 
 <p>Alat utamanya adalah get_testers: alat ini menambahkan aplikasi, membuka pengujiannya, dan mengembalikan langkah yang hanya bisa dilakukan manusia, seperti menambahkan Google Group tester di Play Console. Agen tidak dapat membayar atau mengklik Apply for production untuk Anda.</p>
+
 </section>
 
 <section id="rest">
 <h2>Tanpa MCP? Gunakan API HTTP</h2>
 <p>POST ke https://vvrlxzbngxfxddywidoq.supabase.co/rest/v1/rpc/agent_call dengan header apikey publik yang tercantum di https://testerexchange.com/agents/ dan body {&quot;p_token&quot;:&quot;tx_YOUR_TOKEN&quot;,&quot;p_action&quot;:&quot;get_testers&quot;,&quot;p_args&quot;:{&quot;package_name&quot;:&quot;com.example.app&quot;}}. Skemanya ada di https://testerexchange.com/openapi.json. Alat lainnya: https://testerexchange.com/guide/ai-builders/.</p>
+
 
 
 

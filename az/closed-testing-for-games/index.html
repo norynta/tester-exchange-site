@@ -97,6 +97,7 @@
 <ul><li><b>Cihaz uyğunluğu:</b> testerlər &quot;your device isn't compatible&quot; görür və quraşdıra bilmir.</li><li><b>Yükləmə ölçüsü:</b> mobil internetdə böyük ilk yükləmə testerləri çəkindirir.</li><li><b>Sessiya müddəti:</b> insanlar iki həftə hər gün 20 dəqiqəlik səviyyə oynamaz.</li><li><b>Məzmun boşluqları:</b> tək səviyyəli vertical slice üçüncü gün etməli bir şey qoymur.</li></ul>
 
 
+
 </section>
 
 <section id="build">
@@ -105,6 +106,7 @@
 <ul><li><b>Unity:</b> Android App Bundle (.aab) yığın, ARM64 aktiv olan IL2CPP istifadə edin (Google Play 64-bit dəstəyi tələb edir) və lazım olandan çox telefonu kənarlaşdırmayan minimum API səviyyəsi təyin edin. Build böyükdürsə, tək nəhəng yükləmə əvəzinə Play Asset Delivery istifadə edin.</li><li><b>Unreal Engine:</b> Android üçün arm64 ilə App Bundle kimi paketləyin, Project Settings-də hədəf və minimum SDK səviyyələrini yoxlayın və könüllü məzmunu asset paketlərinə keçirərək ilk yükləməni kiçik saxlayın.</li><li><b>Godot:</b> Gradle build aktiv olan Android export şablonundan istifadə edin və AAB kimi export edin. arm64-v8a-nın daxil olduğuna əmin olun və renderer-i zəif telefonda test edin, çünki bəzi cihazlar Compatibility renderer-i Forward+ və ya Mobile-dan daha yaxşı idarə edir.</li><li><b>Bütün mühərriklər:</b> Google Play-in yeni tətbiqlər üçün hazırda tələb etdiyi API səviyyəsini hədəfləyin və Play App Signing ilə imzalayın.</li></ul>
 
 <p>Yüklədikdən sonra build-inizin neçə cihazı dəstəklədiyini görmək üçün Play Console-da Device catalog bölməsini açın. Böyük hissə kənarlaşdırılıbsa, testerlər gəlməzdən əvvəl düzəldin.</p>
+
 </section>
 
 <section id="setup">
@@ -113,6 +115,7 @@
 
 <ol><li>Qapalı treki yaradın və ya açın: Test and release, sonra Testing, sonra Closed testing.</li><li>Testerlərinizin yaşadığı ölkələri əlavə edin.</li><li>Testerləri e-poçt siyahısı və ya Google Group ilə əlavə edin. Tester Exchange ilə testerexchange-testers@googlegroups.com əlavə edin.</li><li>.aab faylını yükləyin, buraxılışı yoxlamaya göndərin və Published statusu görünənə qədər gözləyin.</li><li>Opt-in linkini paylaşın. İlk dəfə işləməyə başlaması bir neçə saat çəkə bilər.</li></ol>
 <p>Testerlər &quot;app not available&quot; bildirirsə, bunu düzəltmə bələdçisinə baxın. O, yanlış hesabları, ölkələri və dərc olunmamış trekləri əhatə edir.</p>
+
 </section>
 
 <section id="players">
@@ -121,12 +124,14 @@
 <ul><li><b>1–3-cü günlər:</b> təlimatı və ilk səviyyəni bitirsinlər. Çaşdırıcı hər şeyi bildirsinlər.</li><li><b>4–7-ci günlər:</b> gündə bir qısa sessiya oynasınlar; ayarları, səsi, idarəetməni və pauzanı sınasınlar.</li><li><b>8–11-ci günlər:</b> düzəlişləri olan yeni build-i sınasınlar; daha yaxşı hiss olunub-olunmadığını görmək üçün səviyyəni təkrar oynasınlar.</li><li><b>12–14-cü günlər:</b> mövcud ən çətin məzmunu oynasınlar və çökmələri, gecikməni və ya batareyanın tez boşalmasını bildirsinlər.</li></ul>
 
 <p>Oyununuzda gündəlik mükafatlar, qısa gündəlik çağırış və ya sürətli rejim varsa, testerləri ora yönləndirin. Bu, gündəlik ritmə təbii uyğun gəlir.</p>
+
 </section>
 
 <section id="engage">
 <h2>Aktivliyi göstərin</h2>
 
 <ul><li>Test zamanı ən azı bir, ideal halda iki yeniləmə buraxın. Bildirilmiş çökməni düzəltmək production forması üçün ən yaxşı hekayədir.</li><li>Real cihazlarda çökmələri və ANR-ları tapmaq üçün Play Console-da Android vitals və pre-launch report-dan istifadə edin.</li><li>Yazılı rəyi sadə formada toplayın: cihaz modeli, nə etdi, nə baş verdi.</li><li>Gündəlik aktiv testerlərin, sessiyaların, tapılmış bugların və buraxılmış build-lərin jurnalını aparın.</li></ul>
+
 
 
 </section>
@@ -138,11 +143,13 @@
 
 
 
+
 </section>
 
 <section id="testers">
 <h2>Kifayət qədər oyunçu tapmaq</h2>
 <p>12 yox, 15 tester istəyin, çünki bəzi oyunçular oyunlardan tez çıxır. Tester Exchange öz Android telefonlarında oynayan real insanlar göndərir və hər tester üçün gündəlik istifadəni göstərir: bir dəfə ödənişlə 12 üçün $19.99, 15 üçün $29.99 və ya 25 üçün $59.99. Həmçinin telefonunuzun brauzerində https://testerexchange.com/earn ünvanında digər developerlərin tətbiq və oyunlarını test edərək pulsuz tester qazana bilərsiniz.</p>
+
 
 
 

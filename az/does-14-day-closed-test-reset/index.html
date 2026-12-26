@@ -96,12 +96,14 @@
 <ul><li><b>14 gün ardıcıl olmalıdır.</b> Dayandırıb davam etmək yoxdur.</li><li><b>Opt-in edib 14 gündən az test edən, sonra opt-out edən testerlər</b> tələbə sayılmır.</li><li><b>Production girişinə müraciət edəndə ən azı 12 tester opt-in etmiş olmalıdır.</b></li></ul>
 
 <p>Bunu hər tester üzrə düşünün: hər şəxsin opt-in etdiyi gün başlayan öz sayğacı var. ən azı 12 nəfərin hər biri ardıcıl 14 gün opt-in etmiş olduqda və hələ də opt-in vəziyyətində qaldıqda uyğun olursunuz.</p>
+
 </section>
 
 <section id="scenarios">
 <h2>Tez-tez rast gəlinən ssenarilər</h2>
 
 <ul><li><b>15 testeriniz var idi, biri 8-ci gün çıxır.</b> Digər 14 nəfər saymağa davam edir. 14-cü gün hələ də 14 uyğun testeriniz var. Problem yoxdur.</li><li><b>Dəqiq 12 testeriniz var idi, biri 8-ci gün çıxır.</b> İndi yalnız 11 nəfər 14 günə çata bilər. Əvəzedici lazımdır və o şəxsin 14 günü opt-in etdiyi gün başlayır. Müraciət edə biləcəyiniz ən erkən tarix təxminən bir həftə geri çəkilir.</li><li><b>Tester opt-out edib yenidən opt-in edir.</b> Google bildirir ki, opt-out edib yenidən opt-in etmək həmin testerin ardıcıl sayğacını yenidən başladır.</li><li><b>Tester opt-in vəziyyətində qalır, amma tətbiqi açmağı dayandırır.</b> O, opt-in qaydası üçün hələ də 12-yə sayılır, amma Google-un production formasında soruşduğu aktivlik baxımından sizə ziyan vurur.</li><li><b>Tester tətbiqi silir, amma opt-out etmir.</b> O, çox güman ki, hələ də opt-in vəziyyətindədir, amma test etmir. Onunla əvvəlki hal kimi davranın.</li></ul>
+
 
 
 </section>
@@ -113,6 +115,7 @@
 
 
 <p>Tester Exchange-də 15 tester $29.99, 12 tester isə $19.99-dur, bu da əlavə bir həftə gözləməyə qarşı ucuz sığortadır.</p>
+
 </section>
 
 <section id="during">
@@ -120,6 +123,7 @@
 
 
 <ol><li>Play Console-da opt-in etmiş testerlərin sayını hər iki-üç gündən bir yoxlayın.</li><li>Azalma görsəniz, dərhal əvəzedicilər əlavə edin. Gözlədiyiniz hər gün onların 14 gününə əlavə olunan gündür.</li><li>Passiv testerlərə ümumi xatırlatma əvəzinə bir konkret tapşırıq yazın (&quot;1.0.3 build-indəki yeni axtarış ekranını sınayın&quot;).</li><li>Test zamanı yeniləmə buraxın. Yeni build testerlərə tətbiqi yenidən açmaq üçün səbəb verir.</li><li>Hər biri ardıcıl 14 gün keçmiş və hələ də opt-in vəziyyətində olan ən azı 12 testeriniz olmayınca müraciət etməyin. İki-üç nəfərlik ehtiyat daha etibarlıdır.</li></ol>
+
 
 </section>
 
@@ -129,11 +133,13 @@
 <ul><li>Eyni qapalı trekə yeni build-lər yükləmək. Testerlər opt-in vəziyyətində qalır və yeniləməni alır.</li><li>Daha çox tester əlavə etmək. Yeni insanlar öz 14 gününü başlayır; mövcud testerlər öz gününü saxlayır.</li><li>Mağaza səhifəsini və ya buraxılış qeydlərini redaktə etmək.</li></ul>
 
 <p>Çəkinməli olduqlarınız: e-poçt siyahısını və ya Google Group-u trekdən silmək, ya da treki silmək. Testerlər girişi itirə bilər və Google-un onların opt-in vəziyyətinə sonra necə yanaşdığı aydın deyil, ona görə risk etməyin.</p>
+
 </section>
 
 <section id="te">
 <h2>Tester Exchange çıxmaları necə idarə edir</h2>
 <p>Tester Exchange-də testerlər öz Android telefonlarında olan real insanlardır və hər biri üçün gündəlik istifadəni görürsünüz. Tester dayanarsa, yeni biri onun yerini tutur və siz yalnız testerlərin tətbiqinizi həqiqətən açdığı günlər üçün ödəyirsiniz. İstifadə olunmamış kreditlər balansınızda qalır. 12, 15 və ya 25 tester üçün bir dəfə ödəyə və ya telefonunuzun brauzerində https://testerexchange.com/earn ünvanında digər developerlərin tətbiqlərini test edərək pulsuz tester ala bilərsiniz.</p>
+
 
 
 

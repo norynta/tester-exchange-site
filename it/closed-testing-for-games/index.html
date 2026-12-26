@@ -97,6 +97,7 @@
 <ul><li><b>Compatibilità dei dispositivi:</b> i tester vedono «il tuo dispositivo non è compatibile» e non riescono a installare.</li><li><b>Dimensione del download:</b> un primo download pesante con i dati mobili scoraggia i tester.</li><li><b>Durata delle sessioni:</b> nessuno gioca un livello da 20 minuti ogni giorno per due settimane.</li><li><b>Contenuti insufficienti:</b> una vertical slice con un solo livello finisce le cose da fare al terzo giorno.</li></ul>
 
 
+
 </section>
 
 <section id="build">
@@ -105,6 +106,7 @@
 <ul><li><b>Unity:</b> crea un Android App Bundle (.aab), usa IL2CPP con ARM64 attivo (Google Play richiede il supporto a 64 bit) e imposta un livello API minimo che non escluda più telefoni del necessario. Se la build è grande, usa Play Asset Delivery invece di un unico download enorme.</li><li><b>Unreal Engine:</b> crea il pacchetto per Android come App Bundle con arm64, controlla i livelli SDK target e minimo nelle Project Settings e tieni piccolo il primo download spostando i contenuti facoltativi in asset pack.</li><li><b>Godot:</b> usa il template di esportazione Android con la build Gradle attiva ed esporta in AAB. Assicurati che arm64-v8a sia incluso e prova il renderer su un telefono di fascia bassa, perché alcuni dispositivi gestiscono meglio il renderer Compatibility di Forward+ o Mobile.</li><li><b>Tutti i motori:</b> punta al livello API che Google Play richiede attualmente per le nuove app e firma con Play App Signing.</li></ul>
 
 <p>Dopo il caricamento, apri il Catalogo dei dispositivi in Play Console per vedere quanti dispositivi supporta la tua build. Se una larga parte è esclusa, risolvi prima che arrivino i tester.</p>
+
 </section>
 
 <section id="setup">
@@ -113,6 +115,7 @@
 
 <ol><li>Crea o apri il canale chiuso: Test e rilascio, poi Test, poi Test chiuso.</li><li>Aggiungi i paesi in cui vivono i tuoi tester.</li><li>Aggiungi i tester con un elenco di email o un Google Group. Con Tester Exchange, aggiungi testerexchange-testers@googlegroups.com.</li><li>Carica l'.aab, invia la release in revisione e aspetta che risulti Pubblicata.</li><li>Condividi il link di adesione. La prima volta può servire qualche ora prima che funzioni.</li></ol>
 <p>Se i tester segnalano «app non disponibile», consulta la guida per risolvere il problema. Copre account sbagliati, paesi e canali non pubblicati.</p>
+
 </section>
 
 <section id="players">
@@ -121,12 +124,14 @@
 <ul><li><b>Giorni 1-3:</b> finire il tutorial e il primo livello. Segnalare tutto ciò che è poco chiaro.</li><li><b>Giorni 4-7:</b> una breve sessione al giorno; provare impostazioni, audio, controlli e pausa.</li><li><b>Giorni 8-11:</b> provare una nuova build con le correzioni; rigiocare un livello per vedere se funziona meglio.</li><li><b>Giorni 12-14:</b> giocare i contenuti più difficili disponibili e segnalare crash, lag o consumo della batteria.</li></ul>
 
 <p>Se il tuo gioco ha ricompense giornaliere, una breve sfida quotidiana o una modalità veloce, indirizza i tester lì. Si adatta in modo naturale al ritmo giornaliero.</p>
+
 </section>
 
 <section id="engage">
 <h2>Mostra il coinvolgimento</h2>
 
 <ul><li>Pubblica almeno un aggiornamento durante il test, meglio due. Correggere un crash segnalato è la storia migliore per il modulo di produzione.</li><li>Usa Android vitals e il report di pre-lancio in Play Console per trovare crash e ANR su dispositivi reali.</li><li>Raccogli feedback scritto con un modulo semplice: modello del dispositivo, cosa hanno fatto, cosa è successo.</li><li>Tieni un registro di tester attivi al giorno, sessioni, bug trovati e build pubblicate.</li></ul>
+
 
 
 </section>
@@ -138,11 +143,13 @@
 
 
 
+
 </section>
 
 <section id="testers">
 <h2>Trovare abbastanza giocatori</h2>
 <p>Chiedi 15 tester invece di 12, perché nei giochi alcuni giocatori abbandonano in fretta. Tester Exchange invia persone reali che giocano sui propri telefoni Android e mostra l'uso giornaliero di ogni tester: $19.99 per 12, $29.99 per 15 o $59.99 per 25, pagati una volta. Puoi anche guadagnare tester gratis testando le app e i giochi di altri sviluppatori su https://testerexchange.com/earn.</p>
+
 
 
 

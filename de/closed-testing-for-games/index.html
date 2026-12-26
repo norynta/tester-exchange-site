@@ -97,6 +97,7 @@
 <ul><li><b>Gerätekompatibilität:</b> Tester sehen „Dein Gerät ist nicht kompatibel“ und können nicht installieren.</li><li><b>Downloadgröße:</b> Ein großer erster Download über mobile Daten schreckt Tester ab.</li><li><b>Länge der Sitzungen:</b> Niemand spielt zwei Wochen lang jeden Tag ein Level von 20 Minuten.</li><li><b>Inhaltslücken:</b> Ein Vertical Slice mit einem Level ist an Tag drei ausgespielt.</li></ul>
 
 
+
 </section>
 
 <section id="build">
@@ -105,6 +106,7 @@
 <ul><li><b>Unity:</b> Baue ein Android App Bundle (.aab), nutze IL2CPP mit aktiviertem ARM64 (Google Play verlangt 64-Bit-Unterstützung) und wähle ein minimales API-Level, das nicht mehr Handys ausschließt als nötig. Ist dein Build groß, nutze Play Asset Delivery statt eines riesigen Downloads.</li><li><b>Unreal Engine:</b> Packe für Android als App Bundle mit arm64, prüfe die Ziel- und Mindest-SDK-Level in den Projekteinstellungen und halte den ersten Download klein, indem du optionale Inhalte in Asset Packs auslagerst.</li><li><b>Godot:</b> Nutze die Android-Exportvorlage mit aktiviertem Gradle-Build und exportiere als AAB. Achte darauf, dass arm64-v8a enthalten ist, und teste den Renderer auf einem günstigen Handy, denn manche Geräte kommen mit dem Compatibility-Renderer besser zurecht als mit Forward+ oder Mobile.</li><li><b>Alle Engines:</b> Ziele auf das API-Level, das Google Play für neue Apps aktuell verlangt, und signiere mit Play App Signing.</li></ul>
 
 <p>Öffne nach dem Hochladen den Gerätekatalog (Device catalog) in der Play Console und sieh nach, wie viele Geräte dein Build unterstützt. Wird ein großer Teil ausgeschlossen, behebe das, bevor die Tester kommen.</p>
+
 </section>
 
 <section id="setup">
@@ -113,6 +115,7 @@
 
 <ol><li>Erstelle den Track für geschlossene Tests oder öffne ihn: „Testen und veröffentlichen“, dann „Tests“, dann „Geschlossener Test“.</li><li>Füge die Länder hinzu, in denen deine Tester leben.</li><li>Füge Tester über eine E-Mail-Liste oder eine Google Group hinzu. Bei Tester Exchange trägst du testerexchange-testers@googlegroups.com ein.</li><li>Lade die .aab hoch, sende den Release zur Prüfung und warte, bis „Veröffentlicht“ angezeigt wird.</li><li>Teile den Opt-in-Link. Beim ersten Mal kann es mehrere Stunden dauern, bis er funktioniert.</li></ol>
 <p>Melden Tester „App nicht verfügbar“, lies die Anleitung zur Behebung. Sie behandelt falsche Konten, Länder und nicht veröffentlichte Tracks.</p>
+
 </section>
 
 <section id="players">
@@ -121,12 +124,14 @@
 <ul><li><b>Tag 1 bis 3:</b> das Tutorial und das erste Level abschließen. Alles Verwirrende melden.</li><li><b>Tag 4 bis 7:</b> jeden Tag eine kurze Sitzung spielen; Einstellungen, Ton, Steuerung und Pausieren ausprobieren.</li><li><b>Tag 8 bis 11:</b> einen neuen Build mit Korrekturen ausprobieren; ein Level erneut spielen und prüfen, ob es sich besser anfühlt.</li><li><b>Tag 12 bis 14:</b> die schwersten verfügbaren Inhalte spielen und Abstürze, Ruckler oder Akkuverbrauch melden.</li></ul>
 
 <p>Hat dein Spiel tägliche Belohnungen, eine kurze Tagesaufgabe oder einen schnellen Modus, weise die Tester darauf hin. Das passt natürlich zum täglichen Rhythmus.</p>
+
 </section>
 
 <section id="engage">
 <h2>Engagement zeigen</h2>
 
 <ul><li>Liefere während des Tests mindestens ein Update aus, am besten zwei. Einen gemeldeten Absturz zu beheben ist die beste Geschichte für das Produktionsformular.</li><li>Nutze Android vitals und den Pre-Launch-Bericht in der Play Console, um Abstürze und ANRs auf echten Geräten zu finden.</li><li>Sammle schriftliches Feedback in einem einfachen Formular: Gerätemodell, was sie getan haben, was passiert ist.</li><li>Führe ein Protokoll mit täglich aktiven Testern, Sitzungen, gefundenen Fehlern und ausgelieferten Builds.</li></ul>
+
 
 
 </section>
@@ -138,11 +143,13 @@
 
 
 
+
 </section>
 
 <section id="testers">
 <h2>Genug Spieler gewinnen</h2>
 <p>Bestelle 15 statt 12 Tester, denn manche Spieler springen bei Spielen schnell ab. Tester Exchange schickt echte Menschen, die auf ihren eigenen Android-Handys spielen, und zeigt die tägliche Nutzung jedes Testers: 19,99 $ für 12, 29,99 $ für 15 oder 59,99 $ für 25, einmalig bezahlt. Du kannst Tester auch kostenlos verdienen, indem du die Apps und Spiele anderer Entwickler unter https://testerexchange.com/earn testest.</p>
+
 
 
 

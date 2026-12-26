@@ -97,6 +97,7 @@
 <ul><li><b>የመሣሪያ ተኳሃኝነት፦</b> ሞካሪዎች «your device isn't compatible» ይመለከታሉ፣ መጫንም አይችሉም።</li><li><b>የውርድ መጠን፦</b> በሞባይል ዳታ ትልቅ የመጀመሪያ ውርድ ሞካሪዎችን ያሸሻል።</li><li><b>የክፍለ ጊዜ ርዝመት፦</b> ሰዎች ለሁለት ሳምንት በየቀኑ የ20 ደቂቃ ደረጃ አይጫወቱም።</li><li><b>የይዘት ክፍተቶች፦</b> አንድ ደረጃ ብቻ ያለው vertical slice በሦስተኛው ቀን የሚሠራው ነገር ያልቅበታል።</li></ul>
 
 
+
 </section>
 
 <section id="build">
@@ -105,6 +106,7 @@
 <ul><li><b>Unity፦</b> Android App Bundle (.aab) ይገንቡ፣ ARM64 የነቃለት IL2CPP ይጠቀሙ (Google Play የ64-bit ድጋፍ ይጠይቃል)፣ ከሚያስፈልገው በላይ ብዙ ስልኮችን የማያስወጣ ዝቅተኛ API level ያዘጋጁ። buildዎ ትልቅ ከሆነ ከአንድ ግዙፍ ውርድ ይልቅ Play Asset Deliveryን ይጠቀሙ።</li><li><b>Unreal Engine፦</b> ለAndroid ከarm64 ጋር እንደ App Bundle ያሽጉ፣ በProject Settings ውስጥ target እና ዝቅተኛ SDK levelsን ያረጋግጡ፣ አማራጭ ይዘትን ወደ asset packs በማዛወር የመጀመሪያውን ውርድ ትንሽ ያድርጉ።</li><li><b>Godot፦</b> Gradle build የነቃለትን የAndroid export template ይጠቀሙና እንደ AAB ወደ ውጭ ይላኩ። arm64-v8a መካተቱን ያረጋግጡ፣ rendererንም በዝቅተኛ ደረጃ ስልክ ላይ ይሞክሩ፣ ምክንያቱም አንዳንድ መሣሪያዎች Compatibility rendererን ከForward+ ወይም ከMobile በተሻለ ይይዛሉ።</li><li><b>ሁሉም engines፦</b> Google Play አሁን ለአዳዲስ መተግበሪያዎች የሚጠይቀውን API level ዒላማ ያድርጉ፣ በPlay App Signingም ይፈርሙ።</li></ul>
 
 <p>ከሰቀሉ በኋላ buildዎ ስንት መሣሪያዎችን እንደሚደግፍ ለማየት በPlay Console ውስጥ Device catalogን ይክፈቱ። ብዙ ድርሻ ከተወጣ፣ ሞካሪዎች ከመድረሳቸው በፊት ያስተካክሉት።</p>
+
 </section>
 
 <section id="setup">
@@ -113,6 +115,7 @@
 
 <ol><li>closed trackን ይክፈቱ ወይም ይፍጠሩ፦ Test and release፣ ከዚያ Testing፣ ከዚያ Closed testing።</li><li>ሞካሪዎችዎ የሚኖሩባቸውን አገሮች ይጨምሩ።</li><li>ሞካሪዎችን በኢሜይል ዝርዝር ወይም በGoogle Group ይጨምሩ። ከTester Exchange ጋር testerexchange-testers@googlegroups.com ይጨምሩ።</li><li>.aabውን ይስቀሉ፣ releaseውን ለግምገማ ይላኩና Published እስኪል ይጠብቁ።</li><li>የopt-in አገናኙን ያጋሩ። በመጀመሪያው ጊዜ መሥራት ለመጀመር ብዙ ሰዓታት ሊወስድ ይችላል።</li></ol>
 <p>ሞካሪዎች «app not available» ካሉ፣ ያንን ስለማስተካከል የተጻፈውን መመሪያ ይመልከቱ። የተሳሳቱ መለያዎችን፣ አገሮችንና ያልታተሙ tracksን ይሸፍናል።</p>
+
 </section>
 
 <section id="players">
@@ -121,12 +124,14 @@
 <ul><li><b>ቀን 1 እስከ 3፦</b> መማሪያውንና የመጀመሪያውን ደረጃ ጨርሰው ግራ የሚያጋባ ማንኛውንም ነገር ሪፖርት ያድርጉ።</li><li><b>ቀን 4 እስከ 7፦</b> በቀን አንድ አጭር ክፍለ ጊዜ ይጫወቱ፤ ቅንብሮችን፣ ድምፅን፣ መቆጣጠሪያዎችንና ማቆምን ይሞክሩ።</li><li><b>ቀን 8 እስከ 11፦</b> ማስተካከያዎች ያሉትን አዲስ build ይሞክሩ፤ የተሻለ ሆኖ እንደሆነ ለማየት አንድ ደረጃ እንደገና ይጫወቱ።</li><li><b>ቀን 12 እስከ 14፦</b> ያለውን በጣም ከባድ ይዘት ይጫወቱና crashes፣ መዘግየት ወይም የባትሪ ፍጆታ ሪፖርት ያድርጉ።</li></ul>
 
 <p>ጨዋታዎ የዕለት ሽልማቶች፣ አጭር የዕለት ፈተና ወይም ፈጣን ሁነታ ካለው፣ ሞካሪዎችን ወደዚያ ይምሯቸው። ከዕለታዊ ሪትም ጋር በተፈጥሮ ይስማማል።</p>
+
 </section>
 
 <section id="engage">
 <h2>ተሳትፎን ያሳዩ</h2>
 
 <ul><li>በሙከራው ወቅት ቢያንስ አንድ ማሻሻያ፣ በተሻለ ሁኔታ ሁለት ይልቀቁ። ሪፖርት የተደረገን crash ማስተካከል ለproduction ቅጹ ምርጡ ታሪክ ነው።</li><li>በእውነተኛ መሣሪያዎች ላይ crashes እና ANRsን ለማግኘት በPlay Console ውስጥ Android vitals እና pre-launch reportን ይጠቀሙ።</li><li>የጽሑፍ አስተያየትን በቀላል ቅጽ ይሰብስቡ፦ የመሣሪያ ሞዴል፣ ምን እንዳደረጉ፣ ምን እንደተፈጠረ።</li><li>የዕለት ንቁ ሞካሪዎች፣ ክፍለ ጊዜዎች፣ የተገኙ ስህተቶች እና የተለቀቁ builds መዝገብ ይያዙ።</li></ul>
+
 
 
 </section>
@@ -138,11 +143,13 @@
 
 
 
+
 </section>
 
 <section id="testers">
 <h2>በቂ ተጫዋቾችን ማግኘት</h2>
 <p>ከ12 ይልቅ 15 ሞካሪዎችን ይጠይቁ፣ ምክንያቱም አንዳንድ ተጫዋቾች ከጨዋታዎች በፍጥነት ይለቃሉ። Tester Exchange በራሳቸው Android ስልኮች የሚጫወቱ እውነተኛ ሰዎችን ይልካል፣ የእያንዳንዱን ሞካሪ የዕለት አጠቃቀምም ያሳያል፦ ለ12 $19.99፣ ለ15 $29.99 ወይም ለ25 $59.99፣ አንድ ጊዜ የሚከፈል። በ https://testerexchange.com/earn ላይ የሌሎች developers መተግበሪያዎችንና ጨዋታዎችን በመሞከር ሞካሪዎችን በነፃ ማግኘትም ይችላሉ።</p>
+
 
 
 

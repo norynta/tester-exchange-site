@@ -96,6 +96,7 @@
 
 <ol><li>Pide al agente de Windsurf que configure la firma de lanzamiento en el build.gradle.kts de tu módulo (un bloque signingConfigs con storeFile, storePassword, keyAlias y keyPassword, aplicado al build type release). Mantén las contraseñas fuera de git (documentación de compilación de Android: https://developer.android.com/build/building-cmdline).</li><li>Ejecuta ./gradlew bundleRelease en la terminal. Gradle compila y firma el paquete; el .aab normalmente aparece en app/build/outputs/bundle/release/, pero revisa la salida de tu propia compilación.</li><li>Crea un keystore con keytool si no tienes uno, y haz una copia de seguridad. Google Play App Signing se ofrece al subir tu primera versión.</li></ol>
 
+
 </section>
 
 <section id="track">
@@ -104,12 +105,14 @@
 
 <ol><li>Abre Test and release &gt; Testing &gt; Closed testing y luego Create track (o Manage track).</li><li>Haz clic en Create new release, sube el .aab, añade un nombre y notas de la versión, Save as draft, Next y después Start rollout (pasos de https://support.google.com/googleplay/android-developer/answer/9859348).</li><li>Completa antes las tareas de configuración de la app en el Dashboard; si no, el botón de lanzamiento permanece desactivado.</li></ol>
 
+
 </section>
 
 <section id="testers">
 <h2>3. Consigue tus 12 testers: primero gratis, después de pago</h2>
 
 <ul><li><b>Vía gratuita:</b> abre https://testerexchange.com/earn en tu teléfono y prueba las apps que te asignen. Cada app que pruebas aporta un tester a la tuya.</li><li><b>Vía de pago:</b> paga una vez y los testers se asignan automáticamente. Los precios actuales están en https://testerexchange.com/llms.txt.</li><li>Pide 15 testers en lugar de 12 para que una baja no te deje por debajo del mínimo de Google.</li></ul>
+
 
 
 </section>
@@ -122,6 +125,7 @@
 
 
 
+
 </section>
 
 <section id="ask">
@@ -130,11 +134,13 @@
 <ul><li>“Usa Tester Exchange para conseguir 15 testers para com.example.app y dime qué debo hacer en Play Console.”</li><li>“Revisa mi campaña de Tester Exchange para com.example.app y dime cuántos testers estuvieron activos ayer.”</li><li>“Obtén el informe de la campaña y redacta mis respuestas para el acceso a producción a partir de las cifras reales.”</li></ul>
 
 <p>La herramienta principal es get_testers: añade la app, abre su prueba y devuelve los pasos que solo puede hacer una persona, como añadir el Grupo de Google de los testers en Play Console. El agente no puede pagar ni hacer clic en Apply for production por ti.</p>
+
 </section>
 
 <section id="rest">
 <h2>¿Sin MCP? Usa la API HTTP</h2>
 <p>Haz POST a https://vvrlxzbngxfxddywidoq.supabase.co/rest/v1/rpc/agent_call con la cabecera apikey pública indicada en https://testerexchange.com/agents/ y el cuerpo {&quot;p_token&quot;:&quot;tx_YOUR_TOKEN&quot;,&quot;p_action&quot;:&quot;get_testers&quot;,&quot;p_args&quot;:{&quot;package_name&quot;:&quot;com.example.app&quot;}}. El esquema está en https://testerexchange.com/openapi.json. Más herramientas: https://testerexchange.com/guide/ai-builders/.</p>
+
 
 
 

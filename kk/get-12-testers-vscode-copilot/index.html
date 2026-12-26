@@ -96,6 +96,7 @@
 
 <ol><li>VS Code + Copilot агентінен модуліңіздің build.gradle.kts файлында release қол қоюын баптауды сұраңыз (storeFile, storePassword, keyAlias және keyPassword бар signingConfigs блогы, release build type-қа қолданылады). Құпиясөздерді git-тен тыс сақтаңыз (Android build құжаттамасы: https://developer.android.com/build/building-cmdline).</li><li>Терминалда ./gradlew bundleRelease командасын іске қосыңыз. Gradle бандлды жинап, қол қояды; .aab әдетте app/build/outputs/bundle/release/ ішінде пайда болады, бірақ өз build нәтижеңізді тексеріңіз.</li><li>Keystore жоқ болса, keytool арқылы жасаңыз және көшірмесін сақтаңыз. Google Play App Signing бірінші релизді жүктегенде ұсынылады.</li></ol>
 
+
 </section>
 
 <section id="track">
@@ -104,12 +105,14 @@
 
 <ol><li>Test and release &gt; Testing &gt; Closed testing бөлімін ашып, Create track (немесе Manage track) таңдаңыз.</li><li>Create new release түймесін басыңыз, .aab жүктеңіз, релиз атауы мен жазбаларды қосыңыз, Save as draft, Next, сосын Start rollout (қадамдар https://support.google.com/googleplay/android-developer/answer/9859348 бетінен).</li><li>Алдымен Dashboard-тағы қолданбаны баптау тапсырмаларын аяқтаңыз, әйтпесе релиз түймесі өшірулі болып қалады.</li></ol>
 
+
 </section>
 
 <section id="testers">
 <h2>3. 12 тестерді алыңыз: алдымен тегін, сосын ақылы</h2>
 
 <ul><li><b>Тегін жол:</b> телефоныңызда https://testerexchange.com/earn ашып, берілген қолданбаларды тестілеңіз. Тестілеген әр қолданба сіздікіне бір тестер әкеледі.</li><li><b>Ақылы жол:</b> бір рет төлеңіз, тестерлер автоматты түрде тағайындалады. Ағымдағы бағалар https://testerexchange.com/llms.txt бетінде көрсетілген.</li><li>12 орнына 15 тестер сұраңыз, сонда біреуі шығып кетсе де, Google белгілеген минимумнан төмен түспейсіз.</li></ul>
+
 
 
 </section>
@@ -122,6 +125,7 @@
 
 
 
+
 </section>
 
 <section id="ask">
@@ -130,11 +134,13 @@
 <ul><li>&quot;Tester Exchange арқылы com.example.app үшін 15 тестер алып, Play Console-да не істеуім керегін айт.&quot;</li><li>&quot;com.example.app үшін Tester Exchange науқанымды тексеріп, кеше қанша тестер белсенді болғанын айт.&quot;</li><li>&quot;Науқан есебін алып, өндіріске қол жеткізу жауаптарымның жобасын нақты сандар негізінде жаз.&quot;</li></ul>
 
 <p>Негізгі құрал - get_testers: ол қолданбаны қосады, тестін ашады және тек адам орындай алатын қадамдарды қайтарады, мысалы Play Console-ға тестерлердің Google Group-ын қосу. Агент сіздің орныңызға төлей алмайды немесе Apply for production түймесін баса алмайды.</p>
+
 </section>
 
 <section id="rest">
 <h2>MCP жоқ па? HTTP API қолданыңыз</h2>
 <p>https://testerexchange.com/agents/ бетінде көрсетілген ашық apikey тақырыбымен және {&quot;p_token&quot;:&quot;tx_YOUR_TOKEN&quot;,&quot;p_action&quot;:&quot;get_testers&quot;,&quot;p_args&quot;:{&quot;package_name&quot;:&quot;com.example.app&quot;}} денесімен https://vvrlxzbngxfxddywidoq.supabase.co/rest/v1/rpc/agent_call мекенжайына POST жіберіңіз. Схема https://testerexchange.com/openapi.json бетінде. Басқа құралдар: https://testerexchange.com/guide/ai-builders/.</p>
+
 
 
 

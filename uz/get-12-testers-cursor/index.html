@@ -96,6 +96,7 @@
 
 <ol><li>Cursor agentidan modulingizning build.gradle.kts faylida release imzolashni sozlashni so‘rang (release build type’ga o‘rnatilgan, storeFile, storePassword, keyAlias va keyPassword bilan signingConfigs bloki). Parollarni git’da saqlamang (Android build hujjatlari: https://developer.android.com/build/building-cmdline).</li><li>Terminalda ./gradlew bundleRelease ni ishga tushiring. Gradle paketni quradi va imzolaydi; .aab odatda app/build/outputs/bundle/release/ ostida paydo bo‘ladi, ammo o‘z build natijangizni tekshiring.</li><li>Agar keystore bo‘lmasa, keytool bilan yarating va zaxira nusxasini oling. Google Play App Signing birinchi release’ni yuklaganingizda taklif qilinadi.</li></ol>
 
+
 </section>
 
 <section id="track">
@@ -104,12 +105,14 @@
 
 <ol><li>Test and release &gt; Testing &gt; Closed testing ni oching, so‘ng Create track (yoki Manage track) ni bosing.</li><li>Create new release ni bosing, .aab ni yuklang, release nomi va izohlarini qo‘shing, Save as draft, Next, so‘ng Start rollout (qadamlar https://support.google.com/googleplay/android-developer/answer/9859348 dan).</li><li>Avval Dashboard’dagi ilovani sozlash vazifalarini bajaring, aks holda release tugmasi o‘chiq qoladi.</li></ol>
 
+
 </section>
 
 <section id="testers">
 <h2>3. 12 ta testerni oling: avval bepul, keyin pullik</h2>
 
 <ul><li><b>Bepul yo‘l:</b> telefoningizda https://testerexchange.com/earn ni oching va berilgan ilovalarni sinang. Siz sinagan har bir ilova sizning ilovangizga tester olib keladi.</li><li><b>Pullik yo‘l:</b> bir marta to‘lang, testerlar avtomatik tayinlanadi. Joriy narxlar https://testerexchange.com/llms.txt da keltirilgan.</li><li>12 emas, 15 ta tester so‘rang, shunda bittasi chiqib ketsa ham Google minimumidan past bo‘lib qolmaysiz.</li></ul>
+
 
 
 </section>
@@ -122,6 +125,7 @@
 
 
 
+
 </section>
 
 <section id="ask">
@@ -130,11 +134,13 @@
 <ul><li>“Tester Exchange yordamida com.example.app uchun 15 ta tester oling va Play Console’da nima qilishim kerakligini ayting.”</li><li>“com.example.app uchun Tester Exchange kampaniyamni tekshiring va kecha nechta tester faol bo‘lganini ayting.”</li><li>“Kampaniya hisobotini oling va production’ga kirish javoblarimni haqiqiy raqamlar asosida tayyorlang.”</li></ul>
 
 <p>Asosiy vosita get_testers: u ilovani qo‘shadi, uning testini ochadi va faqat inson bajara oladigan qadamlarni qaytaradi, masalan Play Console’ga testerlarning Google Group’ini qo‘shish. Agent sizning o‘rningizga to‘lay olmaydi yoki Apply for production ni bosa olmaydi.</p>
+
 </section>
 
 <section id="rest">
 <h2>MCP yo‘qmi? HTTP API’dan foydalaning</h2>
 <p>https://vvrlxzbngxfxddywidoq.supabase.co/rest/v1/rpc/agent_call manziliga https://testerexchange.com/agents/ da keltirilgan ommaviy apikey sarlavhasi va {&quot;p_token&quot;:&quot;tx_YOUR_TOKEN&quot;,&quot;p_action&quot;:&quot;get_testers&quot;,&quot;p_args&quot;:{&quot;package_name&quot;:&quot;com.example.app&quot;}} tanasi bilan POST yuboring. Sxema https://testerexchange.com/openapi.json da. Boshqa vositalar: https://testerexchange.com/guide/ai-builders/.</p>
+
 
 
 

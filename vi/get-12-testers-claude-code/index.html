@@ -96,6 +96,7 @@
 
 <ol><li>Yêu cầu agent của Claude Code cấu hình ký bản release trong build.gradle.kts của module (một khối signingConfigs với storeFile, storePassword, keyAlias và keyPassword, áp dụng cho build type release). Đừng đưa mật khẩu vào git (tài liệu build của Android: https://developer.android.com/build/building-cmdline).</li><li>Chạy ./gradlew bundleRelease trong terminal. Gradle sẽ build và ký bundle; file .aab thường nằm trong app/build/outputs/bundle/release/, nhưng hãy kiểm tra kết quả build của bạn.</li><li>Tạo keystore bằng keytool nếu bạn chưa có, và nhớ sao lưu. Google Play App Signing sẽ được đề xuất khi bạn tải lên bản phát hành đầu tiên.</li></ol>
 
+
 </section>
 
 <section id="track">
@@ -104,12 +105,14 @@
 
 <ol><li>Mở Test and release &gt; Testing &gt; Closed testing, sau đó chọn Create track (hoặc Manage track).</li><li>Nhấp Create new release, tải lên file .aab, thêm tên và ghi chú phát hành, Save as draft, Next, rồi Start rollout (các bước theo https://support.google.com/googleplay/android-developer/answer/9859348).</li><li>Hãy hoàn thành các tác vụ thiết lập app trên Dashboard trước, nếu không nút phát hành sẽ bị vô hiệu hóa.</li></ol>
 
+
 </section>
 
 <section id="testers">
 <h2>3. Nhận 12 tester: miễn phí trước, trả phí sau</h2>
 
 <ul><li><b>Cách miễn phí:</b> mở https://testerexchange.com/earn trên điện thoại và test các app được giao cho bạn. Mỗi app bạn test sẽ mang về một tester cho app của bạn.</li><li><b>Cách trả phí:</b> trả một lần và tester được gán tự động. Bảng giá hiện tại có tại https://testerexchange.com/llms.txt.</li><li>Hãy xin 15 tester thay vì 12 để một người bỏ cuộc không làm bạn thấp hơn mức tối thiểu của Google.</li></ul>
+
 
 
 </section>
@@ -122,6 +125,7 @@
 
 
 
+
 </section>
 
 <section id="ask">
@@ -130,11 +134,13 @@
 <ul><li>“Dùng Tester Exchange để nhận 15 tester cho com.example.app và cho tôi biết tôi phải làm gì trong Play Console.”</li><li>“Kiểm tra chiến dịch Tester Exchange của tôi cho com.example.app và cho tôi biết hôm qua có bao nhiêu tester hoạt động.”</li><li>“Lấy báo cáo chiến dịch và soạn câu trả lời xin quyền truy cập production dựa trên số liệu thật.”</li></ul>
 
 <p>Công cụ chính là get_testers: nó thêm app, mở đợt test và trả về các bước chỉ con người mới làm được, chẳng hạn thêm Google Group của các tester trong Play Console. Agent không thể thanh toán hay bấm Apply for production thay bạn.</p>
+
 </section>
 
 <section id="rest">
 <h2>Không dùng MCP? Hãy dùng API HTTP</h2>
 <p>Gửi POST tới https://vvrlxzbngxfxddywidoq.supabase.co/rest/v1/rpc/agent_call với header apikey công khai được liệt kê tại https://testerexchange.com/agents/ và nội dung {&quot;p_token&quot;:&quot;tx_YOUR_TOKEN&quot;,&quot;p_action&quot;:&quot;get_testers&quot;,&quot;p_args&quot;:{&quot;package_name&quot;:&quot;com.example.app&quot;}}. Schema có tại https://testerexchange.com/openapi.json. Thêm công cụ khác: https://testerexchange.com/guide/ai-builders/.</p>
+
 
 
 

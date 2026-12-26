@@ -97,6 +97,7 @@
 <ul><li><b>Compatibilidad de dispositivos:</b> los testers ven «tu dispositivo no es compatible» y no pueden instalar.</li><li><b>Tamaño de descarga:</b> una primera descarga grande con datos móviles desanima a los testers.</li><li><b>Duración de la sesión:</b> nadie jugará un nivel de 20 minutos todos los días durante dos semanas.</li><li><b>Falta de contenido:</b> una vertical slice con un solo nivel se queda sin nada que hacer hacia el tercer día.</li></ul>
 
 
+
 </section>
 
 <section id="build">
@@ -105,6 +106,7 @@
 <ul><li><b>Unity:</b> genera un Android App Bundle (.aab), usa IL2CPP con ARM64 activado (Google Play exige compatibilidad con 64 bits) y fija un nivel de API mínimo que no excluya más teléfonos de los necesarios. Si tu compilación es grande, usa Play Asset Delivery en lugar de una única descarga enorme.</li><li><b>Unreal Engine:</b> empaqueta para Android como App Bundle con arm64, revisa los niveles de SDK objetivo y mínimo en Project Settings y mantén pequeña la primera descarga moviendo el contenido opcional a asset packs.</li><li><b>Godot:</b> usa la plantilla de exportación de Android con la compilación Gradle activada y exporta como AAB. Asegúrate de que arm64-v8a esté incluido y prueba el renderizador en un teléfono de gama baja, porque algunos dispositivos funcionan mejor con el renderizador Compatibility que con Forward+ o Mobile.</li><li><b>Todos los motores:</b> apunta al nivel de API que Google Play exige actualmente para apps nuevas y firma con Play App Signing.</li></ul>
 
 <p>Después de subirlo, abre el Catálogo de dispositivos en Play Console para ver cuántos dispositivos admite tu compilación. Si se excluye una parte grande, corrígelo antes de que lleguen los testers.</p>
+
 </section>
 
 <section id="setup">
@@ -113,6 +115,7 @@
 
 <ol><li>Crea o abre la pista cerrada: Prueba y lanzamiento, luego Pruebas, luego Pruebas cerradas.</li><li>Añade los países donde viven tus testers.</li><li>Añade testers con una lista de correos o un Google Group. Con Tester Exchange, añade testerexchange-testers@googlegroups.com.</li><li>Sube el .aab, envía la versión a revisión y espera a que aparezca como Publicada.</li><li>Comparte el enlace de inscripción. La primera vez puede tardar varias horas en funcionar.</li></ol>
 <p>Si los testers informan de «app no disponible», consulta la guía para solucionarlo. Cubre cuentas equivocadas, países y pistas sin publicar.</p>
+
 </section>
 
 <section id="players">
@@ -121,12 +124,14 @@
 <ul><li><b>Días 1 a 3:</b> terminar el tutorial y el primer nivel. Informar de cualquier cosa confusa.</li><li><b>Días 4 a 7:</b> jugar una sesión corta al día; probar ajustes, sonido, controles y la pausa.</li><li><b>Días 8 a 11:</b> probar una compilación nueva con correcciones; repetir un nivel para ver si se siente mejor.</li><li><b>Días 12 a 14:</b> jugar el contenido más difícil disponible e informar de cierres, lag o consumo de batería.</li></ul>
 
 <p>Si tu juego tiene recompensas diarias, un reto diario corto o un modo rápido, dirige a los testers hacia él. Encaja de forma natural con el ritmo diario.</p>
+
 </section>
 
 <section id="engage">
 <h2>Demuestra la interacción</h2>
 
 <ul><li>Publica al menos una actualización durante la prueba, idealmente dos. Corregir un cierre inesperado reportado es la mejor historia para el formulario de producción.</li><li>Usa Android vitals y el informe de prelanzamiento de Play Console para encontrar cierres y ANR en dispositivos reales.</li><li>Recoge comentarios por escrito en un formulario sencillo: modelo de dispositivo, qué hicieron y qué pasó.</li><li>Lleva un registro de testers activos diarios, sesiones, errores encontrados y compilaciones publicadas.</li></ul>
+
 
 
 </section>
@@ -138,11 +143,13 @@
 
 
 
+
 </section>
 
 <section id="testers">
 <h2>Conseguir suficientes jugadores</h2>
 <p>Pide 15 testers en lugar de 12, porque algunos jugadores abandonan los juegos rápido. Tester Exchange envía personas reales que juegan en sus propios teléfonos Android y muestra el uso diario de cada tester: 19,99 USD por 12, 29,99 USD por 15 o 59,99 USD por 25, con un pago único. También puedes conseguir testers gratis probando las apps y juegos de otros desarrolladores en https://testerexchange.com/earn.</p>
+
 
 
 

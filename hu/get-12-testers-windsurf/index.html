@@ -96,6 +96,7 @@
 
 <ol><li>Kérd meg a Windsurf ügynökét, hogy állítsa be a release aláírást a modulod build.gradle.kts fájljában (egy signingConfigs blokk storeFile, storePassword, keyAlias és keyPassword értékekkel, a release build type-ra állítva). A jelszavakat tartsd távol a git-től (az Android build dokumentációja: https://developer.android.com/build/building-cmdline).</li><li>Futtasd a ./gradlew bundleRelease parancsot a terminálban. A Gradle felépíti és aláírja a bundle-t; az .aab általában az app/build/outputs/bundle/release/ mappában jelenik meg, de ellenőrizd a saját build kimenetedet.</li><li>Ha nincs keystore-od, hozz létre egyet a keytool-lal, és készíts róla mentést. A Google Play App Signing az első kiadás feltöltésekor kínálódik fel.</li></ol>
 
+
 </section>
 
 <section id="track">
@@ -104,12 +105,14 @@
 
 <ol><li>Nyisd meg a Test and release &gt; Testing &gt; Closed testing menüt, majd válaszd a Create track (vagy Manage track) lehetőséget.</li><li>Kattints a Create new release gombra, töltsd fel az .aab fájlt, adj meg kiadásnevet és megjegyzéseket, Save as draft, Next, majd Start rollout (a lépések forrása: https://support.google.com/googleplay/android-developer/answer/9859348).</li><li>Előbb fejezd be az app beállítási feladatait a Dashboardon, különben a kiadás gomb inaktív marad.</li></ol>
 
+
 </section>
 
 <section id="testers">
 <h2>3. Szerezd meg a 12 tesztelődet: előbb ingyen, aztán fizetve</h2>
 
 <ul><li><b>Ingyenes út:</b> nyisd meg a https://testerexchange.com/earn oldalt a telefonodon, és teszteld a kapott appokat. Minden letesztelt app egy tesztelőt hoz a tiédhez.</li><li><b>Fizetős út:</b> fizess egyszer, és a tesztelők automatikusan hozzád lesznek rendelve. Az aktuális árak a https://testerexchange.com/llms.txt oldalon találhatók.</li><li>Kérj 15 tesztelőt 12 helyett, hogy egy lemorzsolódó ne ejtsen a Google minimuma alá.</li></ul>
+
 
 
 </section>
@@ -122,6 +125,7 @@
 
 
 
+
 </section>
 
 <section id="ask">
@@ -130,11 +134,13 @@
 <ul><li>&quot;Használd a Tester Exchange-et, hogy szerezz 15 tesztelőt a com.example.app apphoz, és mondd meg, mit kell tennem a Play Console-ban.&quot;</li><li>&quot;Nézd meg a Tester Exchange kampányomat a com.example.app apphoz, és mondd meg, hány tesztelő volt aktív tegnap.&quot;</li><li>&quot;Kérd le a kampányjelentést, és fogalmazd meg a válaszaimat az éles hozzáférési kérelemhez a valós számok alapján.&quot;</li></ul>
 
 <p>A fő eszköz a get_testers: hozzáadja az appot, megnyitja a tesztjét, és visszaadja azokat a lépéseket, amelyeket csak ember végezhet el, például a tesztelők Google Group-jának hozzáadását a Play Console-ban. Az ügynök nem tud fizetni, és nem tud helyetted az Apply for production gombra kattintani.</p>
+
 </section>
 
 <section id="rest">
 <h2>Nincs MCP? Használd a HTTP API-t</h2>
 <p>Küldj POST kérést a https://vvrlxzbngxfxddywidoq.supabase.co/rest/v1/rpc/agent_call címre a https://testerexchange.com/agents/ oldalon megadott nyilvános apikey fejléccel és ezzel a törzzsel: {&quot;p_token&quot;:&quot;tx_YOUR_TOKEN&quot;,&quot;p_action&quot;:&quot;get_testers&quot;,&quot;p_args&quot;:{&quot;package_name&quot;:&quot;com.example.app&quot;}}. A séma a https://testerexchange.com/openapi.json címen érhető el. További eszközök: https://testerexchange.com/guide/ai-builders/.</p>
+
 
 
 

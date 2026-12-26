@@ -96,6 +96,7 @@
 <ul><li><b>এজেন্ট পারে:</b> আপনার অ্যাপ যোগ করতে, টেস্টার ক্যাম্পেইন খুলতে, আপনার ক্রেডিট প্রয়োগ করতে, কতজন টেস্টার সক্রিয় তা দেখতে, ক্যাম্পেইন বিরতি দিতে বা বন্ধ করতে, দৈনিক কার্যকলাপের রিপোর্ট আনতে এবং সেখান থেকে production access-এর উত্তরের খসড়া করতে সাহায্য করতে।</li><li><b>মানুষকেই করতে হবে:</b> Play Console-এ closed ট্র্যাকে টেস্টারদের Google Group যোগ করা, রিলিজ পাবলিশ করা, ক্রেডিটের টাকা দেওয়া (চেকআউট সবসময় মানুষের ব্রাউজারেই হয়) এবং Apply for production ক্লিক করা।</li><li><b>কেউ অটোমেট করতে পারে না:</b> 14 দিনের আসল ব্যবহার। এটি করেন আসল মানুষ, নিজেদের Android ফোনে, আর Google-এর নিয়মের পুরো উদ্দেশ্যই এটি।</li></ul>
 
 
+
 </section>
 
 <section id="token">
@@ -103,6 +104,7 @@
 
 
 <ol><li>https://testerexchange.com/api-তে সাইন ইন করুন।</li><li>একটি ব্যক্তিগত টোকেন তৈরি করুন। এটি tx_ দিয়ে শুরু হয়। এখনই কপি করে পাসওয়ার্ডের মতো সংরক্ষণ করুন।</li><li>টোকেন যেকোনো সময় বাতিল করা যায়। টোকেন দিয়ে ক্যাম্পেইনে ক্রেডিট খরচ করা যায়, কিন্তু টাকা দেওয়া, টাকা তোলা বা আপনার অ্যাকাউন্ট মুছে ফেলা যায় না।</li></ol>
+
 
 </section>
 
@@ -116,12 +118,14 @@
 
 
 
+
 </section>
 
 <section id="tool">
 <h2>3. শুরু করার জন্য একটি টুল: get_testers</h2>
 <p>পুরো টুল তালিকা শেখার দরকার নেই। প্রধান টুল হলো <b>get_testers(package_name, name?)</b>। একটি কলেই আপনার অ্যাপ যোগ হয়, টেস্ট খোলে, ক্রেডিট প্রয়োগ হয়, আর আপনি অগ্রগতি এবং শুধু মানুষের করার মতো ধাপগুলো (যেমন Play Console-এ Google Group যোগ করা) ফেরত পান। অগ্রগতি দেখতে যেকোনো সময় আবার কল করুন।</p>
 <p>বাকি টুলগুলো খুঁটিনাটি সামলায়: my_apps, campaign_report (টেস্টার, দৈনিক কার্যকলাপ, ফিডব্যাক ও production-access ডেটা), add_testers, set_campaign_status (বিরতি, চালু বা বন্ধ; ব্যবহার না হওয়া ক্রেডিট আপনার ব্যালেন্সে ফেরত যায়), share_kit এবং buy_credits_links, যা মানুষের টাকা দেওয়ার জন্য চেকআউট লিংক দেয়।</p>
+
 
 
 
@@ -133,12 +137,14 @@
 <ul><li>&quot;Get 15 testers for com.example.app and tell me what I need to do in Play Console.&quot;</li><li>&quot;Check my Tester Exchange campaign for com.example.app. How many testers were active each day this week?&quot;</li><li>&quot;Pull the campaign report and draft my production access answers. Use only the real numbers.&quot;</li><li>&quot;Close the campaign for com.example.app now that production access is approved.&quot;</li></ul>
 
 <p>12 জনের বদলে 15 জন টেস্টার চান, যাতে কেউ ছেড়ে গেলেও Google-এর সর্বনিম্ন সীমার নিচে নামতে না হয়।</p>
+
 </section>
 
 <section id="http">
 <h2>স্ক্রিপ্ট ও CI-এর জন্য HTTP API</h2>
 <p>আপনার টুল MCP না বুঝলে HTTP এন্ডপয়েন্ট ব্যবহার করুন: POST https://vvrlxzbngxfxddywidoq.supabase.co/rest/v1/rpc/agent_call। বডি JSON, তাতে থাকবে p_token (আপনার tx_ টোকেন), p_action (যেমন help, my_apps বা start_campaign) এবং p_args (যেমন একটি package_name ও টেস্টার সংখ্যা)। ডকুমেন্টেশনে দেখানো পাবলিক apikey হেডার পাঠান।</p>
 <p>প্রথমে help অ্যাকশন কল করুন: এটি সব অ্যাকশন ও তাদের আর্গুমেন্ট ফেরত দেয়। পূর্ণ স্কিমা https://testerexchange.com/openapi.json-এ আছে, যা ChatGPT-র custom GPT অ্যাকশন ও অন্য OpenAPI টুলের সঙ্গে কাজ করে।</p>
+
 
 
 
@@ -150,6 +156,7 @@
 
 
 
+
 </section>
 
 <section id="flow">
@@ -158,12 +165,14 @@
 
 <ol><li>আপনি Play Console-এ closed ট্র্যাকে আপনার প্রথম .aab আপলোড করেন।</li><li>আপনার এজেন্ট প্যাকেজ নামের জন্য get_testers কল করে এবং closed ট্র্যাকে Google Groups-এর নিচে testerexchange-testers@googlegroups.com যোগ করতে বলে।</li><li>আপনি গ্রুপ যোগ করে সেভ করেন এবং নিশ্চিত করেন রিলিজ পাবলিশ হয়েছে।</li><li>ক্রেডিট না থাকলে এজেন্ট আপনাকে একটি চেকআউট লিংক দেয়। আপনি টাকা দেন (12 জন টেস্টারের জন্য $19.99, 15 জনের জন্য $29.99, 25 জনের জন্য $59.99) অথবা https://testerexchange.com/earn-এ অন্যদের অ্যাপ টেস্ট করে ফ্রিতে ক্রেডিট আয় করেন।</li><li>আসল টেস্টাররা 14 দিন আপনার অ্যাপ ইনস্টল করে ব্যবহার করেন। আপনার এজেন্ট প্রতিদিন অগ্রগতি দেখে এবং সক্রিয় টেস্টার কমলে সতর্ক করে।</li><li>15 নম্বর দিনে এজেন্ট ক্যাম্পেইন রিপোর্ট এনে আপনার production access-এর উত্তরের খসড়া করে। আপনি পড়ে দেখে Apply for production ক্লিক করেন।</li></ol>
 
+
 </section>
 
 <section id="safety">
 <h2>নিরাপত্তা সংক্রান্ত নোট</h2>
 
 <ul><li>টোকেন git-এ রাখবেন না। আপনার ক্লায়েন্টের সিক্রেট স্টোরে বা এনভায়রনমেন্ট ভেরিয়েবলে রাখুন।</li><li>আমাদের দিকে টোকেন শুধু হ্যাশ আকারে সংরক্ষিত থাকে এবং প্রতি অ্যাকাউন্টে সর্বোচ্চ 10টি টোকেন রাখা যায়। যে টোকেন আর ব্যবহার করেন না তা বাতিল করুন।</li><li>জমা দেওয়ার আগে এজেন্ট আপনার production ফর্মে যা লিখেছে তা পড়ে নিন। Google চায় আপনি আপনার টেস্টের সত্যি বর্ণনা দেবেন।</li></ul>
+
 
 
 </section>

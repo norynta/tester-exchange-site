@@ -96,6 +96,7 @@
 
 <ol><li>請 Gemini CLI 的代理程式在模組的 build.gradle.kts 中設定 release 簽署（在 release build type 上設定包含 storeFile、storePassword、keyAlias 和 keyPassword 的 signingConfigs 區塊）。請勿將密碼提交到 git（Android 建置文件：https://developer.android.com/build/building-cmdline ）。</li><li>在終端機執行 ./gradlew bundleRelease。Gradle 會建置並簽署 bundle；.aab 通常位於 app/build/outputs/bundle/release/，但請以你自己的建置輸出為準。</li><li>如果還沒有 keystore，請用 keytool 建立一個並妥善備份。上傳第一個版本時，系統會提供 Google Play App Signing。</li></ol>
 
+
 </section>
 
 <section id="track">
@@ -104,12 +105,14 @@
 
 <ol><li>開啟 Test and release &gt; Testing &gt; Closed testing，然後選擇 Create track（或 Manage track）。</li><li>點選 Create new release，上傳 .aab，填寫版本名稱和版本資訊，依序按 Save as draft、Next，最後按 Start rollout（步驟來自 https://support.google.com/googleplay/android-developer/answer/9859348 ）。</li><li>請先完成 Dashboard 上的應用程式設定工作，否則發布按鈕會維持停用狀態。</li></ol>
 
+
 </section>
 
 <section id="testers">
 <h2>3. 取得你的 12 位測試人員：先免費，再付費</h2>
 
 <ul><li><b>免費方式：</b>用手機開啟 https://testerexchange.com/earn ，測試系統分配給你的應用程式。你每測試一個應用程式，就會為你的應用程式帶來一位測試人員。</li><li><b>付費方式：</b>一次付費後，系統會自動分配測試人員。目前價格列於 https://testerexchange.com/llms.txt 。</li><li>建議申請 15 位而不是 12 位測試人員，這樣即使有一人退出，也不會低於 Google 的最低要求。</li></ul>
+
 
 
 </section>
@@ -122,6 +125,7 @@
 
 
 
+
 </section>
 
 <section id="ask">
@@ -130,11 +134,13 @@
 <ul><li>「用 Tester Exchange 為 com.example.app 取得 15 位測試人員，並告訴我在 Play Console 中需要做什麼。」</li><li>「查看我為 com.example.app 建立的 Tester Exchange 活動，告訴我昨天有多少位測試人員活躍。」</li><li>「取得活動報告，並根據真實數據草擬我的正式版存取權申請回覆。」</li></ul>
 
 <p>主要工具是 get_testers：它會新增應用程式、開啟測試，並回傳只有真人才能完成的步驟，例如在 Play Console 中加入測試人員的 Google Group。代理程式無法代你付款，也無法代你按下 Apply for production。</p>
+
 </section>
 
 <section id="rest">
 <h2>沒有 MCP？使用 HTTP API</h2>
 <p>使用 https://testerexchange.com/agents/ 列出的公開 apikey 標頭，並以 {&quot;p_token&quot;:&quot;tx_YOUR_TOKEN&quot;,&quot;p_action&quot;:&quot;get_testers&quot;,&quot;p_args&quot;:{&quot;package_name&quot;:&quot;com.example.app&quot;}} 作為內容，對 https://vvrlxzbngxfxddywidoq.supabase.co/rest/v1/rpc/agent_call 發送 POST 請求。結構描述位於 https://testerexchange.com/openapi.json 。更多工具：https://testerexchange.com/guide/ai-builders/ 。</p>
+
 
 
 

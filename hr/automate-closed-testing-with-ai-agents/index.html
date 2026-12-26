@@ -96,6 +96,7 @@
 <ul><li><b>Agent može:</b> dodati vašu aplikaciju, otvoriti kampanju za testere, primijeniti vaše kredite, provjeriti koliko je testera aktivno, pauzirati ili zatvoriti kampanju, dohvatiti izvještaj o dnevnoj aktivnosti i pomoći sastaviti odgovore za pristup produkciji na temelju njega.</li><li><b>Čovjek mora:</b> dodati Google Grupu testera na zatvoreni kanal u Play Consoleu, objaviti izdanje, platiti kredite (plaćanje se uvijek odvija u pregledniku neke osobe) i kliknuti Zatraži pristup produkciji.</li><li><b>Nitko ne može automatizirati:</b> 14 dana stvarnog korištenja. To rade stvarni ljudi na vlastitim Android mobitelima, a upravo je to smisao Googleova pravila.</li></ul>
 
 
+
 </section>
 
 <section id="token">
@@ -103,6 +104,7 @@
 
 
 <ol><li>Prijavite se na https://testerexchange.com/api.</li><li>Izradite osobni token. Počinje s tx_. Kopirajte ga odmah i čuvajte kao lozinku.</li><li>Tokene možete opozvati u bilo kojem trenutku. Token može trošiti kredite na kampanje, ali ne može plaćati, podizati novac ni brisati vaš račun.</li></ol>
+
 
 </section>
 
@@ -116,12 +118,14 @@
 
 
 
+
 </section>
 
 <section id="tool">
 <h2>3. Jedan alat za početak: get_testers</h2>
 <p>Ne trebate učiti cijeli popis alata. Glavni alat je <b>get_testers(package_name, name?)</b>. Jedan poziv dodaje vašu aplikaciju, otvara njezin test, primjenjuje vaše kredite i vraća napredak te korake koje može napraviti samo čovjek, poput dodavanja Google Grupe u Play Consoleu. Pozovite ga ponovno kad god želite provjeriti napredak.</p>
 <p>Ostali alati pokrivaju detalje: my_apps, campaign_report (testeri, dnevna aktivnost, povratne informacije i podaci za pristup produkciji), add_testers, set_campaign_status (pauziranje, nastavak ili zatvaranje; neiskorišteni krediti vraćaju se na vaše stanje), share_kit i buy_credits_links, koji vraća poveznice za plaćanje koje čovjek treba platiti.</p>
+
 
 
 
@@ -133,12 +137,14 @@
 <ul><li>„Nabavi 15 testera za com.example.app i reci mi što moram napraviti u Play Consoleu.”</li><li>„Provjeri moju Tester Exchange kampanju za com.example.app. Koliko je testera bilo aktivno svaki dan ovaj tjedan?”</li><li>„Dohvati izvještaj kampanje i sastavi moje odgovore za pristup produkciji. Koristi samo stvarne brojke.”</li><li>„Zatvori kampanju za com.example.app sad kad je pristup produkciji odobren.”</li></ul>
 
 <p>Tražite 15 testera umjesto 12, kako vas jedno odustajanje ne bi spustilo ispod Googleova minimuma.</p>
+
 </section>
 
 <section id="http">
 <h2>HTTP API za skripte i CI</h2>
 <p>Ako vaš alat ne podržava MCP, koristite HTTP točku: POST https://vvrlxzbngxfxddywidoq.supabase.co/rest/v1/rpc/agent_call. Tijelo je JSON s p_token (vaš tx_ token), p_action (na primjer help, my_apps ili start_campaign) i p_args (na primjer package_name i broj testera). Pošaljite javno zaglavlje apikey prikazano u dokumentaciji.</p>
 <p>Prvo pozovite akciju help: vraća sve akcije i njihove argumente. Cijela shema nalazi se na https://testerexchange.com/openapi.json i radi s ChatGPT custom GPT akcijama i drugim OpenAPI alatima.</p>
+
 
 
 
@@ -150,6 +156,7 @@
 
 
 
+
 </section>
 
 <section id="flow">
@@ -158,12 +165,14 @@
 
 <ol><li>Učitate svoj prvi .aab na zatvoreni kanal u Play Consoleu.</li><li>Vaš agent poziva get_testers za naziv vašeg paketa i kaže vam da dodate testerexchange-testers@googlegroups.com pod Google Grupe na zatvorenom kanalu.</li><li>Dodate grupu, spremite i provjerite je li izdanje objavljeno.</li><li>Ako nemate kredita, agent vam daje poveznicu za plaćanje. Platite ($19.99 za 12 testera, $29.99 za 15, $59.99 za 25) ili besplatno zaradite kredite testiranjem tuđih aplikacija na https://testerexchange.com/earn.</li><li>Stvarni testeri instaliraju i koriste vašu aplikaciju 14 dana. Agent svaki dan provjerava napredak i upozorava vas ako broj aktivnih testera padne.</li><li>Petnaestog dana agent dohvaća izvještaj kampanje i sastavlja vaše odgovore za pristup produkciji. Vi ih pregledate i kliknete Zatraži pristup produkciji.</li></ol>
 
+
 </section>
 
 <section id="safety">
 <h2>Napomene o sigurnosti</h2>
 
 <ul><li>Tokene držite izvan gita. Spremite ih u pohranu tajni svog klijenta ili u varijablu okruženja.</li><li>Tokeni se kod nas čuvaju samo kao hashevi i ograničeni su na 10 po računu. Opozovite svaki token koji više ne koristite.</li><li>Pročitajte što je agent napisao u vašem obrascu za produkciju prije slanja. Google traži da istinito opišete svoj test.</li></ul>
+
 
 
 </section>

@@ -96,6 +96,7 @@
 
 <ol><li>Bitte den Agenten von Claude Code, das Release-Signing in der build.gradle.kts deines Moduls einzurichten (ein signingConfigs-Block mit storeFile, storePassword, keyAlias und keyPassword, gesetzt für den Build-Typ release). Halte Passwörter aus Git heraus (Android-Build-Doku: https://developer.android.com/build/building-cmdline).</li><li>Führe ./gradlew bundleRelease im Terminal aus. Gradle baut und signiert das Bundle; die .aab liegt normalerweise unter app/build/outputs/bundle/release/, prüfe aber die Ausgabe deines eigenen Builds.</li><li>Erstelle mit keytool einen Keystore, falls du keinen hast, und sichere ihn. Google Play App Signing wird beim Hochladen deines ersten Releases angeboten.</li></ol>
 
+
 </section>
 
 <section id="track">
@@ -104,12 +105,14 @@
 
 <ol><li>Öffne Testen und veröffentlichen &gt; Testen &gt; Geschlossener Test und wähle dann Track erstellen (oder Track verwalten).</li><li>Klicke auf Neuen Release erstellen, lade die .aab hoch, vergib einen Release-Namen und Hinweise, speichere als Entwurf, klicke auf Weiter und dann auf Einführung starten (Schritte von https://support.google.com/googleplay/android-developer/answer/9859348).</li><li>Erledige zuerst die Aufgaben zur App-Einrichtung im Dashboard, sonst bleibt die Release-Schaltfläche deaktiviert.</li></ol>
 
+
 </section>
 
 <section id="testers">
 <h2>3. Deine 12 Tester bekommen: erst kostenlos, dann bezahlt</h2>
 
 <ul><li><b>Kostenloser Weg:</b> Öffne https://testerexchange.com/earn auf deinem Handy und teste die Apps, die dir zugewiesen werden. Jede App, die du testest, bringt einen Tester zu deiner.</li><li><b>Bezahlter Weg:</b> Zahle einmal, und die Tester werden automatisch zugewiesen. Die aktuellen Preise stehen unter https://testerexchange.com/llms.txt.</li><li>Frage 15 Tester statt 12 an, damit ein Ausfall dich nicht unter Googles Minimum drückt.</li></ul>
+
 
 
 </section>
@@ -122,6 +125,7 @@
 
 
 
+
 </section>
 
 <section id="ask">
@@ -130,11 +134,13 @@
 <ul><li>„Nutze Tester Exchange, um 15 Tester für com.example.app zu bekommen, und sag mir, was ich in der Play Console tun muss.“</li><li>„Prüfe meine Tester-Exchange-Kampagne für com.example.app und sag mir, wie viele Tester gestern aktiv waren.“</li><li>„Hol den Kampagnenbericht und entwirf meine Antworten für den Produktionszugriff anhand der echten Zahlen.“</li></ul>
 
 <p>Das wichtigste Tool ist get_testers: Es fügt die App hinzu, öffnet ihren Test und liefert die Schritte zurück, die nur ein Mensch erledigen kann, etwa die Google-Gruppe der Tester in der Play Console hinzuzufügen. Der Agent kann nicht für dich bezahlen oder auf Produktionszugriff beantragen klicken.</p>
+
 </section>
 
 <section id="rest">
 <h2>Kein MCP? Nutze die HTTP-API</h2>
 <p>POST an https://vvrlxzbngxfxddywidoq.supabase.co/rest/v1/rpc/agent_call mit dem öffentlichen apikey-Header, der unter https://testerexchange.com/agents/ steht, und dem Body {&quot;p_token&quot;:&quot;tx_YOUR_TOKEN&quot;,&quot;p_action&quot;:&quot;get_testers&quot;,&quot;p_args&quot;:{&quot;package_name&quot;:&quot;com.example.app&quot;}}. Das Schema findest du unter https://testerexchange.com/openapi.json. Weitere Tools: https://testerexchange.com/guide/ai-builders/.</p>
+
 
 
 

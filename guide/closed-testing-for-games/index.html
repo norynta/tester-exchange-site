@@ -97,6 +97,7 @@
 <ul><li><b>Device compatibility:</b> testers see &quot;your device isn't compatible&quot; and can't install.</li><li><b>Download size:</b> a large first download on mobile data puts testers off.</li><li><b>Session length:</b> people won't play a 20-minute level every day for two weeks.</li><li><b>Content gaps:</b> a vertical slice with one level runs out of things to do by day three.</li></ul>
 
 <div class="cta pitch"><span>Recruit Android testers and follow their progress. Pay once or earn credits by testing other apps.</span><a class="btn" href="https://testerexchange.com/?lang=en&amp;testers=12#buy">Get 12 testers</a></div>
+
 </section>
 
 <section id="build">
@@ -105,6 +106,7 @@
 <ul><li><b>Unity:</b> build an Android App Bundle (.aab), use IL2CPP with ARM64 enabled (Google Play requires 64-bit support), and set a minimum API level that doesn't exclude more phones than you need to. If your build is large, use Play Asset Delivery rather than one huge download.</li><li><b>Unreal Engine:</b> package for Android as an App Bundle with arm64, check the target and minimum SDK levels in Project Settings, and keep the first download small by moving optional content into asset packs.</li><li><b>Godot:</b> use the Android export template with Gradle build enabled and export as AAB. Make sure arm64-v8a is included, and test the renderer on a low-end phone, because some devices handle the Compatibility renderer better than Forward+ or Mobile.</li><li><b>All engines:</b> target the API level Google Play currently requires for new apps, and sign with Play App Signing.</li></ul>
 
 <p>After uploading, open the Device catalog in Play Console to see how many devices your build supports. If a big share is excluded, fix it before testers arrive.</p><p>From 1 February 2027 Google Play refuses updates that target Android 15 or higher and do not support 16 KB memory pages. One old package with a native library is enough to fail. <a href="https://norynta.com/play-16kb-fix/?utm_source=testerexchange&amp;utm_campaign=closed-testing-for-games">Check your AAB or APK for 16 KB support</a>. The file stays on your device. The check is free, the fix plan costs $19. It is made by us.</p>
+
 </section>
 
 <section id="setup">
@@ -113,6 +115,7 @@
 
 <ol><li>Create or open the closed track: Test and release, then Testing, then Closed testing.</li><li>Add countries where your testers live.</li><li>Add testers with an email list or a Google Group. With Tester Exchange, add testerexchange-testers@googlegroups.com.</li><li>Upload the .aab, send the release for review and wait until it shows Published.</li><li>Share the opt-in link. The first time, it can take several hours to start working.</li></ol>
 <p>If testers report &quot;app not available&quot;, see the guide on fixing that. It covers wrong accounts, countries and unpublished tracks.</p><p>If your app shows ads, look for test ad IDs, a wrong AdMob app ID and missing consent before you launch. <a href="https://norynta.com/admob-ready-check/?utm_source=testerexchange&amp;utm_campaign=closed-testing-for-games">Check your AAB or APK for AdMob problems</a>. The file stays on your device. The check is free, the full report costs $19 once. It cannot promise approval by Google. It is made by us.</p>
+
 </section>
 
 <section id="players">
@@ -121,12 +124,14 @@
 <ul><li><b>Days 1 to 3:</b> finish the tutorial and the first level. Report anything confusing.</li><li><b>Days 4 to 7:</b> play one short session a day; try settings, sound, controls and pausing.</li><li><b>Days 8 to 11:</b> try a new build with fixes; replay a level to see if it feels better.</li><li><b>Days 12 to 14:</b> play the hardest content available and report crashes, lag or battery drain.</li></ul>
 
 <p>If your game has daily rewards, a short daily challenge or a quick mode, point testers at it. It fits the daily rhythm naturally.</p>
+
 </section>
 
 <section id="engage">
 <h2>Show engagement</h2>
 
 <ul><li>Ship at least one update during the test, ideally two. Fixing a reported crash is the best story for the production form.</li><li>Use Android vitals and the pre-launch report in Play Console to find crashes and ANRs on real devices.</li><li>Collect written feedback in a simple form: device model, what they did, what happened.</li><li>Keep a log of daily active testers, sessions, bugs found and builds shipped.</li></ul>
+
 
 
 </section>
@@ -138,11 +143,13 @@
 
 
 
+
 </section>
 
 <section id="testers">
 <h2>Getting enough players</h2>
 <p>Ask for 15 testers rather than 12, because some players drop out of games quickly. Tester Exchange sends real people who play on their own Android phones and shows daily use for each tester: $19.99 for 12, $29.99 for 15 or $59.99 for 25, paid once. You can also earn testers free by testing other developers' apps and games at https://testerexchange.com/earn.</p>
+
 
 
 

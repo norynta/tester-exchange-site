@@ -97,6 +97,7 @@
 <ul><li><b>设备兼容性：</b>测试人员看到“你的设备与此版本不兼容”，无法安装。</li><li><b>下载包大小：</b>首次下载量大，用移动数据下载会劝退测试人员。</li><li><b>单次游玩时长：</b>没有人会连续两周每天玩一个 20 分钟的关卡。</li><li><b>内容不足：</b>只有一个关卡的垂直切片，到第三天就没东西可玩了。</li></ul>
 
 
+
 </section>
 
 <section id="build">
@@ -105,6 +106,7 @@
 <ul><li><b>Unity：</b>构建 Android App Bundle (.aab)，使用启用 ARM64 的 IL2CPP（Google Play 要求支持 64 位），并设置一个不会排除过多手机的最低 API 级别。如果构建体积很大，请使用 Play Asset Delivery，而不要一次下载一个巨大的包。</li><li><b>Unreal Engine：</b>以 App Bundle 和 arm64 打包 Android 版本，在项目设置中检查目标和最低 SDK 级别，并把可选内容放进资源包，让首次下载保持较小。</li><li><b>Godot：</b>使用 Android 导出模板并启用 Gradle 构建，导出为 AAB。确保包含 arm64-v8a，并在低端手机上测试渲染器，因为有些设备对 Compatibility 渲染器的支持比 Forward+ 或 Mobile 更好。</li><li><b>所有引擎：</b>以 Google Play 目前对新应用要求的 API 级别为目标，并使用 Play 应用签名。</li></ul>
 
 <p>上传后，在 Play Console 中打开“设备目录”(Device catalog)，查看你的构建支持多少设备。如果有很大一部分被排除在外，请在测试人员到来之前修复。</p>
+
 </section>
 
 <section id="setup">
@@ -113,6 +115,7 @@
 
 <ol><li>创建或打开封闭式测试轨道：“测试和发布”→“测试”→“封闭式测试”。</li><li>添加测试人员所在的国家/地区。</li><li>通过电子邮件列表或 Google Group 添加测试人员。使用 Tester Exchange 时，请添加 testerexchange-testers@googlegroups.com。</li><li>上传 .aab，提交版本进行审核，等到状态显示“已发布”。</li><li>分享选择加入链接。第一次可能需要几个小时才会生效。</li></ol>
 <p>如果测试人员反馈“应用不可用”，请参阅有关解决该问题的指南，其中涵盖了账号不对、国家/地区和轨道未发布等情况。</p>
+
 </section>
 
 <section id="players">
@@ -121,12 +124,14 @@
 <ul><li><b>第 1 到 3 天：</b>完成新手教程和第一关。报告任何令人困惑的地方。</li><li><b>第 4 到 7 天：</b>每天玩一小局；试试设置、音效、操作和暂停。</li><li><b>第 8 到 11 天：</b>试玩包含修复的新构建；重玩一个关卡，看看手感有没有改善。</li><li><b>第 12 到 14 天：</b>玩目前最难的内容，并报告崩溃、卡顿或耗电问题。</li></ul>
 
 <p>如果你的游戏有每日奖励、简短的每日挑战或快速模式，请引导测试人员去玩。这很自然地契合每天一次的节奏。</p>
+
 </section>
 
 <section id="engage">
 <h2>体现参与度</h2>
 
 <ul><li>测试期间至少发布一次更新，最好两次。修复一个反馈的崩溃问题，是正式版申请表里最有说服力的内容。</li><li>使用 Play Console 中的 Android vitals 和发布前报告，在真实设备上找出崩溃和 ANR。</li><li>用简单的表单收集书面反馈：设备型号、做了什么、发生了什么。</li><li>记录每日活跃测试人员、游玩次数、发现的 bug 和发布的构建。</li></ul>
+
 
 
 </section>
@@ -138,11 +143,13 @@
 
 
 
+
 </section>
 
 <section id="testers">
 <h2>凑够足够的玩家</h2>
 <p>请要 15 名测试人员而不是 12 名，因为游戏玩家退出得很快。Tester Exchange 派来的是在自己的 Android 手机上玩游戏的真人，并显示每位测试人员的每日使用情况：12 名 $19.99，15 名 $29.99，25 名 $59.99，一次付费。你也可以在 https://testerexchange.com/earn 测试其他开发者的应用和游戏，免费赚取测试人员。</p>
+
 
 
 

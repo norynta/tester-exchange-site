@@ -42,6 +42,7 @@
 <ul><li><b>Android app.</b> AI Studio writes it in Kotlin, signs it, creates the app in Play Console and uploads it to internal testing. You do not need Capacitor, Android Studio or your own signing key.</li><li><b>Web app.</b> AI Studio gives you a website, not an Android file. See the web app section below.</li><li><b>Left for you either way.</b> The store listing, the App content forms, the closed test, the production application and the final release all happen in Play Console.</li></ul>
 
 
+
 </section>
 
 <section id="publish">
@@ -50,6 +51,7 @@
 
 <ol><li>In AI Studio, open Build mode, choose Android in the platform picker and describe your app.</li><li>Try the app on a real phone with Install on Device. This needs Chrome or Edge, a USB cable and USB debugging turned on. The browser emulator has no camera, Bluetooth or Google Play services, so Google sign-in and Maps can only be tested on a phone.</li><li>Ask the AI Studio chat for the package name and make sure you are happy with it. It can never change after the first upload.</li><li>Open Settings, then Publish, and click Publish to Play Store. Sign in with your Play developer account.</li><li>AI Studio signs the app, creates it in Play Console and gives you a link for up to 100 internal testers. Your app is not public yet.</li><li>Download the project as a ZIP file and keep it as a backup.</li></ol>
 <p>If your app calls Gemini, let AI Studio set up Firebase AI Logic and App Check. Google's documentation says this keeps the raw API key out of the app.</p><pre class="prompt" tabindex="0">Before I publish this Android app to Google Play, check it and report back. Tell me the package name, versionCode and targetSdk. Make sure targetSdk meets Google Play's current requirement. List every permission the app asks for and remove the ones it does not use. Confirm that no Gemini API key or other secret is built into the app. If people can create an account, add a way to delete the account and its data inside the app. Do not change any other features.</pre><p><button type="button" class="ghost" data-copy="Before I publish this Android app to Google Play, check it and report back. Tell me the package name, versionCode and targetSdk. Make sure targetSdk meets Google Play's current requirement. List every permission the app asks for and remove the ones it does not use. Confirm that no Gemini API key or other secret is built into the app. If people can create an account, add a way to delete the account and its data inside the app. Do not change any other features." onclick="navigator.clipboard&&navigator.clipboard.writeText(this.dataset.copy);var t=this.textContent;this.textContent='Copied';setTimeout(()=>this.textContent=t,1500)">Copy</button></p>
+
 </section>
 
 <section id="closed">
@@ -58,6 +60,7 @@
 
 <ol><li>In Play Console, open the app that AI Studio created. Fill in the store listing and answer every item under App content, including the privacy policy and Data safety. Data safety must cover anything your app sends to Gemini or Firebase.</li><li>Open Test and release, then Testing, then Closed testing. Choose Manage track and select the countries your testers live in.</li><li>On the Testers tab, add an email list or a Google Group. If you use Tester Exchange, follow the setup steps in your dashboard, which show the group to add.</li><li>Create a release. For an AI Studio Android app, choose Add from library and pick the bundle that AI Studio already uploaded. For a wrapped web app, upload your signed .aab file.</li><li>Send the release for review. When it is live, copy the opt-in link and send it to your testers. Each one must open it and accept.</li><li>Keep at least 12 testers opted in for 14 days in a row. Ask them to use the app and tell you what they find. Write down what you change.</li><li>When the Dashboard shows Apply for production, apply and answer the questions using what your testers really said. After approval, create the production release.</li></ol>
 <p>No friends with Android phones? Tester Exchange recruits people who test on their own phones and shows you which days they opened your app. Pay once, or earn testers for free by testing other developers' apps at https://testerexchange.com/earn. Recruiting takes time: we cannot guarantee a start date or Google's approval.</p><div class="cta pitch"><span>Recruit Android testers and follow their progress. Pay once or earn credits by testing other apps.</span><a class="btn" href="https://testerexchange.com/?lang=en&amp;testers=12#buy">Get 12 testers</a></div>
+
 </section>
 
 <section id="wrap">
@@ -67,12 +70,14 @@
 
 <ol><li>Download the project code from AI Studio or send it to GitHub, then open it on your computer. Install Node.js and Android Studio.</li><li>Choose an application ID like com.yourname.yourapp. It must be unique and it can never be changed after you upload to Google Play.</li><li>Run npx cap add android once, then npx cap sync android after every web build.</li><li>Open the Android project (npx cap open android) and create a signing key in Android Studio: Build, Generate Signed Bundle / APK, Android App Bundle. Keep the key file and passwords safe; you need them for every update.</li><li>Test the .aab on a real phone before you upload it.</li></ol>
 <p>Give the app something a plain website does not: working offline pages, native share, notifications or at least a good mobile layout and a real purpose. Google can reject apps that only repackage a website without added value.</p><pre class="prompt" tabindex="0">This is a web app I want to publish on Google Play. Add Capacitor: install @capacitor/core, @capacitor/cli and @capacitor/android, create capacitor.config.ts with appId com.yourname.yourapp (lowercase, permanent), appName and webDir set to my build output folder, and make sure npm run build writes to that folder. Give me the exact commands to run on my computer: npx cap add android, npx cap sync android, npx cap open android. Then list the Android Studio steps to create a signing key and build a signed Android App Bundle (.aab). Do not change app features.</pre><p><button type="button" class="ghost" data-copy="This is a web app I want to publish on Google Play. Add Capacitor: install @capacitor/core, @capacitor/cli and @capacitor/android, create capacitor.config.ts with appId com.yourname.yourapp (lowercase, permanent), appName and webDir set to my build output folder, and make sure npm run build writes to that folder. Give me the exact commands to run on my computer: npx cap add android, npx cap sync android, npx cap open android. Then list the Android Studio steps to create a signing key and build a signed Android App Bundle (.aab). Do not change app features." onclick="navigator.clipboard&&navigator.clipboard.writeText(this.dataset.copy);var t=this.textContent;this.textContent='Copied';setTimeout(()=>this.textContent=t,1500)">Copy</button></p>
+
 </section>
 
 <section id="mistakes">
 <h2>Common mistakes</h2>
 
 <ul><li>Thinking the Publish button makes the app public. It uploads to internal testing only.</li><li>Counting internal testers. The people who use the link from AI Studio do not count toward the 12. They must opt in to your closed test.</li><li>Google sign-in works over USB but fails in the version from Google Play. Google Play signs the app with its own key, so add the SHA fingerprints shown on the Play app signing page to your Firebase project.</li><li>Changing the package name after the first upload. A new name is a new app and restarts the 14 days.</li><li>Leaving a login wall with no test account. Reviewers and testers need a way in.</li><li>Stopping at exactly 12 testers. If one leaves early, you fall below the minimum. Aim for 15 or more.</li></ul>
+
 
 
 </section>

@@ -97,6 +97,7 @@
 <ul><li><b>Ìbáramu ẹ̀rọ:</b> àwọn olùdánwò rí &quot;your device isn't compatible&quot; wọn kò sì lè fi sórí ẹ̀rọ.</li><li><b>Ìwọ̀n ìgbàsílẹ̀:</b> ìgbàsílẹ̀ àkọ́kọ́ tó tóbi lórí dátà fóònù ń lé àwọn olùdánwò sá.</li><li><b>Gígùn ìgbà ìṣeré:</b> àwọn ènìyàn kò ní ṣe ìpele ìṣẹ́jú 20 lójoojúmọ́ fún ọ̀sẹ̀ méjì.</li><li><b>Àlàfo àkóónú:</b> vertical slice tí ó ní ìpele kan ṣoṣo máa ń tán ohun láti ṣe ní ọjọ́ kẹta.</li></ul>
 
 
+
 </section>
 
 <section id="build">
@@ -105,6 +106,7 @@
 <ul><li><b>Unity:</b> kọ Android App Bundle (.aab), lo IL2CPP pẹ̀lú ARM64 tí a ti mú ṣiṣẹ́ (Google Play ń béèrè àtìlẹ́yìn 64-bit), kí o sì ṣètò API level tó kéré jù tí kò yọ àwọn fóònù kúrò ju ohun tó pọndandan lọ. Tí build rẹ bá tóbi, lo Play Asset Delivery dípò ìgbàsílẹ̀ ńlá kan ṣoṣo.</li><li><b>Unreal Engine:</b> ṣe package fún Android gẹ́gẹ́ bí App Bundle pẹ̀lú arm64, ṣàyẹ̀wò àwọn ìpele target àti minimum SDK nínú Project Settings, kí o sì jẹ́ kí ìgbàsílẹ̀ àkọ́kọ́ kéré nípa gbígbé àkóónú àṣàyàn sínú asset packs.</li><li><b>Godot:</b> lo Android export template pẹ̀lú Gradle build tí a mú ṣiṣẹ́ kí o sì export gẹ́gẹ́ bí AAB. Rí i dájú pé arm64-v8a wà nínú rẹ̀, kí o sì dán renderer wò lórí fóònù tí kò lágbára, nítorí pé àwọn ẹ̀rọ kan ń mú Compatibility renderer dáadáa ju Forward+ tàbí Mobile lọ.</li><li><b>Gbogbo engine:</b> fojú sí API level tí Google Play ń béèrè lọ́wọ́lọ́wọ́ fún àwọn áàpù tuntun, kí o sì fọwọ́ sí i pẹ̀lú Play App Signing.</li></ul>
 
 <p>Lẹ́yìn gbígbé e sókè, ṣí Device catalog nínú Play Console láti rí iye ẹ̀rọ tí build rẹ ń ṣe àtìlẹ́yìn fún. Tí ìpín ńlá bá wà tí a yọ kúrò, tún un ṣe kí àwọn olùdánwò tó dé.</p>
+
 </section>
 
 <section id="setup">
@@ -113,6 +115,7 @@
 
 <ol><li>Ṣẹ̀dá tàbí ṣí track ìdánwò àdáni: Test and release, lẹ́yìn náà Testing, lẹ́yìn náà Closed testing.</li><li>Fi àwọn orílẹ̀-èdè tí àwọn olùdánwò rẹ ń gbé kún un.</li><li>Fi àwọn olùdánwò kún un pẹ̀lú àtòjọ ímeèlì tàbí Google Group. Pẹ̀lú Tester Exchange, fi testerexchange-testers@googlegroups.com kún un.</li><li>Gbé .aab sókè, fi release ránṣẹ́ fún àyẹ̀wò, kí o sì dúró títí yóò fi hàn Published.</li><li>Pín ìjápọ̀ opt-in. Ní ìgbà àkọ́kọ́, ó lè gba wákàtí díẹ̀ kí ó tó bẹ̀rẹ̀ sí ṣiṣẹ́.</li></ol>
 <p>Tí àwọn olùdánwò bá sọ pé &quot;app not available&quot;, wo ìtọ́sọ́nà lórí ṣíṣe àtúnṣe rẹ̀. Ó bo àwọn àkọọ́lẹ̀ tí kò tọ́, àwọn orílẹ̀-èdè àti àwọn track tí a kò tíì ṣe àtẹ̀jáde.</p>
+
 </section>
 
 <section id="players">
@@ -121,12 +124,14 @@
 <ul><li><b>Ọjọ́ 1 sí 3:</b> parí ẹ̀kọ́ ìbẹ̀rẹ̀ àti ìpele àkọ́kọ́. Ròyìn ohunkóhun tó dà wọ́n lọ́kàn rú.</li><li><b>Ọjọ́ 4 sí 7:</b> ṣeré ìgbà kúkúrú kan lójoojúmọ́; dán àwọn ètò, ohùn, ìṣàkóso àti dídúró (pause) wò.</li><li><b>Ọjọ́ 8 sí 11:</b> dán build tuntun pẹ̀lú àwọn àtúnṣe wò; tún ìpele kan ṣe láti rí bóyá ó dára sí i.</li><li><b>Ọjọ́ 12 sí 14:</b> ṣeré àkóónú tó le jù tó wà, kí o sì ròyìn ìjàǹbá (crash), ìdádúró (lag) tàbí bátìrì tó ń tán yá.</li></ul>
 
 <p>Tí eré rẹ bá ní àwọn ẹ̀bùn ojoojúmọ́, ìpèníjà ojoojúmọ́ kúkúrú tàbí ipò kíákíá, darí àwọn olùdánwò sí i. Ó bá ìlù ojoojúmọ́ mu lọ́nà àdánidá.</p>
+
 </section>
 
 <section id="engage">
 <h2>Fi ìkópa hàn</h2>
 
 <ul><li>Gbé ó kéré tán àtúnṣe kan jáde nígbà ìdánwò náà, tó bá ṣeé ṣe méjì. Àtúnṣe ìjàǹbá tí a ròyìn ni ìtàn tó dára jù fún fọ́ọ̀mù production.</li><li>Lo Android vitals àti pre-launch report nínú Play Console láti rí àwọn ìjàǹbá àti ANR lórí àwọn ẹ̀rọ gidi.</li><li>Kó èsì àkọsílẹ̀ jọ nínú fọ́ọ̀mù tó rọrùn: àwòṣe ẹ̀rọ, ohun tí wọ́n ṣe, ohun tó ṣẹlẹ̀.</li><li>Tọ́jú àkọsílẹ̀ àwọn olùdánwò tó ń ṣiṣẹ́ lójoojúmọ́, àwọn ìgbà ìṣeré, àwọn àṣìṣe tí a rí àti àwọn build tí a gbé jáde.</li></ul>
+
 
 
 </section>
@@ -138,11 +143,13 @@
 
 
 
+
 </section>
 
 <section id="testers">
 <h2>Rírí àwọn ẹni tó tó láti ṣeré</h2>
 <p>Béèrè fún olùdánwò 15 dípò 12, nítorí pé àwọn ẹni tó ń ṣeré máa ń fi eré sílẹ̀ kíákíá. Tester Exchange ń fi àwọn ènìyàn gidi ránṣẹ́ tí wọ́n ń ṣeré lórí fóònù Android tiwọn, ó sì fi ìlò ojoojúmọ́ olùdánwò kọ̀ọ̀kan hàn: $19.99 fún 12, $29.99 fún 15 tàbí $59.99 fún 25, a san lẹ́ẹ̀kan. O tún lè jèrè olùdánwò lọ́fẹ̀ẹ́ nípa dídán àwọn áàpù àti eré àwọn olùṣẹ̀dá mìíràn wò ní https://testerexchange.com/earn.</p>
+
 
 
 

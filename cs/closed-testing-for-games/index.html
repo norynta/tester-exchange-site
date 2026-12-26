@@ -97,6 +97,7 @@
 <ul><li><b>Kompatibilita zařízení:</b> testeři vidí „vaše zařízení není kompatibilní“ a nemohou instalovat.</li><li><b>Velikost stahování:</b> velké první stahování přes mobilní data testery odradí.</li><li><b>Délka hraní:</b> nikdo nebude dva týdny každý den hrát dvacetiminutový level.</li><li><b>Nedostatek obsahu:</b> ukázka s jedním levelem vám třetí den dojde.</li></ul>
 
 
+
 </section>
 
 <section id="build">
@@ -105,6 +106,7 @@
 <ul><li><b>Unity:</b> sestavte Android App Bundle (.aab), použijte IL2CPP se zapnutým ARM64 (Google Play vyžaduje podporu 64bitů) a nastavte minimální úroveň API tak, aby nevyřadila víc telefonů, než je nutné. Pokud je build velký, použijte Play Asset Delivery místo jednoho obřího stahování.</li><li><b>Unreal Engine:</b> zabalte pro Android jako App Bundle s arm64, zkontrolujte cílovou a minimální úroveň SDK v nastavení projektu a první stahování zmenšete přesunutím volitelného obsahu do balíčků assetů.</li><li><b>Godot:</b> použijte exportní šablonu pro Android se zapnutým sestavením Gradle a exportujte jako AAB. Ujistěte se, že je zahrnuto arm64-v8a, a vyzkoušejte renderer na slabším telefonu, protože některá zařízení zvládají renderer Compatibility lépe než Forward+ nebo Mobile.</li><li><b>Všechny enginy:</b> cílte na úroveň API, kterou Google Play aktuálně vyžaduje u nových aplikací, a podepisujte pomocí Play App Signing.</li></ul>
 
 <p>Po nahrání otevřete v Play Console Katalog zařízení (Device catalog) a zjistěte, kolik zařízení váš build podporuje. Pokud je velká část vyloučena, opravte to dřív, než dorazí testeři.</p>
+
 </section>
 
 <section id="setup">
@@ -113,6 +115,7 @@
 
 <ol><li>Vytvořte nebo otevřete uzavřenou stopu: Testování a vydání (Test and release), poté Testování, Uzavřené testování.</li><li>Přidejte země, kde žijí vaši testeři.</li><li>Přidejte testery pomocí seznamu e-mailů nebo Google Group. S Tester Exchange přidejte testerexchange-testers@googlegroups.com.</li><li>Nahrajte .aab, odešlete vydání ke kontrole a počkejte, až bude ve stavu Publikováno.</li><li>Sdílejte odkaz pro přihlášení. Poprvé může trvat několik hodin, než začne fungovat.</li></ol>
 <p>Pokud testeři hlásí „aplikace není k dispozici“, přečtěte si návod, jak to opravit. Řeší špatné účty, země a nepublikované stopy.</p>
+
 </section>
 
 <section id="players">
@@ -121,12 +124,14 @@
 <ul><li><b>Dny 1 až 3:</b> dokončit tutoriál a první level. Nahlásit vše, co je nejasné.</li><li><b>Dny 4 až 7:</b> hrát jednu krátkou relaci denně; vyzkoušet nastavení, zvuk, ovládání a pauzu.</li><li><b>Dny 8 až 11:</b> vyzkoušet nový build s opravami; znovu zahrát level a posoudit, zda je lepší.</li><li><b>Dny 12 až 14:</b> hrát nejtěžší dostupný obsah a hlásit pády, sekání nebo vybíjení baterie.</li></ul>
 
 <p>Pokud má vaše hra denní odměny, krátkou denní výzvu nebo rychlý režim, nasměrujte na ně testery. Přirozeně zapadá do denního rytmu.</p>
+
 </section>
 
 <section id="engage">
 <h2>Doložte zapojení</h2>
 
 <ul><li>Vydejte během testu alespoň jednu aktualizaci, ideálně dvě. Oprava nahlášeného pádu je nejlepší příběh pro formulář o produkci.</li><li>Použijte Android vitals a předstartovní report (pre-launch report) v Play Console k nalezení pádů a ANR na skutečných zařízeních.</li><li>Sbírejte písemnou zpětnou vazbu v jednoduchém formuláři: model zařízení, co tester dělal, co se stalo.</li><li>Veďte záznam o denně aktivních testerech, relacích, nalezených chybách a vydaných buildech.</li></ul>
+
 
 
 </section>
@@ -138,11 +143,13 @@
 
 
 
+
 </section>
 
 <section id="testers">
 <h2>Jak sehnat dost hráčů</h2>
 <p>Žádejte 15 testerů místo 12, protože někteří hráči od her odpadají rychle. Tester Exchange posílá skutečné lidi, kteří hrají na vlastních telefonech s Androidem, a u každého testera ukazuje denní používání: 19,99 $ za 12, 29,99 $ za 15 nebo 59,99 $ za 25, placeno jednorázově. Testery můžete získat i zdarma testováním aplikací a her jiných vývojářů na https://testerexchange.com/earn.</p>
+
 
 
 

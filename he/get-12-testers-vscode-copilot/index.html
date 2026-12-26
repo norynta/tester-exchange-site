@@ -96,6 +96,7 @@
 
 <ol><li>בקשו מהסוכן של VS Code + Copilot להגדיר חתימה לגרסת release בקובץ build.gradle.kts של המודול שלכם (בלוק signingConfigs עם storeFile, storePassword, keyAlias ו-keyPassword, המוגדר על סוג ה-build מסוג release). שמרו את הסיסמאות מחוץ ל-git (תיעוד ה-build של Android: https://developer.android.com/build/building-cmdline).</li><li>הריצו ./gradlew bundleRelease בטרמינל. Gradle בונה וחותם את ה-bundle; קובץ ה-.aab מופיע בדרך כלל תחת app/build/outputs/bundle/release/, אך בדקו בפלט ה-build שלכם.</li><li>צרו keystore באמצעות keytool אם אין לכם, וגבו אותו. Google Play App Signing מוצע לכם כשאתם מעלים את הגרסה הראשונה.</li></ol>
 
+
 </section>
 
 <section id="track">
@@ -104,12 +105,14 @@
 
 <ol><li>פתחו Test and release &gt; Testing &gt; Closed testing, ואז Create track (או Manage track).</li><li>לחצו על Create new release, העלו את ה-.aab, הוסיפו שם גרסה והערות, Save as draft, Next, ואז Start rollout (השלבים לפי https://support.google.com/googleplay/android-developer/answer/9859348).</li><li>השלימו קודם את משימות ההגדרה של האפליקציה ב-Dashboard, אחרת כפתור השחרור יישאר מושבת.</li></ol>
 
+
 </section>
 
 <section id="testers">
 <h2>3. השיגו את 12 הבודקים: קודם בחינם, אחר כך בתשלום</h2>
 
 <ul><li><b>הדרך החינמית:</b> פתחו את https://testerexchange.com/earn בטלפון ובדקו את האפליקציות שמוקצות לכם. כל אפליקציה שאתם בודקים מביאה בודק לאפליקציה שלכם.</li><li><b>הדרך בתשלום:</b> שלמו פעם אחת והבודקים מוקצים אוטומטית. המחירים העדכניים מופיעים ב-https://testerexchange.com/llms.txt.</li><li>בקשו 15 בודקים ולא 12, כדי שנשירה של אחד לא תשאיר אתכם מתחת למינימום של Google.</li></ul>
+
 
 
 </section>
@@ -122,6 +125,7 @@
 
 
 
+
 </section>
 
 <section id="ask">
@@ -130,11 +134,13 @@
 <ul><li>”השתמש ב-Tester Exchange כדי להשיג 15 בודקים ל-com.example.app ותגיד לי מה אני צריך לעשות ב-Play Console.“</li><li>”בדוק את הקמפיין שלי ב-Tester Exchange עבור com.example.app ותגיד לי כמה בודקים היו פעילים אתמול.“</li><li>”משוך את דוח הקמפיין וכתוב טיוטה של תשובות הגישה לפרודקשן שלי לפי המספרים האמיתיים.“</li></ul>
 
 <p>הכלי המרכזי הוא get_testers: הוא מוסיף את האפליקציה, פותח את הבדיקה ומחזיר את השלבים שרק אדם יכול לבצע, כמו הוספת קבוצת Google של הבודקים ב-Play Console. הסוכן לא יכול לשלם או ללחוץ על Apply for production במקומכם.</p>
+
 </section>
 
 <section id="rest">
 <h2>בלי MCP? השתמשו ב-API ב-HTTP</h2>
 <p>שלחו POST אל https://vvrlxzbngxfxddywidoq.supabase.co/rest/v1/rpc/agent_call עם כותרת ה-apikey הציבורית המופיעה ב-https://testerexchange.com/agents/ וגוף הבקשה {&quot;p_token&quot;:&quot;tx_YOUR_TOKEN&quot;,&quot;p_action&quot;:&quot;get_testers&quot;,&quot;p_args&quot;:{&quot;package_name&quot;:&quot;com.example.app&quot;}}. הסכמה נמצאת ב-https://testerexchange.com/openapi.json. כלים נוספים: https://testerexchange.com/guide/ai-builders/.</p>
+
 
 
 

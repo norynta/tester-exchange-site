@@ -96,6 +96,7 @@
 
 <ol><li>Gemini CLIのエージェントに、モジュールの build.gradle.kts でリリース署名を設定してもらいます（storeFile、storePassword、keyAlias、keyPassword を持つ signingConfigs ブロックを、release ビルドタイプに設定）。パスワードはgitに含めないでください（Androidのビルドドキュメント：https://developer.android.com/build/building-cmdline）。</li><li>ターミナルで ./gradlew bundleRelease を実行します。Gradleがバンドルをビルドして署名します。通常 .aab は app/build/outputs/bundle/release/ に生成されますが、実際のビルド出力で確認してください。</li><li>キーストアがない場合は keytool で作成し、バックアップを取ってください。Google Play App Signingは、最初のリリースをアップロードするときに案内されます。</li></ol>
 
+
 </section>
 
 <section id="track">
@@ -104,12 +105,14 @@
 
 <ol><li>［テストとリリース］&gt;［テスト］&gt;［クローズドテスト］を開き、［トラックを作成］（または［トラックを管理］）を選びます。</li><li>［新しいリリースを作成］をクリックし、.aab をアップロードして、リリース名とリリースノートを入力し、［下書きを保存］、［次へ］、［ロールアウトを開始］の順に進みます（手順は https://support.google.com/googleplay/android-developer/answer/9859348 より）。</li><li>先にダッシュボードでアプリのセットアップタスクを完了してください。完了していないとリリースボタンが無効のままです。</li></ol>
 
+
 </section>
 
 <section id="testers">
 <h2>3. 12人のテスターを獲得する：まず無料、次に有料</h2>
 
 <ul><li><b>無料ルート：</b> スマートフォンで https://testerexchange.com/earn を開き、割り当てられたアプリをテストします。テストしたアプリ1つにつき、あなたのアプリに1人のテスターが付きます。</li><li><b>有料ルート：</b> 一度支払えば、テスターが自動的に割り当てられます。現在の料金は https://testerexchange.com/llms.txt に掲載されています。</li><li>1人が抜けてもGoogleの最低人数を下回らないよう、12人ではなく15人を依頼しましょう。</li></ul>
+
 
 
 </section>
@@ -122,6 +125,7 @@
 
 
 
+
 </section>
 
 <section id="ask">
@@ -130,11 +134,13 @@
 <ul><li>「Tester Exchangeを使って com.example.app のテスターを15人獲得し、Play Consoleで自分がやるべきことを教えて。」</li><li>「com.example.app のTester Exchangeキャンペーンを確認して、昨日アクティブだったテスターの人数を教えて。」</li><li>「キャンペーンレポートを取得して、実際の数字をもとに本番アクセス申請の回答案を作成して。」</li></ul>
 
 <p>主なツールは get_testers です。アプリを追加してテストを開き、テスターのGoogleグループをPlay Consoleに追加するなど、人間にしかできない手順を返します。エージェントが代わりに支払ったり、［本番環境へのアクセスを申請］をクリックしたりすることはできません。</p>
+
 </section>
 
 <section id="rest">
 <h2>MCPを使わない場合：HTTP API</h2>
 <p>https://vvrlxzbngxfxddywidoq.supabase.co/rest/v1/rpc/agent_call に、https://testerexchange.com/agents/ に記載の公開 apikey ヘッダーと、ボディ {&quot;p_token&quot;:&quot;tx_YOUR_TOKEN&quot;,&quot;p_action&quot;:&quot;get_testers&quot;,&quot;p_args&quot;:{&quot;package_name&quot;:&quot;com.example.app&quot;}} でPOSTします。スキーマは https://testerexchange.com/openapi.json にあります。その他のツール：https://testerexchange.com/guide/ai-builders/。</p>
+
 
 
 

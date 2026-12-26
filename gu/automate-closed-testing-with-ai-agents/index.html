@@ -96,6 +96,7 @@
 <ul><li><b>Agent કરી શકે:</b> તમારી ઍપ ઉમેરવી, tester campaign ખોલવી, તમારી ક્રેડિટ લાગુ કરવી, કેટલા testers સક્રિય છે તે તપાસવું, campaign થોભાવવી કે બંધ કરવી, રોજની પ્રવૃત્તિનો રિપોર્ટ કાઢવો અને તેના આધારે production access જવાબોનો ડ્રાફ્ટ બનાવવામાં મદદ કરવી.</li><li><b>માણસે કરવું પડે:</b> Play Console માં closed track પર testers નું Google Group ઉમેરવું, release publish કરવી, ક્રેડિટ માટે ચૂકવણી કરવી (checkout હંમેશાં માણસના બ્રાઉઝરમાં થાય છે) અને Apply for production ક્લિક કરવું.</li><li><b>કોઈ ઓટોમેટ ન કરી શકે:</b> 14 દિવસનો સાચો ઉપયોગ. એ સાચા લોકો પોતાના Android ફોન પર કરે છે, અને Google ના નિયમનો આખો હેતુ એ જ છે.</li></ul>
 
 
+
 </section>
 
 <section id="token">
@@ -103,6 +104,7 @@
 
 
 <ol><li>https://testerexchange.com/api પર સાઇન ઇન કરો.</li><li>Personal token બનાવો. તે tx_ થી શરૂ થાય છે. તેને હમણાં જ કૉપિ કરો અને પાસવર્ડની જેમ સાચવો.</li><li>Tokens ગમે ત્યારે રદ કરી શકાય છે. Token campaigns પર ક્રેડિટ ખર્ચી શકે છે, પણ ચૂકવણી, પૈસા ઉપાડવા કે તમારું એકાઉન્ટ કાઢી નાખવું કરી શકતો નથી.</li></ol>
+
 
 </section>
 
@@ -116,12 +118,14 @@
 
 
 
+
 </section>
 
 <section id="tool">
 <h2>3. શરૂ કરવા માટેનું એક tool: get_testers</h2>
 <p>આખી tool યાદી શીખવાની જરૂર નથી. મુખ્ય tool <b>get_testers(package_name, name?)</b> છે. એક કૉલ તમારી ઍપ ઉમેરે છે, તેનો test ખોલે છે, તમારી ક્રેડિટ લાગુ કરે છે અને તમારી પ્રગતિ તથા ફક્ત માણસ કરી શકે એવાં પગલાં (જેમ કે Play Console માં Google Group ઉમેરવું) પાછાં આપે છે. પ્રગતિ તપાસવા ગમે ત્યારે ફરી કૉલ કરો.</p>
 <p>વિગતો માટે બીજા tools છે: my_apps, campaign_report (testers, રોજની પ્રવૃત્તિ, feedback અને production-access ડેટા), add_testers, set_campaign_status (થોભાવો, ફરી ચાલુ કરો કે બંધ કરો; વપરાયા વગરની ક્રેડિટ તમારા બૅલેન્સમાં પાછી જાય છે), share_kit અને buy_credits_links, જે માણસને ચૂકવણી કરવા માટે checkout લિંક આપે છે.</p>
+
 
 
 
@@ -133,12 +137,14 @@
 <ul><li>&quot;com.example.app માટે 15 testers મેળવ અને Play Console માં મારે શું કરવાનું છે તે કહે.&quot;</li><li>&quot;com.example.app માટે મારી Tester Exchange campaign તપાસ. આ અઠવાડિયે દરરોજ કેટલા testers સક્રિય હતા?&quot;</li><li>&quot;Campaign રિપોર્ટ કાઢ અને મારા production access જવાબોનો ડ્રાફ્ટ બનાવ. ફક્ત સાચા આંકડા વાપર.&quot;</li><li>&quot;Production access મંજૂર થઈ ગયું છે, હવે com.example.app ની campaign બંધ કર.&quot;</li></ul>
 
 <p>12 ને બદલે 15 testers માગો, જેથી કોઈ છોડી જાય તો પણ તમે Google ના લઘુતમથી નીચે ન જાઓ.</p>
+
 </section>
 
 <section id="http">
 <h2>Scripts અને CI માટે HTTP API</h2>
 <p>તમારું tool MCP સમજતું ન હોય તો HTTP endpoint વાપરો: POST https://vvrlxzbngxfxddywidoq.supabase.co/rest/v1/rpc/agent_call. Body JSON છે જેમાં p_token (તમારો tx_ token), p_action (દા.ત. help, my_apps કે start_campaign) અને p_args (દા.ત. package_name અને testers ની સંખ્યા) હોય છે. દસ્તાવેજોમાં બતાવેલો જાહેર apikey હેડર મોકલો.</p>
 <p>પહેલાં help action કૉલ કરો: તે દરેક action અને તેના arguments પાછા આપે છે. સંપૂર્ણ schema https://testerexchange.com/openapi.json પર છે, જે ChatGPT custom GPT actions અને બીજાં OpenAPI tools સાથે ચાલે છે.</p>
+
 
 
 
@@ -150,6 +156,7 @@
 
 
 
+
 </section>
 
 <section id="flow">
@@ -158,12 +165,14 @@
 
 <ol><li>તમે Play Console માં closed track પર તમારી પહેલી .aab અપલોડ કરો છો.</li><li>તમારો agent તમારા package name માટે get_testers કૉલ કરે છે અને કહે છે કે closed track પર Google Groups હેઠળ testerexchange-testers@googlegroups.com ઉમેરો.</li><li>તમે group ઉમેરો છો, save કરો છો, અને release publish થઈ છે તેની ખાતરી કરો છો.</li><li>ક્રેડિટ ઓછી હોય તો agent તમને checkout લિંક આપે છે. તમે ચૂકવો છો (12 testers માટે $19.99, 15 માટે $29.99, 25 માટે $59.99) અથવા https://testerexchange.com/earn પર બીજી ઍપ્સ ટેસ્ટ કરીને મફતમાં ક્રેડિટ કમાઓ છો.</li><li>સાચા testers 14 દિવસ સુધી તમારી ઍપ ઇન્સ્ટોલ કરીને વાપરે છે. તમારો agent રોજ પ્રગતિ તપાસે છે અને સક્રિય testers ઘટે તો ચેતવણી આપે છે.</li><li>દિવસ 15 એ agent campaign રિપોર્ટ કાઢે છે અને તમારા production access જવાબોનો ડ્રાફ્ટ બનાવે છે. તમે તે ચકાસો છો અને Apply for production ક્લિક કરો છો.</li></ol>
 
+
 </section>
 
 <section id="safety">
 <h2>સલામતી નોંધો</h2>
 
 <ul><li>Tokens ને git માં ન મૂકો. તેમને તમારા client ના secret store કે environment variable માં રાખો.</li><li>અમારી બાજુ tokens ફક્ત hashes તરીકે સંગ્રહાય છે અને દરેક એકાઉન્ટ દીઠ 10 સુધી મર્યાદિત છે. ન વપરાતો કોઈપણ token રદ કરો.</li><li>Production ફોર્મમાં agent જે લખે તે સબમિટ કરતાં પહેલાં વાંચો. Google તમારા test નું સાચું વર્ણન કરવાનું કહે છે.</li></ul>
+
 
 
 </section>

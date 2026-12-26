@@ -96,6 +96,7 @@
 <ul><li><b>Agent có thể:</b> thêm ứng dụng của bạn, mở chiến dịch tìm người thử nghiệm, áp dụng credit, kiểm tra có bao nhiêu người thử nghiệm đang hoạt động, tạm dừng hoặc đóng chiến dịch, lấy báo cáo hoạt động hằng ngày và giúp soạn câu trả lời xin quyền truy cập production dựa trên báo cáo đó.</li><li><b>Con người phải làm:</b> thêm Google Group của người thử nghiệm vào track thử nghiệm kín trong Play Console, xuất bản bản phát hành, thanh toán credit (việc thanh toán luôn diễn ra trong trình duyệt của một con người) và bấm Apply for production.</li><li><b>Không ai tự động hóa được:</b> 14 ngày sử dụng thật. Việc đó do người thật làm trên điện thoại Android của chính họ, và đó chính là mục đích của quy định Google.</li></ul>
 
 
+
 </section>
 
 <section id="token">
@@ -103,6 +104,7 @@
 
 
 <ol><li>Đăng nhập tại https://testerexchange.com/api.</li><li>Tạo một token cá nhân. Token bắt đầu bằng tx_. Hãy sao chép ngay và cất như một mật khẩu.</li><li>Token có thể bị thu hồi bất cứ lúc nào. Token có thể dùng credit cho các chiến dịch, nhưng không thể thanh toán, rút tiền hay xóa tài khoản của bạn.</li></ol>
+
 
 </section>
 
@@ -116,12 +118,14 @@
 
 
 
+
 </section>
 
 <section id="tool">
 <h2>3. Công cụ đầu tiên nên dùng: get_testers</h2>
 <p>Bạn không cần học hết danh sách công cụ. Công cụ chính là <b>get_testers(package_name, name?)</b>. Một lệnh gọi sẽ thêm ứng dụng, mở bài thử nghiệm, áp dụng credit và trả về tiến độ của bạn cùng các bước chỉ con người làm được, chẳng hạn thêm Google Group trong Play Console. Hãy gọi lại bất cứ lúc nào để kiểm tra tiến độ.</p>
 <p>Các công cụ khác lo phần chi tiết: my_apps, campaign_report (người thử nghiệm, hoạt động hằng ngày, phản hồi và dữ liệu xin quyền truy cập production), add_testers, set_campaign_status (tạm dừng, tiếp tục hoặc đóng; credit chưa dùng được trả lại số dư của bạn), share_kit và buy_credits_links, công cụ trả về liên kết thanh toán để con người trả tiền.</p>
+
 
 
 
@@ -133,12 +137,14 @@
 <ul><li>&quot;Get 15 testers for com.example.app and tell me what I need to do in Play Console.&quot;</li><li>&quot;Check my Tester Exchange campaign for com.example.app. How many testers were active each day this week?&quot;</li><li>&quot;Pull the campaign report and draft my production access answers. Use only the real numbers.&quot;</li><li>&quot;Close the campaign for com.example.app now that production access is approved.&quot;</li></ul>
 
 <p>Hãy yêu cầu 15 người thử nghiệm thay vì 12, để một người bỏ cuộc không kéo bạn xuống dưới mức tối thiểu của Google.</p>
+
 </section>
 
 <section id="http">
 <h2>HTTP API cho script và CI</h2>
 <p>Nếu công cụ của bạn không hỗ trợ MCP, hãy dùng endpoint HTTP: POST https://vvrlxzbngxfxddywidoq.supabase.co/rest/v1/rpc/agent_call. Body là JSON gồm p_token (token tx_ của bạn), p_action (ví dụ help, my_apps hoặc start_campaign) và p_args (ví dụ package_name và số lượng người thử nghiệm). Hãy gửi kèm header apikey công khai ghi trong tài liệu.</p>
 <p>Hãy gọi action help trước: nó trả về mọi action và tham số của chúng. Lược đồ đầy đủ nằm tại https://testerexchange.com/openapi.json, dùng được với action của custom GPT trong ChatGPT và các công cụ OpenAPI khác.</p>
+
 
 
 
@@ -150,6 +156,7 @@
 
 
 
+
 </section>
 
 <section id="flow">
@@ -158,12 +165,14 @@
 
 <ol><li>Bạn tải tệp .aab đầu tiên lên track thử nghiệm kín trong Play Console.</li><li>Agent của bạn gọi get_testers với package name của bạn và bảo bạn thêm testerexchange-testers@googlegroups.com vào mục Google Groups trên track thử nghiệm kín.</li><li>Bạn thêm nhóm, lưu lại, và đảm bảo bản phát hành đã được xuất bản.</li><li>Nếu bạn thiếu credit, agent đưa cho bạn liên kết thanh toán. Bạn trả tiền ($19.99 cho 12 người thử nghiệm, $29.99 cho 15, $59.99 cho 25) hoặc kiếm credit miễn phí bằng cách thử nghiệm ứng dụng khác tại https://testerexchange.com/earn.</li><li>Người thử nghiệm thật cài đặt và dùng ứng dụng của bạn trong 14 ngày. Agent của bạn kiểm tra tiến độ mỗi ngày và cảnh báo nếu số người hoạt động giảm.</li><li>Vào ngày thứ 15, agent lấy báo cáo chiến dịch và soạn câu trả lời xin quyền truy cập production. Bạn xem lại và bấm Apply for production.</li></ol>
 
+
 </section>
 
 <section id="safety">
 <h2>Lưu ý an toàn</h2>
 
 <ul><li>Đừng đưa token vào git. Hãy để chúng trong kho bí mật của client hoặc trong biến môi trường.</li><li>Phía chúng tôi chỉ lưu token dưới dạng hash và giới hạn tối đa 10 token cho mỗi tài khoản. Hãy thu hồi mọi token bạn không còn dùng.</li><li>Hãy đọc những gì agent viết trong biểu mẫu production trước khi gửi. Google yêu cầu bạn mô tả bài thử nghiệm một cách trung thực.</li></ul>
+
 
 
 </section>

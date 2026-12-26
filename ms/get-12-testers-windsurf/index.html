@@ -96,6 +96,7 @@
 
 <ol><li>Minta ejen Windsurf mengkonfigurasi penandatanganan keluaran dalam build.gradle.kts modul anda (blok signingConfigs dengan storeFile, storePassword, keyAlias dan keyPassword, ditetapkan pada build type release). Jangan simpan kata laluan dalam git (dokumen binaan Android: https://developer.android.com/build/building-cmdline).</li><li>Jalankan ./gradlew bundleRelease dalam terminal. Gradle membina dan menandatangani bundle; fail .aab biasanya muncul di bawah app/build/outputs/bundle/release/, tetapi semak output binaan anda sendiri.</li><li>Cipta keystore dengan keytool jika anda belum ada, dan buat sandaran. Google Play App Signing ditawarkan semasa anda memuat naik keluaran pertama.</li></ol>
 
+
 </section>
 
 <section id="track">
@@ -104,12 +105,14 @@
 
 <ol><li>Buka Test and release &gt; Testing &gt; Closed testing, kemudian Create track (atau Manage track).</li><li>Klik Create new release, muat naik .aab, tambah nama dan nota keluaran, Save as draft, Next, kemudian Start rollout (langkah daripada https://support.google.com/googleplay/android-developer/answer/9859348).</li><li>Lengkapkan dahulu tugasan persediaan aplikasi pada Dashboard, jika tidak butang keluaran kekal dilumpuhkan.</li></ol>
 
+
 </section>
 
 <section id="testers">
 <h2>3. Dapatkan 12 tester anda: percuma dahulu, berbayar kemudian</h2>
 
 <ul><li><b>Laluan percuma:</b> buka https://testerexchange.com/earn pada telefon anda dan uji aplikasi yang diberikan. Setiap aplikasi yang anda uji membawa seorang tester ke aplikasi anda.</li><li><b>Laluan berbayar:</b> bayar sekali dan tester ditugaskan secara automatik. Harga semasa disenaraikan di https://testerexchange.com/llms.txt.</li><li>Minta 15 tester dan bukannya 12 supaya seorang yang keluar tidak menjadikan anda di bawah minimum Google.</li></ul>
+
 
 
 </section>
@@ -122,6 +125,7 @@
 
 
 
+
 </section>
 
 <section id="ask">
@@ -130,11 +134,13 @@
 <ul><li>“Gunakan Tester Exchange untuk mendapatkan 15 tester bagi com.example.app dan beritahu saya apa yang perlu saya buat dalam Play Console.”</li><li>“Semak kempen Tester Exchange saya untuk com.example.app dan beritahu saya berapa ramai tester yang aktif semalam.”</li><li>“Ambil laporan kempen dan draf jawapan akses produksi saya daripada angka sebenar.”</li></ul>
 
 <p>Alat utamanya ialah get_testers: ia menambah aplikasi, membuka ujiannya dan memulangkan langkah yang hanya boleh dibuat oleh manusia, seperti menambah Google Group tester dalam Play Console. Ejen tidak boleh membayar atau mengklik Apply for production untuk anda.</p>
+
 </section>
 
 <section id="rest">
 <h2>Tiada MCP? Gunakan API HTTP</h2>
 <p>POST ke https://vvrlxzbngxfxddywidoq.supabase.co/rest/v1/rpc/agent_call dengan pengepala apikey awam yang disenaraikan di https://testerexchange.com/agents/ dan badan {&quot;p_token&quot;:&quot;tx_YOUR_TOKEN&quot;,&quot;p_action&quot;:&quot;get_testers&quot;,&quot;p_args&quot;:{&quot;package_name&quot;:&quot;com.example.app&quot;}}. Skemanya ada di https://testerexchange.com/openapi.json. Lebih banyak alat: https://testerexchange.com/guide/ai-builders/.</p>
+
 
 
 

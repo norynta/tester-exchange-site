@@ -96,6 +96,7 @@
 <ul><li><b>Agent umí:</b> přidat vaši aplikaci, otevřít kampaň s testery, uplatnit vaše kredity, zjistit, kolik testerů je aktivních, kampaň pozastavit nebo ukončit, stáhnout denní report aktivity a pomoci z něj sestavit odpovědi do formuláře o přístupu do produkce.</li><li><b>Člověk musí:</b> přidat Google Group testerů k uzavřené stopě v Play Console, publikovat vydání, zaplatit kredity (platba vždy probíhá v prohlížeči člověka) a kliknout na Požádat o produkci.</li><li><b>Nikdo nemůže zautomatizovat:</b> 14 dní skutečného používání. To dělají skuteční lidé na vlastních telefonech s Androidem, což je celý smysl pravidla Googlu.</li></ul>
 
 
+
 </section>
 
 <section id="token">
@@ -103,6 +104,7 @@
 
 
 <ol><li>Přihlaste se na https://testerexchange.com/api.</li><li>Vytvořte osobní token. Začíná na tx_. Hned ho zkopírujte a uložte jako heslo.</li><li>Tokeny lze kdykoli zrušit. Token může utrácet kredity na kampaně, ale nemůže platit, vybírat peníze ani smazat váš účet.</li></ol>
+
 
 </section>
 
@@ -116,12 +118,14 @@
 
 
 
+
 </section>
 
 <section id="tool">
 <h2>3. Jeden nástroj, od kterého začít: get_testers</h2>
 <p>Nemusíte se učit celý seznam nástrojů. Hlavní nástroj je <b>get_testers(package_name, name?)</b>. Jedno volání přidá vaši aplikaci, otevře její test, uplatní vaše kredity a vrátí průběh i kroky, které může udělat jen člověk, například přidání Google Group v Play Console. Kdykoli ho zavolejte znovu a zkontrolujte průběh.</p>
 <p>Podrobnosti pokrývají další nástroje: my_apps, campaign_report (testeři, denní aktivita, zpětná vazba a data pro přístup do produkce), add_testers, set_campaign_status (pozastavení, obnovení nebo ukončení; nevyužité kredity se vrátí na zůstatek), share_kit a buy_credits_links, který vrací odkazy k platbě pro člověka.</p>
+
 
 
 
@@ -133,12 +137,14 @@
 <ul><li>„Zajisti 15 testerů pro com.example.app a řekni mi, co musím udělat v Play Console.“</li><li>„Zkontroluj moji kampaň na Tester Exchange pro com.example.app. Kolik testerů bylo tento týden každý den aktivních?“</li><li>„Stáhni report kampaně a navrhni moje odpovědi pro přístup do produkce. Použij jen skutečná čísla.“</li><li>„Ukonči kampaň pro com.example.app, teď když je přístup do produkce schválen.“</li></ul>
 
 <p>Žádejte 15 testerů místo 12, aby vás jeden odpadlý nedostal pod minimum Googlu.</p>
+
 </section>
 
 <section id="http">
 <h2>HTTP API pro skripty a CI</h2>
 <p>Pokud váš nástroj MCP nepodporuje, použijte HTTP koncový bod: POST https://vvrlxzbngxfxddywidoq.supabase.co/rest/v1/rpc/agent_call. Tělo je JSON s p_token (váš token tx_), p_action (například help, my_apps nebo start_campaign) a p_args (například package_name a počet testerů). Pošlete veřejnou hlavičku apikey uvedenou v dokumentaci.</p>
 <p>Nejdřív zavolejte akci help: vrátí všechny akce a jejich argumenty. Úplné schéma je na https://testerexchange.com/openapi.json a funguje s akcemi vlastních GPT v ChatGPT i dalšími nástroji OpenAPI.</p>
+
 
 
 
@@ -150,6 +156,7 @@
 
 
 
+
 </section>
 
 <section id="flow">
@@ -158,12 +165,14 @@
 
 <ol><li>Nahrajete první .aab na uzavřenou stopu v Play Console.</li><li>Váš agent zavolá get_testers pro název balíčku a řekne vám, ať u uzavřené stopy v části Google Groups přidáte testerexchange-testers@googlegroups.com.</li><li>Přidáte skupinu, uložíte a ověříte, že je vydání publikováno.</li><li>Pokud nemáte kredity, agent vám dá odkaz k platbě. Zaplatíte (19,99 $ za 12 testerů, 29,99 $ za 15, 59,99 $ za 25) nebo získáte kredity zdarma testováním cizích aplikací na https://testerexchange.com/earn.</li><li>Skuteční testeři aplikaci 14 dní instalují a používají. Váš agent denně kontroluje průběh a upozorní vás, když aktivních testerů ubývá.</li><li>Patnáctý den agent stáhne report kampaně a navrhne odpovědi pro přístup do produkce. Zkontrolujete je a kliknete na Požádat o produkci.</li></ol>
 
+
 </section>
 
 <section id="safety">
 <h2>Bezpečnostní poznámky</h2>
 
 <ul><li>Tokeny nedávejte do gitu. Uložte je do úložiště tajných údajů svého klienta nebo do proměnné prostředí.</li><li>U nás se tokeny ukládají pouze jako hashe a na účet jich může být nejvýše 10. Token, který nepoužíváte, zrušte.</li><li>Než formulář pro produkci odešlete, přečtěte si, co do něj agent napsal. Google po vás chce, abyste test popsali pravdivě.</li></ul>
+
 
 
 </section>

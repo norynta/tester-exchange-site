@@ -96,6 +96,7 @@
 <ul><li><b>Kaya ng agent:</b> idagdag ang app mo, magbukas ng tester campaign, gamitin ang credits mo, tingnan kung ilang testers ang aktibo, i-pause o isara ang campaign, kunin ang daily-activity report at tumulong mag-draft ng mga sagot sa production access mula rito.</li><li><b>Kailangang gawin ng tao:</b> idagdag sa closed track sa Play Console ang Google Group ng testers, i-publish ang release, magbayad para sa credits (laging sa browser ng tao ang checkout) at i-click ang Apply for production.</li><li><b>Walang makakapag-automate:</b> ang 14 na araw ng totoong paggamit. Totoong tao sa sarili nilang Android phones ang gumagawa nito, at iyon mismo ang punto ng patakaran ng Google.</li></ul>
 
 
+
 </section>
 
 <section id="token">
@@ -103,6 +104,7 @@
 
 
 <ol><li>Mag-sign in sa https://testerexchange.com/api.</li><li>Gumawa ng personal token. Nagsisimula ito sa tx_. Kopyahin ito ngayon at itago na parang password.</li><li>Puwedeng i-revoke ang mga token anumang oras. Kaya ng token na gumastos ng credits sa campaigns, pero hindi ito makakabayad, makakapag-withdraw ng pera o makakapagbura ng account mo.</li></ol>
+
 
 </section>
 
@@ -116,12 +118,14 @@
 
 
 
+
 </section>
 
 <section id="tool">
 <h2>3. Ang isang tool na uunahin: get_testers</h2>
 <p>Hindi mo kailangang aralin ang buong listahan ng tools. Ang pangunahing tool ay <b>get_testers(package_name, name?)</b>. Sa isang tawag, idinadagdag nito ang app mo, binubuksan ang test, ginagamit ang credits mo at ibinabalik ang progress mo kasama ang mga hakbang na tao lang ang makakagawa, tulad ng pagdaragdag ng Google Group sa Play Console. Tawagin ulit ito anumang oras para tingnan ang progress.</p>
 <p>Sakop ng ibang tools ang mga detalye: my_apps, campaign_report (testers, daily activity, feedback at production-access data), add_testers, set_campaign_status (pause, resume o close; bumabalik sa balance mo ang hindi nagamit na credits), share_kit at buy_credits_links, na nagbabalik ng checkout links para bayaran ng tao.</p>
+
 
 
 
@@ -133,12 +137,14 @@
 <ul><li>&quot;Kumuha ng 15 testers para sa com.example.app at sabihin sa akin kung ano ang kailangan kong gawin sa Play Console.&quot;</li><li>&quot;Tingnan ang Tester Exchange campaign ko para sa com.example.app. Ilang testers ang aktibo bawat araw ngayong linggo?&quot;</li><li>&quot;Kunin ang campaign report at i-draft ang mga sagot ko sa production access. Gamitin lang ang totoong numero.&quot;</li><li>&quot;Isara ang campaign para sa com.example.app dahil na-approve na ang production access.&quot;</li></ul>
 
 <p>Humingi ng 15 testers sa halip na 12, para hindi ka maibaba ng isang dropout sa minimum ng Google.</p>
+
 </section>
 
 <section id="http">
 <h2>HTTP API para sa scripts at CI</h2>
 <p>Kung hindi marunong ng MCP ang tool mo, gamitin ang HTTP endpoint: POST https://vvrlxzbngxfxddywidoq.supabase.co/rest/v1/rpc/agent_call. JSON ang body, na may p_token (ang tx_ token mo), p_action (halimbawa help, my_apps o start_campaign) at p_args (halimbawa package_name at bilang ng testers). Ipadala ang public apikey header na nakasaad sa docs.</p>
 <p>Tawagin muna ang help action: ibinabalik nito ang lahat ng actions at ang mga argument nila. Nasa https://testerexchange.com/openapi.json ang buong schema, na gumagana sa ChatGPT custom GPT actions at iba pang OpenAPI tools.</p>
+
 
 
 
@@ -150,6 +156,7 @@
 
 
 
+
 </section>
 
 <section id="flow">
@@ -158,12 +165,14 @@
 
 <ol><li>Ina-upload mo ang una mong .aab sa closed track sa Play Console.</li><li>Tinatawag ng agent mo ang get_testers para sa package name mo at sinasabihan kang idagdag ang testerexchange-testers@googlegroups.com sa ilalim ng Google Groups sa closed track.</li><li>Idinadagdag mo ang group, nagse-save, at tinitiyak mong published ang release.</li><li>Kung kulang ang credits mo, bibigyan ka ng agent ng checkout link. Magbabayad ka ($19.99 para sa 12 testers, $29.99 para sa 15, $59.99 para sa 25) o kikita ka ng credits nang libre sa pag-test ng ibang apps sa https://testerexchange.com/earn.</li><li>Ini-install at ginagamit ng totoong testers ang app mo sa loob ng 14 na araw. Sinusuri ng agent mo ang progress araw-araw at binababalaan ka kapag bumaba ang aktibong testers.</li><li>Sa day 15, kinukuha ng agent ang campaign report at dina-draft ang mga sagot mo sa production access. Rerepasuhin mo ang mga ito at i-click ang Apply for production.</li></ol>
 
+
 </section>
 
 <section id="safety">
 <h2>Mga paalala sa seguridad</h2>
 
 <ul><li>Huwag ilagay ang tokens sa git. Ilagay ang mga ito sa secret store ng client mo o sa environment variable.</li><li>Hash lang ang itinatago naming anyo ng tokens at hanggang 10 kada account ang limitasyon. I-revoke ang anumang token na hindi mo na ginagamit.</li><li>Basahin ang isinulat ng agent sa production form mo bago ka mag-submit. Hinihingi ng Google na ilarawan mo nang tapat ang test mo.</li></ul>
+
 
 
 </section>

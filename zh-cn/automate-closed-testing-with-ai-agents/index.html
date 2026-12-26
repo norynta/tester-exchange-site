@@ -96,6 +96,7 @@
 <ul><li><b>智能体可以：</b>添加你的应用、开启测试人员活动、使用你的积分、查看有多少测试人员处于活跃状态、暂停或关闭活动、获取每日活动报告，并据此协助起草正式版访问申请的回答。</li><li><b>必须由人来做：</b>在 Play Console 中把测试人员的 Google Group 添加到封闭式测试轨道、发布版本、为积分付款（结账始终在真人的浏览器中完成），以及点击“申请正式版访问权限”。</li><li><b>谁也无法自动化：</b>14 天的真实使用。这要由真人在自己的 Android 手机上完成，这正是 Google 这条规则的意义所在。</li></ul>
 
 
+
 </section>
 
 <section id="token">
@@ -103,6 +104,7 @@
 
 
 <ol><li>在 https://testerexchange.com/api 登录。</li><li>创建个人令牌。它以 tx_ 开头。请立即复制，并像保管密码一样妥善保存。</li><li>令牌可以随时撤销。令牌可以用积分开展活动，但无法付款、提现或删除你的账号。</li></ol>
+
 
 </section>
 
@@ -116,12 +118,14 @@
 
 
 
+
 </section>
 
 <section id="tool">
 <h2>3. 先从一个工具开始：get_testers</h2>
 <p>你不需要学会整个工具列表。主要的工具是 <b>get_testers(package_name, name?)</b>。一次调用就能添加你的应用、开启测试、使用你的积分，并返回你的进度，以及只有人才能完成的步骤，例如在 Play Console 中添加 Google Group。随时可以再次调用它来查看进度。</p>
 <p>其他工具负责处理细节：my_apps、campaign_report（测试人员、每日活动、反馈和正式版访问数据）、add_testers、set_campaign_status（暂停、恢复或关闭；未用完的积分会退回你的余额）、share_kit，以及 buy_credits_links（返回结账链接，由真人付款）。</p>
+
 
 
 
@@ -133,12 +137,14 @@
 <ul><li>“为 com.example.app 获取 15 名测试人员，并告诉我在 Play Console 中需要做什么。”</li><li>“查看我在 Tester Exchange 上 com.example.app 的活动。这周每天有多少测试人员处于活跃状态？”</li><li>“拉取活动报告并起草我的正式版访问申请回答。只使用真实数据。”</li><li>“正式版访问权限已获批准，现在关闭 com.example.app 的活动。”</li></ul>
 
 <p>请要 15 名测试人员而不是 12 名，这样有人退出也不会让你低于 Google 的最低要求。</p>
+
 </section>
 
 <section id="http">
 <h2>适用于脚本和 CI 的 HTTP API</h2>
 <p>如果你的工具不支持 MCP，请使用 HTTP 端点：POST https://vvrlxzbngxfxddywidoq.supabase.co/rest/v1/rpc/agent_call。请求体为 JSON，包含 p_token（你的 tx_ 令牌）、p_action（例如 help、my_apps 或 start_campaign）和 p_args（例如 package_name 和测试人员数量）。请发送文档中列出的公开 apikey 请求头。</p>
 <p>请先调用 help 操作：它会返回所有操作及其参数。完整的 schema 位于 https://testerexchange.com/openapi.json，可用于 ChatGPT 自定义 GPT 操作和其他 OpenAPI 工具。</p>
+
 
 
 
@@ -150,6 +156,7 @@
 
 
 
+
 </section>
 
 <section id="flow">
@@ -158,12 +165,14 @@
 
 <ol><li>你在 Play Console 中把第一个 .aab 上传到封闭式测试轨道。</li><li>你的智能体针对你的包名调用 get_testers，并提示你在封闭式测试轨道的“Google Groups”下添加 testerexchange-testers@googlegroups.com。</li><li>你添加该群组并保存，确保版本已发布。</li><li>如果积分不足，智能体会给你一个结账链接。你可以付款（12 名测试人员 $19.99，15 名 $29.99，25 名 $59.99），或者在 https://testerexchange.com/earn 测试其他应用来免费赚取积分。</li><li>真人测试人员安装并使用你的应用 14 天。你的智能体每天检查进度，并在活跃测试人员减少时提醒你。</li><li>第 15 天，智能体拉取活动报告并起草你的正式版访问申请回答。你审核后，点击“申请正式版访问权限”。</li></ol>
 
+
 </section>
 
 <section id="safety">
 <h2>安全提示</h2>
 
 <ul><li>不要把令牌提交到 git。请放在客户端的密钥存储或环境变量中。</li><li>我们这边只以哈希形式保存令牌，且每个账号最多 10 个。请撤销不再使用的令牌。</li><li>提交前，请检查智能体在你的正式版申请表中写了什么。Google 要求你如实描述你的测试。</li></ul>
+
 
 
 </section>

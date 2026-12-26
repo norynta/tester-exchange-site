@@ -68,3 +68,5 @@ pre{background:var(--surface);border:1px solid var(--line);border-radius:10px;pa
 .ans .hint{color:var(--muted);font-size:14px;margin:0 0 8px;white-space:normal}.ans .draft{color:var(--ink)}.ans .draft:empty{display:none}
 #out>p>button{font:inherit;font-size:14px;background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:4px 12px;color:var(--ink);cursor:pointer}
 @media (max-width:560px){header select{font-size:16px;min-height:40px;max-width:120px}header a,footer a{display:inline-flex;align-items:center;min-height:44px}footer{gap:0 20px}.toc a{display:block;padding:8px 0}.toc li{padding-block:0}.ans button,#out>p>button{min-height:40px}th{font-size:14px}details{padding:6px 2px}summary{min-height:44px;align-items:center}.ghost{min-height:36px;min-width:60px}}
+/* Keep the guide's language selector on screen even with fallback fonts. */
+@media(max-width:370px){header{gap:6px;flex-wrap:wrap}header select{margin-inline-start:auto;max-width:110px}header .brand{font-size:16px}}

@@ -97,6 +97,7 @@
 <ul><li><b>Device compatibility:</b> Tester များက &quot;your device isn't compatible&quot; ဟု မြင်ပြီး install မလုပ်နိုင်ပါ။</li><li><b>Download အရွယ်အစား:</b> mobile data ဖြင့် ပထမဆုံး download ကြီးမားလျှင် tester များ စိတ်ပျက်သွားသည်။</li><li><b>Session ကြာချိန်:</b> နှစ်ပတ်တိုင်တိုင် နေ့တိုင်း မိနစ် ၂၀ ကြာသော level ကို ဘယ်သူမျှ မကစားပါ။</li><li><b>Content ကွာဟချက်:</b> level တစ်ခုတည်းပါသော vertical slice ဖြင့် တတိယနေ့လောက်တွင် လုပ်စရာ ကုန်သွားသည်။</li></ul>
 
 
+
 </section>
 
 <section id="build">
@@ -105,6 +106,7 @@
 <ul><li><b>Unity:</b> Android App Bundle (.aab) ကို build လုပ်ပါ၊ ARM64 ဖွင့်ထားသော IL2CPP ကို သုံးပါ (Google Play က 64-bit ပံ့ပိုးမှု လိုအပ်သည်)၊ ပြီးလျှင် လိုအပ်သည်ထက် ဖုန်းများစွာကို မဖယ်ထုတ်သော minimum API level ကို သတ်မှတ်ပါ။ Build ကြီးလျှင် download ကြီးတစ်ခုအစား Play Asset Delivery ကို သုံးပါ။</li><li><b>Unreal Engine:</b> arm64 ပါသော App Bundle အဖြစ် Android အတွက် package လုပ်ပါ၊ Project Settings ရှိ target နှင့် minimum SDK level များကို စစ်ပါ၊ ရွေးချယ်နိုင်သော content ကို asset pack များသို့ ရွှေ့ပြီး ပထမ download ကို သေးအောင်ထားပါ။</li><li><b>Godot:</b> Gradle build ဖွင့်ထားသော Android export template ကို သုံးပြီး AAB အဖြစ် export လုပ်ပါ။ arm64-v8a ပါဝင်ကြောင်း သေချာစေပြီး low-end ဖုန်းတစ်လုံးပေါ်တွင် renderer ကို စမ်းပါ၊ အဘယ်ကြောင့်ဆိုသော် device အချို့သည် Forward+ သို့မဟုတ် Mobile ထက် Compatibility renderer ကို ပိုကောင်းစွာ ကိုင်တွယ်နိုင်သည်။</li><li><b>Engine အားလုံး:</b> Google Play က အက်ပ်အသစ်များအတွက် လက်ရှိ လိုအပ်သော API level ကို target လုပ်ပြီး Play App Signing ဖြင့် sign လုပ်ပါ။</li></ul>
 
 <p>Upload လုပ်ပြီးနောက် သင့် build က device မည်မျှကို ပံ့ပိုးသည်ကို ကြည့်ရန် Play Console ရှိ Device catalog ကိုဖွင့်ပါ။ အပုံကြီးကို ဖယ်ထုတ်ထားလျှင် tester များ မရောက်မီ ပြင်ပါ။</p>
+
 </section>
 
 <section id="setup">
@@ -113,6 +115,7 @@
 
 <ol><li>Closed track ကို ဖန်တီးပါ သို့မဟုတ် ဖွင့်ပါ: Test and release → Testing → Closed testing။</li><li>သင့် tester များ နေထိုင်ရာ နိုင်ငံများကို ထည့်ပါ။</li><li>Email list သို့မဟုတ် Google Group ဖြင့် tester များကို ထည့်ပါ။ Tester Exchange ဖြင့်ဆိုလျှင် testerexchange-testers@googlegroups.com ကို ထည့်ပါ။</li><li>.aab ကို upload လုပ်ပြီး release ကို review သို့ ပို့ကာ Published ပြသည်အထိ စောင့်ပါ။</li><li>Opt-in link ကို မျှဝေပါ။ ပထမအကြိမ်တွင် အလုပ်လုပ်စတင်ရန် နာရီများစွာ ကြာနိုင်သည်။</li></ol>
 <p>Tester များက &quot;app not available&quot; ဟု ပြောလျှင် ၎င်းကို ပြင်ဆင်ရန် လမ်းညွှန်ကို ကြည့်ပါ။ Account မှားခြင်း၊ နိုင်ငံနှင့် မ publish ရသေးသော track များကို ဖုံးအုပ်ထားသည်။</p>
+
 </section>
 
 <section id="players">
@@ -121,12 +124,14 @@
 <ul><li><b>ရက် ၁ မှ ၃:</b> tutorial နှင့် ပထမ level ကို ပြီးအောင်လုပ်ပါ။ ရှုပ်ထွေးသည့်အရာများကို သတင်းပို့ပါ။</li><li><b>ရက် ၄ မှ ၇:</b> တစ်နေ့လျှင် session တိုတစ်ခု ကစားပါ၊ setting များ၊ အသံ၊ controls နှင့် pause လုပ်ခြင်းတို့ကို စမ်းကြည့်ပါ။</li><li><b>ရက် ၈ မှ ၁၁:</b> ပြင်ဆင်ပြီး build အသစ်ကို စမ်းပါ၊ level တစ်ခုကို ပြန်ကစားပြီး ပိုကောင်းလာမလာ ကြည့်ပါ။</li><li><b>ရက် ၁၂ မှ ၁၄:</b> ရရှိနိုင်သမျှ အခက်ခဲဆုံး content ကို ကစားပြီး crash၊ lag သို့မဟုတ် battery ကုန်မှုကို သတင်းပို့ပါ။</li></ul>
 
 <p>သင့် game တွင် နေ့စဉ်ဆုလာဘ်၊ နေ့စဉ်စိန်ခေါ်မှုတိုတစ်ခု သို့မဟုတ် mode မြန်တစ်ခု ရှိလျှင် tester များကို ထိုနေရာသို့ ညွှန်ပါ။ နေ့စဉ်စည်းချက်နှင့် သဘာဝကျစွာ ကိုက်ညီသည်။</p>
+
 </section>
 
 <section id="engage">
 <h2>Engagement ကို ပြသပါ</h2>
 
 <ul><li>Test အတွင်း update အနည်းဆုံးတစ်ခု ship လုပ်ပါ၊ နှစ်ခုဆိုလျှင် ပိုကောင်းသည်။ သတင်းပို့ထားသော crash တစ်ခုကို ပြင်ခြင်းသည် production form အတွက် အကောင်းဆုံး ဇာတ်လမ်းဖြစ်သည်။</li><li>တကယ့် device များပေါ်ရှိ crash နှင့် ANR များကို ရှာရန် Play Console ရှိ Android vitals နှင့် pre-launch report ကို သုံးပါ။</li><li>Device model၊ သူတို့ ဘာလုပ်ခဲ့သည်၊ ဘာဖြစ်ခဲ့သည်ဟူသော ရိုးရှင်းသည့် form တစ်ခုဖြင့် ရေးသားထားသော feedback ကို စုဆောင်းပါ။</li><li>နေ့စဉ်တက်ကြွသော tester များ၊ session များ၊ တွေ့ရှိသော bug များနှင့် ship လုပ်ခဲ့သော build များကို မှတ်တမ်းတင်ထားပါ။</li></ul>
+
 
 
 </section>
@@ -138,11 +143,13 @@
 
 
 
+
 </section>
 
 <section id="testers">
 <h2>ကစားသမား လုံလောက်စွာ ရယူခြင်း</h2>
 <p>၁၂ ယောက်အစား ၁၅ ယောက်ကို တောင်းပါ၊ အဘယ်ကြောင့်ဆိုသော် ကစားသမားအချို့ game မှ အမြန်ထွက်သွားတတ်သောကြောင့်ဖြစ်သည်။ Tester Exchange က ကိုယ်ပိုင် Android ဖုန်းများပေါ်တွင် ကစားပေးသော လူအစစ်များကို ပို့ပေးပြီး tester တစ်ယောက်စီ၏ နေ့စဉ်အသုံးပြုမှုကို ပြသသည်: ၁၂ ယောက်ကို $19.99၊ ၁၅ ယောက်ကို $29.99 သို့မဟုတ် ၂၅ ယောက်ကို $59.99၊ တစ်ကြိမ်သာ ပေးရသည်။ https://testerexchange.com/earn တွင် အခြား developer များ၏ app နှင့် game များကို စမ်းသပ်ပြီး tester များကို အခမဲ့လည်း ရယူနိုင်သည်။</p>
+
 
 
 

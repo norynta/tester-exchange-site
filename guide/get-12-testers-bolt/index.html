@@ -43,6 +43,7 @@
 
 
 
+
 </section>
 
 <section id="wrap">
@@ -51,6 +52,7 @@
 
 <ol><li>Get the project code out of Bolt (GitHub sync or download) and open it on your computer. Install Node.js and Android Studio.</li><li>Choose an application ID like com.yourname.yourapp. It must be unique and it can never be changed after you upload to Google Play.</li><li>Run npx cap add android once, then npx cap sync android after every web build.</li><li>Open the Android project (npx cap open android) and create a signing key in Android Studio: Build, Generate Signed Bundle / APK, Android App Bundle. Keep the key file and passwords safe; you need them for every update.</li><li>Test the .aab on a real phone before you upload it.</li></ol>
 <p>Give the app something a plain website does not: working offline pages, native share, notifications or at least a good mobile layout and a real purpose. Google can reject apps that only repackage a website without added value.</p><pre class="prompt" tabindex="0">This is a web app I want to publish on Google Play. Add Capacitor: install @capacitor/core, @capacitor/cli and @capacitor/android, create capacitor.config.ts with appId com.yourname.yourapp (lowercase, permanent), appName and webDir set to my build output folder, and make sure npm run build writes to that folder. Give me the exact commands to run on my computer: npx cap add android, npx cap sync android, npx cap open android. Then list the Android Studio steps to create a signing key and build a signed Android App Bundle (.aab). Do not change app features.</pre><p><button type="button" class="ghost" data-copy="This is a web app I want to publish on Google Play. Add Capacitor: install @capacitor/core, @capacitor/cli and @capacitor/android, create capacitor.config.ts with appId com.yourname.yourapp (lowercase, permanent), appName and webDir set to my build output folder, and make sure npm run build writes to that folder. Give me the exact commands to run on my computer: npx cap add android, npx cap sync android, npx cap open android. Then list the Android Studio steps to create a signing key and build a signed Android App Bundle (.aab). Do not change app features." onclick="navigator.clipboard&&navigator.clipboard.writeText(this.dataset.copy);var t=this.textContent;this.textContent='Copied';setTimeout(()=>this.textContent=t,1500)">Copy</button></p>
+
 </section>
 
 <section id="closed">
@@ -59,12 +61,14 @@
 
 <ol><li>In Play Console, create the app (name, default language, app or game, free or paid) and fill in the declarations Google asks for.</li><li>Open Test and release, then Testing, then Closed testing. Create a release and upload your signed .aab file.</li><li>Under Testers, add an email list or a Google Group. If you use Tester Exchange, the group to add is testerexchange-testers@googlegroups.com and we add our testers to it.</li><li>Check Countries / regions includes the countries your testers live in.</li><li>Send the release for review. When the app status is Published, share the opt-in link; each tester must open it and accept.</li><li>Keep at least 12 testers opted in for 14 consecutive days. Aim for 15 so one dropout does not move your date.</li><li>When the Dashboard shows the Apply for production button, apply and answer the three parts of the form.</li></ol>
 <p>No friends with Android phones? Tester Exchange gives you real people on their own phones, each day they open your app is recorded, and dropouts are replaced. You can also test other developers' apps free at https://testerexchange.com/earn and each app you test brings a tester to yours.</p><p>People find an app by the words in its store page. Once your app is live, Play Console shows the search terms they used. <a href="https://norynta.com/play-listing-rewrite/?utm_source=testerexchange&amp;utm_campaign=get-12-testers-bolt">Check your title and descriptions against those terms and Google’s limits</a>. Your text stays on your device. The check is free, the rewrite help costs $19 once. It cannot promise a higher rank. It is made by us.</p><div class="cta pitch"><span>Recruit Android testers and follow their progress. Pay once or earn credits by testing other apps.</span><a class="btn" href="https://testerexchange.com/?lang=en&amp;testers=12#buy">Get 12 testers</a></div>
+
 </section>
 
 <section id="mistakes">
 <h2>Common mistakes</h2>
 
 <ul><li>Do not use the Play Console &quot;internal testing&quot; track for the 12-tester requirement. It has to be a closed (or equivalent) test with 12 testers opted in.</li><li>Do not change the application ID after the first upload. A new ID is a new app and restarts the 14 days.</li><li>Do not hand testers a debug build or an .apk. Upload a signed .aab to the track so testers install from Google Play.</li><li>Make sure the app does real work on first launch. Testers who see a blank page or login wall they cannot pass will not keep using it.</li><li>Plan for 15 testers, not 12: dropouts before day 14 push the date back.</li></ul>
+
 
 
 </section>

@@ -96,6 +96,7 @@
 <ul><li>Is the release on the closed track Published, not In review or Draft?</li><li>Is the tester's email (or your Google Group) on that same closed track?</li><li>Did the tester open the opt-in link and tap to become a tester?</li><li>Is the tester signed in to Google Play with that same Google Account?</li><li>Is the tester's country selected for the app?</li><li>Does the tester's phone meet your minimum Android version and device requirements?</li><li>Has it been a few hours since the first publish?</li><li>Did you send the closed test link, not the internal one, and has the tester left your internal test?</li></ul>
 
 
+
 </section>
 
 <section id="published">
@@ -105,11 +106,13 @@
 
 
 
+
 </section>
 
 <section id="wait">
 <h2>2. It was published minutes ago</h2>
 <p>Google notes that after the first publish the test link can take several hours to become available, and later changes can also take several hours. If everything else is right, wait half a day before changing anything. Changing settings repeatedly can trigger new reviews and add delay.</p>
+
 
 
 
@@ -122,12 +125,14 @@
 
 
 
+
 </section>
 
 <section id="account">
 <h2>4. Wrong Google Account on the phone</h2>
 <p>This is the most common cause with friends and family. The tester gave you their work email, or the phone has two Google Accounts and the Play Store is using the other one.</p>
 <p>Ask the tester to open the Play Store, tap their profile picture and check which account is active. The opt-in link must be opened while signed in to the account on your list, in the same browser profile. Then they install from the Play Store on the phone with that account. If needed, add their other address to your list too.</p>
+
 
 
 
@@ -139,12 +144,14 @@
 
 
 
+<p><a href="https://reachwren.norynta.com/tools/google-play-tester-invite?utm_source=testerexchange&amp;utm_medium=guide&amp;utm_campaign=app-not-available-for-testers">Write a closed testing invitation</a>. Our free Reachwren tool checks the link format and drafts a message with one task to try. You send it yourself.</p>
 </section>
 
 <section id="country">
 <h2>6. Country or device not supported</h2>
 <p>If the tester's country isn't in your Countries / regions list, the app won't be available to them. Add the country; Google says country changes apply across all tracks.</p>
 <p>&quot;Your device isn't compatible&quot; usually means your minimum SDK, required features (for example a camera or specific CPU architecture) or device exclusions rule out that phone. Check the Device catalog in Play Console. Games built only for 64-bit ARM, or with high minimum Android versions, often hit this. If Play Console warns that &quot;Required hardware feature declarations are restricting your app's availability&quot;, a permission or a fixed screen orientation may have added a requirement you never wrote. For each feature your app can work without, add a line such as &lt;uses-feature android:name=&quot;android.hardware.screen.portrait&quot; android:required=&quot;false&quot; /&gt; to the manifest and upload a new release. The Device catalog shows which declaration excludes a phone.</p>
+
 
 
 
@@ -156,11 +163,13 @@
 
 
 
+
 </section>
 
 <section id="cache">
 <h2>8. Play Store is showing an old state</h2>
 <p>If all of the above is right, ask the tester to close the Play Store, clear its cache in Android Settings, and try again. Opening the opt-in link in Chrome on the phone rather than inside another app's built-in browser also helps.</p>
+
 
 
 
@@ -172,6 +181,7 @@
 
 
 <div class="cta pitch"><span>Recruit Android testers and follow their progress. Pay once or earn credits by testing other apps.</span><a class="btn" href="https://testerexchange.com/?lang=en&amp;testers=12#buy">Get 12 testers</a></div>
+
 </section>
 
 <section id="faq"><h2>Frequently asked questions</h2>

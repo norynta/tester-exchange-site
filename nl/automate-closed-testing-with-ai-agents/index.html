@@ -96,6 +96,7 @@
 <ul><li><b>Een agent kan:</b> je app toevoegen, een testcampagne openen, je credits inzetten, nagaan hoeveel testers actief zijn, een campagne pauzeren of sluiten, het rapport met dagelijkse activiteit ophalen en helpen om daarmee antwoorden voor productietoegang te schrijven.</li><li><b>Een mens moet:</b> de Google Group van de testers toevoegen aan de track voor gesloten tests in Play Console, de release publiceren, credits betalen (afrekenen gebeurt altijd in de browser van een persoon) en op Productietoegang aanvragen klikken.</li><li><b>Niemand kan automatiseren:</b> de 14 dagen echt gebruik. Dat doen echte mensen op hun eigen Android-telefoon, en dat is precies de bedoeling van de regel van Google.</li></ul>
 
 
+
 </section>
 
 <section id="token">
@@ -103,6 +104,7 @@
 
 
 <ol><li>Log in op https://testerexchange.com/api.</li><li>Maak een persoonlijk token aan. Het begint met tx_. Kopieer het nu en bewaar het als een wachtwoord.</li><li>Tokens kun je op elk moment intrekken. Met een token kun je credits uitgeven aan campagnes, maar niet betalen, geld opnemen of je account verwijderen.</li></ol>
+
 
 </section>
 
@@ -116,12 +118,14 @@
 
 
 
+
 </section>
 
 <section id="tool">
 <h2>3. De ene tool om mee te beginnen: get_testers</h2>
 <p>Je hoeft niet de hele lijst met tools te leren. De hoofdtool is <b>get_testers(package_name, name?)</b>. Met één aanroep voeg je je app toe, open je de test, zet je je credits in en krijg je je voortgang terug, plus de stappen die alleen een mens kan doen, zoals de Google Group toevoegen in Play Console. Roep hem op elk moment opnieuw aan om de voortgang te bekijken.</p>
 <p>Andere tools dekken de details: my_apps, campaign_report (testers, dagelijkse activiteit, feedback en gegevens voor productietoegang), add_testers, set_campaign_status (pauzeren, hervatten of sluiten; ongebruikte credits gaan terug naar je saldo), share_kit en buy_credits_links, dat afreken-links teruggeeft die een mens betaalt.</p>
+
 
 
 
@@ -133,12 +137,14 @@
 <ul><li>&quot;Zorg voor 15 testers voor com.example.app en vertel me wat ik in Play Console moet doen.&quot;</li><li>&quot;Controleer mijn Tester Exchange-campagne voor com.example.app. Hoeveel testers waren er deze week elke dag actief?&quot;</li><li>&quot;Haal het campagnerapport op en schrijf een concept van mijn antwoorden voor productietoegang. Gebruik alleen de echte cijfers.&quot;</li><li>&quot;Sluit de campagne voor com.example.app nu productietoegang is goedgekeurd.&quot;</li></ul>
 
 <p>Vraag om 15 testers in plaats van 12, zodat een afhaker je niet onder het minimum van Google brengt.</p>
+
 </section>
 
 <section id="http">
 <h2>HTTP-API voor scripts en CI</h2>
 <p>Spreekt je tool geen MCP, gebruik dan het HTTP-endpoint: POST https://vvrlxzbngxfxddywidoq.supabase.co/rest/v1/rpc/agent_call. De body is JSON met p_token (je tx_-token), p_action (bijvoorbeeld help, my_apps of start_campaign) en p_args (bijvoorbeeld een package_name en een aantal testers). Stuur de openbare apikey-header mee die in de documentatie staat.</p>
 <p>Roep eerst de actie help aan: die geeft alle acties en hun argumenten terug. Het volledige schema staat op https://testerexchange.com/openapi.json, dat werkt met acties van aangepaste GPT's in ChatGPT en andere OpenAPI-tools.</p>
+
 
 
 
@@ -150,6 +156,7 @@
 
 
 
+
 </section>
 
 <section id="flow">
@@ -158,12 +165,14 @@
 
 <ol><li>Je uploadt je eerste .aab naar de track voor gesloten tests in Play Console.</li><li>Je agent roept get_testers aan voor je pakketnaam en zegt dat je testerexchange-testers@googlegroups.com moet toevoegen bij Google Groups in de track voor gesloten tests.</li><li>Jij voegt de groep toe, slaat op en zorgt dat de release is gepubliceerd.</li><li>Heb je te weinig credits, dan geeft de agent je een afreken-link. Je betaalt ($19.99 voor 12 testers, $29.99 voor 15, $59.99 voor 25) of verdient gratis credits door andere apps te testen op https://testerexchange.com/earn.</li><li>Echte testers installeren je app en gebruiken hem 14 dagen. Je agent controleert dagelijks de voortgang en waarschuwt je als het aantal actieve testers daalt.</li><li>Op dag 15 haalt de agent het campagnerapport op en schrijft een concept van je antwoorden voor productietoegang. Jij leest ze na en klikt op Productietoegang aanvragen.</li></ol>
 
+
 </section>
 
 <section id="safety">
 <h2>Veiligheidstips</h2>
 
 <ul><li>Houd tokens buiten git. Bewaar ze in de geheimenopslag van je client of in een omgevingsvariabele.</li><li>Wij bewaren tokens alleen als hash en je kunt er maximaal 10 per account hebben. Trek elk token in dat je niet meer gebruikt.</li><li>Lees wat de agent in je formulier voor productie schrijft voordat je het verstuurt. Google vraagt je je test naar waarheid te beschrijven.</li></ul>
+
 
 
 </section>

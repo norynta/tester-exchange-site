@@ -96,6 +96,7 @@
 <ul><li><b>סוכן יכול:</b> להוסיף את האפליקציה שלכם, לפתוח קמפיין בודקים, להפעיל את הקרדיטים שלכם, לבדוק כמה בודקים פעילים, להשהות או לסגור קמפיין, לשלוף את דוח הפעילות היומית ולעזור לנסח תשובות לגישה לייצור על בסיסו.</li><li><b>אדם חייב:</b> להוסיף את ה-Google Group של הבודקים למסלול הסגור ב-Play Console, לפרסם את הגרסה, לשלם על קרדיטים (התשלום תמיד מתבצע בדפדפן של אדם) וללחוץ על Apply for production.</li><li><b>אף אחד לא יכול לאוטומט:</b> את 14 הימים של שימוש אמיתי. את זה עושים אנשים אמיתיים בטלפוני Android שלהם, וזו כל המטרה של הכלל של Google.</li></ul>
 
 
+
 </section>
 
 <section id="token">
@@ -103,6 +104,7 @@
 
 
 <ol><li>היכנסו בכתובת https://testerexchange.com/api.</li><li>צרו טוקן אישי. הוא מתחיל ב-tx_. העתיקו אותו עכשיו ושמרו אותו כמו סיסמה.</li><li>אפשר לבטל טוקנים בכל שלב. טוקן יכול להוציא קרדיטים על קמפיינים, אבל לא יכול לשלם, למשוך כסף או למחוק את החשבון.</li></ol>
+
 
 </section>
 
@@ -116,12 +118,14 @@
 
 
 
+
 </section>
 
 <section id="tool">
 <h2>3. הכלי היחיד להתחלה: get_testers</h2>
 <p>אין צורך ללמוד את כל רשימת הכלים. הכלי הראשי הוא <b>get_testers(package_name, name?)</b>. קריאה אחת מוסיפה את האפליקציה, פותחת את הבדיקה שלה, מפעילה את הקרדיטים שלכם ומחזירה את ההתקדמות יחד עם הצעדים שרק אדם יכול לבצע, כמו הוספת ה-Google Group ב-Play Console. אפשר לקרוא לו שוב בכל זמן כדי לבדוק התקדמות.</p>
 <p>שאר הכלים מכסים את הפרטים: my_apps, campaign_report (בודקים, פעילות יומית, משוב ונתוני גישה לייצור), add_testers, set_campaign_status (השהיה, חידוש או סגירה; קרדיטים שלא נוצלו חוזרים ליתרה שלכם), share_kit ו-buy_credits_links, שמחזיר קישורי תשלום שאדם צריך לשלם דרכם.</p>
+
 
 
 
@@ -133,12 +137,14 @@
 <ul><li>„Get 15 testers for com.example.app and tell me what I need to do in Play Console.”</li><li>„Check my Tester Exchange campaign for com.example.app. How many testers were active each day this week?”</li><li>„Pull the campaign report and draft my production access answers. Use only the real numbers.”</li><li>„Close the campaign for com.example.app now that production access is approved.”</li></ul>
 
 <p>בקשו 15 בודקים ולא 12, כדי שנשירה של בודק אחד לא תוריד אתכם מתחת למינימום של Google.</p>
+
 </section>
 
 <section id="http">
 <h2>API ב-HTTP לסקריפטים ול-CI</h2>
 <p>אם הכלי שלכם לא תומך ב-MCP, השתמשו בנקודת הקצה ב-HTTP: POST https://vvrlxzbngxfxddywidoq.supabase.co/rest/v1/rpc/agent_call. גוף הבקשה הוא JSON עם p_token (הטוקן tx_ שלכם), p_action (למשל help, my_apps או start_campaign) ו-p_args (למשל package_name ומספר בודקים). שלחו את כותרת apikey הציבורית שמופיעה בתיעוד.</p>
 <p>קראו קודם לפעולה help: היא מחזירה את כל הפעולות והארגומנטים שלהן. הסכמה המלאה נמצאת בכתובת https://testerexchange.com/openapi.json, והיא עובדת עם Actions של GPT מותאם אישית ב-ChatGPT ועם כלי OpenAPI אחרים.</p>
+
 
 
 
@@ -150,6 +156,7 @@
 
 
 
+
 </section>
 
 <section id="flow">
@@ -158,12 +165,14 @@
 
 <ol><li>אתם מעלים את קובץ ה-.aab הראשון למסלול הסגור ב-Play Console.</li><li>הסוכן קורא ל-get_testers עם שם החבילה שלכם ואומר לכם להוסיף את testerexchange-testers@googlegroups.com תחת Google Groups במסלול הסגור.</li><li>אתם מוסיפים את הקבוצה, שומרים ומוודאים שהגרסה פורסמה.</li><li>אם חסרים לכם קרדיטים, הסוכן נותן לכם קישור לתשלום. אתם משלמים ($19.99 על 12 בודקים, $29.99 על 15, $59.99 על 25) או צוברים קרדיטים בחינם בבדיקת אפליקציות אחרות בכתובת https://testerexchange.com/earn.</li><li>בודקים אמיתיים מתקינים את האפליקציה ומשתמשים בה 14 יום. הסוכן בודק התקדמות מדי יום ומתריע אם הבודקים הפעילים פוחתים.</li><li>ביום ה-15 הסוכן שולף את דוח הקמפיין ומנסח את התשובות לגישה לייצור. אתם בודקים אותן ולוחצים על Apply for production.</li></ol>
 
+
 </section>
 
 <section id="safety">
 <h2>הערות בטיחות</h2>
 
 <ul><li>לא לשמור טוקנים ב-git. שמרו אותם במאגר הסודות של הלקוח או במשתנה סביבה.</li><li>הטוקנים נשמרים אצלנו רק כגיבוב (hash) ומוגבלים ל-10 לחשבון. בטלו כל טוקן שאתם כבר לא משתמשים בו.</li><li>קראו מה הסוכן כותב בטופס הייצור לפני ששולחים. Google מבקשת שתתארו את הבדיקה בכנות.</li></ul>
+
 
 
 </section>

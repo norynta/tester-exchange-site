@@ -72,7 +72,7 @@
 <meta name="theme-color" content="#1f7a4d">
 <link rel="stylesheet" href="/static.css">
 <script defer src="/lp.js"></script>
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"Vytvořili jste Android aplikaci v VS Code + Copilotu? Získejte 12 testerů na 14 dní","description":"VS Code + Copilot umí napsat vaši Android aplikaci, ale Google Play stále potřebuje 12 testerů po dobu 14 dní. Sestavte AAB, spusťte uzavřené testování a získejte testery zdarma testováním aplikací, nebo za peníze, s konfigurací MCP pro VS Code + Copilot k okopírování.","inLanguage":"cs","datePublished":"2026-11-15","dateModified":"2026-11-15","author":{"@type":"Organization","name":"Tester Exchange","url":"https://testerexchange.com/"},"url":"https://testerexchange.com/cs/get-12-testers-vscode-copilot/","publisher":{"@type":"Organization","name":"Tester Exchange","url":"https://testerexchange.com/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Tester Exchange","item":"https://testerexchange.com/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://testerexchange.com/cs/"},{"@type":"ListItem","position":3,"name":"Vytvořili jste Android aplikaci v VS Code + Copilotu? Získejte 12 testerů na 14 dní","item":"https://testerexchange.com/cs/get-12-testers-vscode-copilot/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Může VS Code + Copilot dokončit 14denní test za mě?","acceptedAnswer":{"@type":"Answer","text":"Ne. Těch 14 dní vyžaduje skutečné lidi, kteří vaši aplikaci používají na vlastních telefonech s Androidem. VS Code + Copilot umí aplikaci sestavit a vést nastavení."}},{"@type":"Question","name":"Je Tester Exchange oficiální integrace VS Code + Copilotu?","acceptedAnswer":{"@type":"Answer","text":"Ne. Je to nezávislá služba, která funguje s jakýmkoli klientem podporujícím vzdálené MCP přes HTTP, což VS Code + Copilot umí."}},{"@type":"Question","name":"Kam patří AAB?","acceptedAnswer":{"@type":"Answer","text":"Nahrajte ho do vydání uzavřeného testování v Play Console a pak na tomto kanálu přidejte Google skupinu nebo seznam e-mailů svých testerů."}},{"@type":"Question","name":"Existuje bezplatný způsob, jak získat 12 testerů?","acceptedAnswer":{"@type":"Answer","text":"Ano. Testujte aplikace jiných vývojářů na https://testerexchange.com/earn ; každá aplikace, kterou otestujete, přivede testera k vaší."}}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"Vytvořili jste Android aplikaci v VS Code + Copilotu? Získejte 12 testerů na 14 dní","description":"VS Code + Copilot umí napsat vaši Android aplikaci, ale Google Play stále potřebuje 12 testerů po dobu 14 dní. Sestavte AAB, spusťte uzavřené testování a získejte testery zdarma testováním aplikací, nebo za peníze, s konfigurací MCP pro VS Code + Copilot k okopírování.","inLanguage":"cs","datePublished":"2026-11-15","dateModified":"2026-12-26","author":{"@type":"Organization","name":"Tester Exchange","url":"https://testerexchange.com/"},"url":"https://testerexchange.com/cs/get-12-testers-vscode-copilot/","publisher":{"@type":"Organization","name":"Tester Exchange","url":"https://testerexchange.com/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Tester Exchange","item":"https://testerexchange.com/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://testerexchange.com/cs/"},{"@type":"ListItem","position":3,"name":"Vytvořili jste Android aplikaci v VS Code + Copilotu? Získejte 12 testerů na 14 dní","item":"https://testerexchange.com/cs/get-12-testers-vscode-copilot/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Může VS Code + Copilot dokončit 14denní test za mě?","acceptedAnswer":{"@type":"Answer","text":"Ne. Těch 14 dní vyžaduje skutečné lidi, kteří vaši aplikaci používají na vlastních telefonech s Androidem. VS Code + Copilot umí aplikaci sestavit a vést nastavení."}},{"@type":"Question","name":"Je Tester Exchange oficiální integrace VS Code + Copilotu?","acceptedAnswer":{"@type":"Answer","text":"Ne. Je to nezávislá služba, která funguje s jakýmkoli klientem podporujícím vzdálené MCP přes HTTP, což VS Code + Copilot umí."}},{"@type":"Question","name":"Kam patří AAB?","acceptedAnswer":{"@type":"Answer","text":"Nahrajte ho do vydání uzavřeného testování v Play Console a pak na tomto kanálu přidejte Google skupinu nebo seznam e-mailů svých testerů."}},{"@type":"Question","name":"Existuje bezplatný způsob, jak získat 12 testerů?","acceptedAnswer":{"@type":"Answer","text":"Ano. Testujte aplikace jiných vývojářů na https://testerexchange.com/earn ; každá aplikace, kterou otestujete, přivede testera k vaší."}}]}]}</script>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "b9db98dae8fd4c5ebe9bcc8ed928623c"}'></script>
 <script defer src="/m.js" data-site="testerexchange.com"></script>
 </head>
@@ -119,12 +119,26 @@
 
 <section id="mcp">
 <h2>4. Propojte Tester Exchange s VS Code + Copilotem (volitelné)</h2>
-<p>Nejprve vytvořte API klíč na https://testerexchange.com/api. Poté vytvořte v projektu soubor .vscode/mcp.json (nebo použijte mcp.json v uživatelském profilu VS Code pro všechny projekty) s níže uvedenou konfigurací, ve formátu &quot;servers&quot; popsaném na https://testerexchange.com/agents/. Položka &quot;inputs&quot; způsobí, že se VS Code zeptá na váš klíč v poli pro heslo, takže se nezapíše do souboru ani se nedostane do gitu (dokumentace MCP ve VS Code: https://code.visualstudio.com/docs/copilot/customization/mcp-servers):</p>
-<p>{&quot;inputs&quot;:[{&quot;type&quot;:&quot;promptString&quot;,&quot;id&quot;:&quot;tx-key&quot;,&quot;description&quot;:&quot;Tester Exchange API key (tx_...)&quot;,&quot;password&quot;:true}],&quot;servers&quot;:{&quot;tester-exchange&quot;:{&quot;type&quot;:&quot;http&quot;,&quot;url&quot;:&quot;https://vvrlxzbngxfxddywidoq.supabase.co/functions/v1/mcp&quot;,&quot;headers&quot;:{&quot;Authorization&quot;:&quot;Bearer ${input:tx-key}&quot;}}}}</p>
-<p>Až se VS Code zeptá, vložte svůj klíč tx_. Copilot si vhodné nástroje vybere sám a při jejich zobrazení vás požádá o schválení; servery spravujete přes Chat: Open Customizations &gt; MCP Servers. Zásady organizace mohou servery MCP blokovat. Server je běžné MCP přes Streamable HTTP bez OAuth; veřejné nástroje (about, pricing, platform_stats) fungují bez klíče.</p>
+<p>Uložte konfiguraci jako .mcp.json do kořenové složky projektu. VS Code nepředá Copilotu servery, které vyžadují výzvu k zadání klíče.</p><pre class="prompt" dir="ltr" tabindex="0"><code>{
+  &quot;mcpServers&quot;: {
+    &quot;tester-exchange&quot;: {
+      &quot;type&quot;: &quot;http&quot;,
+      &quot;url&quot;: &quot;https://vvrlxzbngxfxddywidoq.supabase.co/functions/v1/mcp/oauth&quot;,
+      &quot;tools&quot;: [
+        &quot;about&quot;,
+        &quot;pricing&quot;,
+        &quot;my_apps&quot;,
+        &quot;campaign_report&quot;,
+        &quot;get_testers&quot;
+      ]
+    }
+  }
+}</code></pre>
+<button type="button" class="ghost" data-copied="Zkopírováno" onclick="const b=this,c=b.previousElementSibling.textContent;const select=()=>window.getSelection()?.selectAllChildren(b.previousElementSibling);if(navigator.clipboard)navigator.clipboard.writeText(c).then(()=>{b.textContent=b.dataset.copied},select);else select()">Kopírovat</button>
+<p><a href="https://testerexchange.com/agents/#copilot">OAuth / API</a> · <a href="https://code.visualstudio.com/docs/agents/reference/mcp-configuration" rel="noopener">VS Code MCP</a></p>
 
 
-
+<p>Přihlaste se přes OAuth a nejprve zkuste about. Nástroj get_testers může čerpat kredity.</p>
 
 </section>
 

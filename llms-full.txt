@@ -174,7 +174,7 @@ More tools are added regularly. Today:
 - Cursor: https://testerexchange.com/guide/get-12-testers-cursor/ - build the AAB with Gradle, then connect Tester Exchange to Cursor with .cursor/mcp.json.
 - Claude Code: https://testerexchange.com/guide/get-12-testers-claude-code/ - build the AAB with Gradle, then add Tester Exchange with one claude mcp add command.
 - Windsurf: https://testerexchange.com/guide/get-12-testers-windsurf/ - build the AAB with Gradle, then add Tester Exchange to ~/.codeium/windsurf/mcp_config.json.
-- VS Code + Copilot: https://testerexchange.com/guide/get-12-testers-vscode-copilot/ - build the AAB with Gradle, then add Tester Exchange to .vscode/mcp.json.
+- VS Code + Copilot: https://testerexchange.com/guide/get-12-testers-vscode-copilot/ - build the AAB with Gradle, then add Tester Exchange to .mcp.json.
 - Gemini CLI: https://testerexchange.com/guide/get-12-testers-gemini-cli/ - build the AAB with Gradle, then add Tester Exchange with one gemini mcp add command.
 
 ### The two routes to testers
@@ -2197,17 +2197,35 @@ From April 2027 Google Play asks for 3 foldable screenshots with every new app a
 
 ### 3. Get your 12 testers: free first, paid second
 
-- Free route: open https://testerexchange.com/earn on your phone and test the apps you are given. Each app you test brings a tester to yours.
-- Paid route: pay once and testers are assigned automatically. Current prices are listed at https://testerexchange.com/llms.txt.
-- Ask for 15 testers rather than 12 so one dropout can't leave you under Google's minimum.
+- Free route: test apps on your phone to earn credits at https://testerexchange.com/earn. A credit balance does not guarantee that anyone has installed your app.
+- Paid route: buy a pack for one app. Use the dashboard to check actual installations, and confirm opt-ins in Play Console. Current prices are listed at https://testerexchange.com/llms.txt.
+- Keep an eye on how many testers stay opted in. If the count falls below 12, check the continuous testing requirement in Play Console.
 
 ### 4. Connect Tester Exchange to VS Code + Copilot (optional)
 
-First create an API key at https://testerexchange.com/api. Then create .vscode/mcp.json in your project (or use the mcp.json in your VS Code user profile for all projects) with the config below, the "servers" format listed at https://testerexchange.com/agents/. The "inputs" entry makes VS Code ask for your key in a password prompt, so it is not written into the file or committed to git (VS Code's MCP docs: https://code.visualstudio.com/docs/copilot/customization/mcp-servers):
+Save this as .mcp.json in the project root, or merge the tester-exchange entry into your existing mcpServers object. VS Code skips servers that use input or command prompts when it forwards them to Copilot. This setup uses OAuth and keeps your key out of the file.
 
-{"inputs":[{"type":"promptString","id":"tx-key","description":"Tester Exchange API key (tx_...)","password":true}],"servers":{"tester-exchange":{"type":"http","url":"https://vvrlxzbngxfxddywidoq.supabase.co/functions/v1/mcp","headers":{"Authorization":"Bearer ${input:tx-key}"}}}}
+```json
+{
+  "mcpServers": {
+    "tester-exchange": {
+      "type": "http",
+      "url": "https://vvrlxzbngxfxddywidoq.supabase.co/functions/v1/mcp/oauth",
+      "tools": [
+        "about",
+        "pricing",
+        "my_apps",
+        "campaign_report",
+        "get_testers"
+      ]
+    }
+  }
+}
+```
 
-Paste your tx_ key when VS Code asks. Copilot chooses the relevant tools itself and asks you to approve them as they appear; manage servers through Chat: Open Customizations > MCP Servers. An organisation policy can block MCP servers. The server is plain MCP over Streamable HTTP without OAuth; the public tools (about, pricing, platform_stats) work without a key.
+https://testerexchange.com/agents/#copilot
+
+Select Copilot, open Chat → Open Customizations → MCP Servers and sign in when requested. Try about first. Use campaign_report to read an existing test. Check the app and tester count before approving get_testers because it can start a campaign and use credits.
 
 ### 5. Ask the agent
 
@@ -2229,7 +2247,7 @@ POST https://vvrlxzbngxfxddywidoq.supabase.co/rest/v1/rpc/agent_call with the pu
 
 **Where does the AAB go?** Upload it to a closed testing release in Play Console, then add your testers' Google Group or email list on that track.
 
-**Is there a free way to get the 12 testers?** Yes. Test other developers' apps at https://testerexchange.com/earn; each app you test brings a tester to yours.
+**Is there a free way to get the 12 testers?** Yes. Earn credits by testing apps at https://testerexchange.com/earn and use those credits to recruit testers. Track opt-ins in Play Console.
 
 ---
 

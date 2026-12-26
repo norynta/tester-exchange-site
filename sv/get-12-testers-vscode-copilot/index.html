@@ -72,7 +72,7 @@
 <meta name="theme-color" content="#1f7a4d">
 <link rel="stylesheet" href="/static.css">
 <script defer src="/lp.js"></script>
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"Byggde du din Android-app med VS Code + Copilot? Skaffa dina 12 testare i 14 dagar","description":"VS Code + Copilot kan skriva din Android-app, men Google Play kräver ändå 12 testare i 14 dagar. Bygg AAB, starta sluten testning och skaffa sedan testare gratis genom att testa appar eller betalt, med en MCP-konfiguration för VS Code + Copilot att kopiera.","inLanguage":"sv","datePublished":"2026-11-15","dateModified":"2026-11-15","author":{"@type":"Organization","name":"Tester Exchange","url":"https://testerexchange.com/"},"url":"https://testerexchange.com/sv/get-12-testers-vscode-copilot/","publisher":{"@type":"Organization","name":"Tester Exchange","url":"https://testerexchange.com/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Tester Exchange","item":"https://testerexchange.com/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://testerexchange.com/sv/"},{"@type":"ListItem","position":3,"name":"Byggde du din Android-app med VS Code + Copilot? Skaffa dina 12 testare i 14 dagar","item":"https://testerexchange.com/sv/get-12-testers-vscode-copilot/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Kan VS Code + Copilot genomföra 14-dagarstestet åt mig?","acceptedAnswer":{"@type":"Answer","text":"Nej. De 14 dagarna kräver riktiga människor som använder din app på sina egna Android-telefoner. VS Code + Copilot kan bygga appen och driva igenom inställningen."}},{"@type":"Question","name":"Är Tester Exchange en officiell VS Code + Copilot-integration?","acceptedAnswer":{"@type":"Answer","text":"Nej. Det är en oberoende tjänst som fungerar med alla klienter som stöder fjärr-MCP över HTTP, vilket VS Code + Copilot gör."}},{"@type":"Question","name":"Vart ska AAB-filen?","acceptedAnswer":{"@type":"Answer","text":"Ladda upp den i en release för sluten testning i Play Console och lägg sedan till testarnas Google-grupp eller e-postlista på det spåret."}},{"@type":"Question","name":"Finns det ett gratis sätt att få de 12 testarna?","acceptedAnswer":{"@type":"Answer","text":"Ja. Testa andra utvecklares appar på https://testerexchange.com/earn ; varje app du testar ger din app en testare."}}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"Byggde du din Android-app med VS Code + Copilot? Skaffa dina 12 testare i 14 dagar","description":"VS Code + Copilot kan skriva din Android-app, men Google Play kräver ändå 12 testare i 14 dagar. Bygg AAB, starta sluten testning och skaffa sedan testare gratis genom att testa appar eller betalt, med en MCP-konfiguration för VS Code + Copilot att kopiera.","inLanguage":"sv","datePublished":"2026-11-15","dateModified":"2026-12-26","author":{"@type":"Organization","name":"Tester Exchange","url":"https://testerexchange.com/"},"url":"https://testerexchange.com/sv/get-12-testers-vscode-copilot/","publisher":{"@type":"Organization","name":"Tester Exchange","url":"https://testerexchange.com/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Tester Exchange","item":"https://testerexchange.com/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://testerexchange.com/sv/"},{"@type":"ListItem","position":3,"name":"Byggde du din Android-app med VS Code + Copilot? Skaffa dina 12 testare i 14 dagar","item":"https://testerexchange.com/sv/get-12-testers-vscode-copilot/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Kan VS Code + Copilot genomföra 14-dagarstestet åt mig?","acceptedAnswer":{"@type":"Answer","text":"Nej. De 14 dagarna kräver riktiga människor som använder din app på sina egna Android-telefoner. VS Code + Copilot kan bygga appen och driva igenom inställningen."}},{"@type":"Question","name":"Är Tester Exchange en officiell VS Code + Copilot-integration?","acceptedAnswer":{"@type":"Answer","text":"Nej. Det är en oberoende tjänst som fungerar med alla klienter som stöder fjärr-MCP över HTTP, vilket VS Code + Copilot gör."}},{"@type":"Question","name":"Vart ska AAB-filen?","acceptedAnswer":{"@type":"Answer","text":"Ladda upp den i en release för sluten testning i Play Console och lägg sedan till testarnas Google-grupp eller e-postlista på det spåret."}},{"@type":"Question","name":"Finns det ett gratis sätt att få de 12 testarna?","acceptedAnswer":{"@type":"Answer","text":"Ja. Testa andra utvecklares appar på https://testerexchange.com/earn ; varje app du testar ger din app en testare."}}]}]}</script>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "b9db98dae8fd4c5ebe9bcc8ed928623c"}'></script>
 <script defer src="/m.js" data-site="testerexchange.com"></script>
 </head>
@@ -119,12 +119,26 @@
 
 <section id="mcp">
 <h2>4. Koppla Tester Exchange till VS Code + Copilot (valfritt)</h2>
-<p>Skapa först en API-nyckel på https://testerexchange.com/api. Skapa sedan .vscode/mcp.json i ditt projekt (eller använd mcp.json i din VS Code-användarprofil för alla projekt) med konfigurationen nedan, i &quot;servers&quot;-formatet som beskrivs på https://testerexchange.com/agents/. Posten &quot;inputs&quot; gör att VS Code ber om nyckeln i en lösenordsruta, så den skrivs inte in i filen eller checkas in i git (VS Codes MCP-dokumentation: https://code.visualstudio.com/docs/copilot/customization/mcp-servers):</p>
-<p>{&quot;inputs&quot;:[{&quot;type&quot;:&quot;promptString&quot;,&quot;id&quot;:&quot;tx-key&quot;,&quot;description&quot;:&quot;Tester Exchange API key (tx_...)&quot;,&quot;password&quot;:true}],&quot;servers&quot;:{&quot;tester-exchange&quot;:{&quot;type&quot;:&quot;http&quot;,&quot;url&quot;:&quot;https://vvrlxzbngxfxddywidoq.supabase.co/functions/v1/mcp&quot;,&quot;headers&quot;:{&quot;Authorization&quot;:&quot;Bearer ${input:tx-key}&quot;}}}}</p>
-<p>Klistra in din tx_-nyckel när VS Code frågar. Copilot väljer själv relevanta verktyg och ber dig godkänna dem när de dyker upp; hantera servrar via Chat: Open Customizations &gt; MCP Servers. En organisationspolicy kan blockera MCP-servrar. Servern är ren MCP över Streamable HTTP utan OAuth; de publika verktygen (about, pricing, platform_stats) fungerar utan nyckel.</p>
+<p>Spara konfigurationen som .mcp.json i projektets rotmapp. VS Code vidarebefordrar inte servrar som ber om en nyckel i en dialogruta till Copilot.</p><pre class="prompt" dir="ltr" tabindex="0"><code>{
+  &quot;mcpServers&quot;: {
+    &quot;tester-exchange&quot;: {
+      &quot;type&quot;: &quot;http&quot;,
+      &quot;url&quot;: &quot;https://vvrlxzbngxfxddywidoq.supabase.co/functions/v1/mcp/oauth&quot;,
+      &quot;tools&quot;: [
+        &quot;about&quot;,
+        &quot;pricing&quot;,
+        &quot;my_apps&quot;,
+        &quot;campaign_report&quot;,
+        &quot;get_testers&quot;
+      ]
+    }
+  }
+}</code></pre>
+<button type="button" class="ghost" data-copied="Kopierat" onclick="const b=this,c=b.previousElementSibling.textContent;const select=()=>window.getSelection()?.selectAllChildren(b.previousElementSibling);if(navigator.clipboard)navigator.clipboard.writeText(c).then(()=>{b.textContent=b.dataset.copied},select);else select()">Kopiera</button>
+<p><a href="https://testerexchange.com/agents/#copilot">OAuth / API</a> · <a href="https://code.visualstudio.com/docs/agents/reference/mcp-configuration" rel="noopener">VS Code MCP</a></p>
 
 
-
+<p>Logga in med OAuth och testa först about. Verktyget get_testers kan använda krediter.</p>
 
 </section>
 

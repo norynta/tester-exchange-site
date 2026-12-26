@@ -72,7 +72,7 @@
 <meta name="theme-color" content="#1f7a4d">
 <link rel="stylesheet" href="/static.css">
 <script defer src="/lp.js"></script>
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"用 VS Code + Copilot 開發了 Android 應用程式？取得 14 天的 12 位測試人員","description":"VS Code + Copilot 可以幫你撰寫 Android 應用程式，但 Google Play 仍需要 12 位測試人員連續測試 14 天。建置 AAB、開始封閉測試，再透過測試應用程式免費取得或付費取得測試人員，並附上可直接複製貼上的 VS Code + Copilot MCP 設定。","inLanguage":"zh-Hant","datePublished":"2026-11-15","dateModified":"2026-11-15","author":{"@type":"Organization","name":"Tester Exchange","url":"https://testerexchange.com/"},"url":"https://testerexchange.com/zh-tw/get-12-testers-vscode-copilot/","publisher":{"@type":"Organization","name":"Tester Exchange","url":"https://testerexchange.com/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Tester Exchange","item":"https://testerexchange.com/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://testerexchange.com/zh-tw/"},{"@type":"ListItem","position":3,"name":"用 VS Code + Copilot 開發了 Android 應用程式？取得 14 天的 12 位測試人員","item":"https://testerexchange.com/zh-tw/get-12-testers-vscode-copilot/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"VS Code + Copilot 可以幫我完成 14 天的測試嗎？","acceptedAnswer":{"@type":"Answer","text":"不行。這 14 天需要真人在自己的 Android 手機上使用你的應用程式。VS Code + Copilot 可以建置應用程式並協助完成設定。"}},{"@type":"Question","name":"Tester Exchange 是 VS Code + Copilot 的官方整合嗎？","acceptedAnswer":{"@type":"Answer","text":"不是。它是獨立的服務，可搭配任何支援透過 HTTP 連線遠端 MCP 的用戶端使用，VS Code + Copilot 就支援。"}},{"@type":"Question","name":"AAB 要上傳到哪裡？","acceptedAnswer":{"@type":"Answer","text":"請將它上傳到 Play Console 的封閉測試版本，然後在該測試群組（track）中加入測試人員的 Google Group 或電子郵件清單。"}},{"@type":"Question","name":"有免費取得 12 位測試人員的方法嗎？","acceptedAnswer":{"@type":"Answer","text":"有。到 https://testerexchange.com/earn 測試其他開發人員的應用程式；你每測試一個應用程式，就會為你的應用程式帶來一位測試人員。"}}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"用 VS Code + Copilot 開發了 Android 應用程式？取得 14 天的 12 位測試人員","description":"VS Code + Copilot 可以幫你撰寫 Android 應用程式，但 Google Play 仍需要 12 位測試人員連續測試 14 天。建置 AAB、開始封閉測試，再透過測試應用程式免費取得或付費取得測試人員，並附上可直接複製貼上的 VS Code + Copilot MCP 設定。","inLanguage":"zh-Hant","datePublished":"2026-11-15","dateModified":"2026-12-26","author":{"@type":"Organization","name":"Tester Exchange","url":"https://testerexchange.com/"},"url":"https://testerexchange.com/zh-tw/get-12-testers-vscode-copilot/","publisher":{"@type":"Organization","name":"Tester Exchange","url":"https://testerexchange.com/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Tester Exchange","item":"https://testerexchange.com/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://testerexchange.com/zh-tw/"},{"@type":"ListItem","position":3,"name":"用 VS Code + Copilot 開發了 Android 應用程式？取得 14 天的 12 位測試人員","item":"https://testerexchange.com/zh-tw/get-12-testers-vscode-copilot/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"VS Code + Copilot 可以幫我完成 14 天的測試嗎？","acceptedAnswer":{"@type":"Answer","text":"不行。這 14 天需要真人在自己的 Android 手機上使用你的應用程式。VS Code + Copilot 可以建置應用程式並協助完成設定。"}},{"@type":"Question","name":"Tester Exchange 是 VS Code + Copilot 的官方整合嗎？","acceptedAnswer":{"@type":"Answer","text":"不是。它是獨立的服務，可搭配任何支援透過 HTTP 連線遠端 MCP 的用戶端使用，VS Code + Copilot 就支援。"}},{"@type":"Question","name":"AAB 要上傳到哪裡？","acceptedAnswer":{"@type":"Answer","text":"請將它上傳到 Play Console 的封閉測試版本，然後在該測試群組（track）中加入測試人員的 Google Group 或電子郵件清單。"}},{"@type":"Question","name":"有免費取得 12 位測試人員的方法嗎？","acceptedAnswer":{"@type":"Answer","text":"有。到 https://testerexchange.com/earn 測試其他開發人員的應用程式；你每測試一個應用程式，就會為你的應用程式帶來一位測試人員。"}}]}]}</script>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "b9db98dae8fd4c5ebe9bcc8ed928623c"}'></script>
 <script defer src="/m.js" data-site="testerexchange.com"></script>
 </head>
@@ -119,12 +119,26 @@
 
 <section id="mcp">
 <h2>4. 將 Tester Exchange 連接到 VS Code + Copilot（選用）</h2>
-<p>先在 https://testerexchange.com/api 建立 API 金鑰。接著在專案中建立 .vscode/mcp.json（或在 VS Code 使用者設定檔中使用 mcp.json，適用於所有專案），內容如下，採用 https://testerexchange.com/agents/ 中列出的 &quot;servers&quot; 格式。&quot;inputs&quot; 項目會讓 VS Code 透過密碼輸入框詢問金鑰，因此金鑰不會寫入檔案，也不會提交到 git（VS Code MCP 文件：https://code.visualstudio.com/docs/copilot/customization/mcp-servers）：</p>
-<p>{&quot;inputs&quot;:[{&quot;type&quot;:&quot;promptString&quot;,&quot;id&quot;:&quot;tx-key&quot;,&quot;description&quot;:&quot;Tester Exchange API key (tx_...)&quot;,&quot;password&quot;:true}],&quot;servers&quot;:{&quot;tester-exchange&quot;:{&quot;type&quot;:&quot;http&quot;,&quot;url&quot;:&quot;https://vvrlxzbngxfxddywidoq.supabase.co/functions/v1/mcp&quot;,&quot;headers&quot;:{&quot;Authorization&quot;:&quot;Bearer ${input:tx-key}&quot;}}}}</p>
-<p>VS Code 詢問時貼上你的 tx_ 金鑰。Copilot 會自行選擇相關工具，並在工具出現時請你核准；透過 Chat: Open Customizations &gt; MCP Servers 管理伺服器。組織原則可能會封鎖 MCP 伺服器。此伺服器是基於 Streamable HTTP 的一般 MCP，不使用 OAuth；公開工具（about、pricing、platform_stats）無需金鑰即可使用。</p>
+<p>將設定存成專案根目錄下的 .mcp.json。VS Code 不會將需要在對話框輸入金鑰的伺服器轉交給 Copilot。</p><pre class="prompt" dir="ltr" tabindex="0"><code>{
+  &quot;mcpServers&quot;: {
+    &quot;tester-exchange&quot;: {
+      &quot;type&quot;: &quot;http&quot;,
+      &quot;url&quot;: &quot;https://vvrlxzbngxfxddywidoq.supabase.co/functions/v1/mcp/oauth&quot;,
+      &quot;tools&quot;: [
+        &quot;about&quot;,
+        &quot;pricing&quot;,
+        &quot;my_apps&quot;,
+        &quot;campaign_report&quot;,
+        &quot;get_testers&quot;
+      ]
+    }
+  }
+}</code></pre>
+<button type="button" class="ghost" data-copied="已複製" onclick="const b=this,c=b.previousElementSibling.textContent;const select=()=>window.getSelection()?.selectAllChildren(b.previousElementSibling);if(navigator.clipboard)navigator.clipboard.writeText(c).then(()=>{b.textContent=b.dataset.copied},select);else select()">複製</button>
+<p><a href="https://testerexchange.com/agents/#copilot">OAuth / API</a> · <a href="https://code.visualstudio.com/docs/agents/reference/mcp-configuration" rel="noopener">VS Code MCP</a></p>
 
 
-
+<p>透過 OAuth 登入後先試用 about。get_testers 可能會消耗點數。</p>
 
 </section>
 

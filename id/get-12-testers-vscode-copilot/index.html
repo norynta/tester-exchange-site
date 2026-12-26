@@ -72,7 +72,7 @@
 <meta name="theme-color" content="#1f7a4d">
 <link rel="stylesheet" href="/static.css">
 <script defer src="/lp.js"></script>
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"Membuat aplikasi Android dengan VS Code + Copilot? Dapatkan 12 tester selama 14 hari","description":"VS Code + Copilot dapat menulis aplikasi Android Anda, tetapi Google Play tetap membutuhkan 12 tester selama 14 hari. Buat AAB, mulai pengujian tertutup, lalu dapatkan tester gratis dengan menguji aplikasi atau berbayar, lengkap dengan konfigurasi MCP VS Code + Copilot siap salin-tempel.","inLanguage":"id","datePublished":"2026-11-15","dateModified":"2026-11-15","author":{"@type":"Organization","name":"Tester Exchange","url":"https://testerexchange.com/"},"url":"https://testerexchange.com/id/get-12-testers-vscode-copilot/","publisher":{"@type":"Organization","name":"Tester Exchange","url":"https://testerexchange.com/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Tester Exchange","item":"https://testerexchange.com/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://testerexchange.com/id/"},{"@type":"ListItem","position":3,"name":"Membuat aplikasi Android dengan VS Code + Copilot? Dapatkan 12 tester selama 14 hari","item":"https://testerexchange.com/id/get-12-testers-vscode-copilot/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Bisakah VS Code + Copilot menyelesaikan pengujian 14 hari untuk saya?","acceptedAnswer":{"@type":"Answer","text":"Tidak. 14 hari itu membutuhkan orang sungguhan yang memakai aplikasi Anda di ponsel Android mereka sendiri. VS Code + Copilot dapat membuat aplikasi dan menjalankan penyiapannya."}},{"@type":"Question","name":"Apakah Tester Exchange integrasi resmi VS Code + Copilot?","acceptedAnswer":{"@type":"Answer","text":"Bukan. Ini layanan independen yang bekerja dengan klien mana pun yang mendukung MCP jarak jauh lewat HTTP, dan VS Code + Copilot mendukungnya."}},{"@type":"Question","name":"Ke mana AAB diunggah?","acceptedAnswer":{"@type":"Answer","text":"Unggah ke rilis pengujian tertutup di Play Console, lalu tambahkan Google Group atau daftar email tester Anda pada track tersebut."}},{"@type":"Question","name":"Adakah cara gratis untuk mendapatkan 12 tester?","acceptedAnswer":{"@type":"Answer","text":"Ada. Uji aplikasi developer lain di https://testerexchange.com/earn; setiap aplikasi yang Anda uji mendatangkan satu tester ke aplikasi Anda."}}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"Membuat aplikasi Android dengan VS Code + Copilot? Dapatkan 12 tester selama 14 hari","description":"VS Code + Copilot dapat menulis aplikasi Android Anda, tetapi Google Play tetap membutuhkan 12 tester selama 14 hari. Buat AAB, mulai pengujian tertutup, lalu dapatkan tester gratis dengan menguji aplikasi atau berbayar, lengkap dengan konfigurasi MCP VS Code + Copilot siap salin-tempel.","inLanguage":"id","datePublished":"2026-11-15","dateModified":"2026-12-26","author":{"@type":"Organization","name":"Tester Exchange","url":"https://testerexchange.com/"},"url":"https://testerexchange.com/id/get-12-testers-vscode-copilot/","publisher":{"@type":"Organization","name":"Tester Exchange","url":"https://testerexchange.com/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Tester Exchange","item":"https://testerexchange.com/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://testerexchange.com/id/"},{"@type":"ListItem","position":3,"name":"Membuat aplikasi Android dengan VS Code + Copilot? Dapatkan 12 tester selama 14 hari","item":"https://testerexchange.com/id/get-12-testers-vscode-copilot/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Bisakah VS Code + Copilot menyelesaikan pengujian 14 hari untuk saya?","acceptedAnswer":{"@type":"Answer","text":"Tidak. 14 hari itu membutuhkan orang sungguhan yang memakai aplikasi Anda di ponsel Android mereka sendiri. VS Code + Copilot dapat membuat aplikasi dan menjalankan penyiapannya."}},{"@type":"Question","name":"Apakah Tester Exchange integrasi resmi VS Code + Copilot?","acceptedAnswer":{"@type":"Answer","text":"Bukan. Ini layanan independen yang bekerja dengan klien mana pun yang mendukung MCP jarak jauh lewat HTTP, dan VS Code + Copilot mendukungnya."}},{"@type":"Question","name":"Ke mana AAB diunggah?","acceptedAnswer":{"@type":"Answer","text":"Unggah ke rilis pengujian tertutup di Play Console, lalu tambahkan Google Group atau daftar email tester Anda pada track tersebut."}},{"@type":"Question","name":"Adakah cara gratis untuk mendapatkan 12 tester?","acceptedAnswer":{"@type":"Answer","text":"Ada. Uji aplikasi developer lain di https://testerexchange.com/earn; setiap aplikasi yang Anda uji mendatangkan satu tester ke aplikasi Anda."}}]}]}</script>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "b9db98dae8fd4c5ebe9bcc8ed928623c"}'></script>
 <script defer src="/m.js" data-site="testerexchange.com"></script>
 </head>
@@ -119,12 +119,26 @@
 
 <section id="mcp">
 <h2>4. Hubungkan Tester Exchange ke VS Code + Copilot (opsional)</h2>
-<p>Pertama, buat kunci API di https://testerexchange.com/api. Lalu buat .vscode/mcp.json di proyek Anda (atau gunakan mcp.json di profil pengguna VS Code untuk semua proyek) dengan konfigurasi di bawah, format &quot;servers&quot; yang tercantum di https://testerexchange.com/agents/. Entri &quot;inputs&quot; membuat VS Code meminta kunci Anda lewat kotak kata sandi, sehingga tidak tertulis di file dan tidak ikut di-commit ke git (dokumentasi MCP VS Code: https://code.visualstudio.com/docs/copilot/customization/mcp-servers):</p>
-<p>{&quot;inputs&quot;:[{&quot;type&quot;:&quot;promptString&quot;,&quot;id&quot;:&quot;tx-key&quot;,&quot;description&quot;:&quot;Tester Exchange API key (tx_...)&quot;,&quot;password&quot;:true}],&quot;servers&quot;:{&quot;tester-exchange&quot;:{&quot;type&quot;:&quot;http&quot;,&quot;url&quot;:&quot;https://vvrlxzbngxfxddywidoq.supabase.co/functions/v1/mcp&quot;,&quot;headers&quot;:{&quot;Authorization&quot;:&quot;Bearer ${input:tx-key}&quot;}}}}</p>
-<p>Tempel kunci tx_ Anda saat VS Code memintanya. Copilot memilih sendiri alat yang relevan dan meminta persetujuan Anda saat alat muncul; kelola server lewat Chat: Open Customizations &gt; MCP Servers. Kebijakan organisasi dapat memblokir server MCP. Servernya MCP biasa lewat Streamable HTTP tanpa OAuth; alat publik (about, pricing, platform_stats) berfungsi tanpa kunci.</p>
+<p>Simpan sebagai .mcp.json di folder utama proyek. VS Code tidak meneruskan server yang meminta kunci lewat kotak dialog ke Copilot.</p><pre class="prompt" dir="ltr" tabindex="0"><code>{
+  &quot;mcpServers&quot;: {
+    &quot;tester-exchange&quot;: {
+      &quot;type&quot;: &quot;http&quot;,
+      &quot;url&quot;: &quot;https://vvrlxzbngxfxddywidoq.supabase.co/functions/v1/mcp/oauth&quot;,
+      &quot;tools&quot;: [
+        &quot;about&quot;,
+        &quot;pricing&quot;,
+        &quot;my_apps&quot;,
+        &quot;campaign_report&quot;,
+        &quot;get_testers&quot;
+      ]
+    }
+  }
+}</code></pre>
+<button type="button" class="ghost" data-copied="Tersalin" onclick="const b=this,c=b.previousElementSibling.textContent;const select=()=>window.getSelection()?.selectAllChildren(b.previousElementSibling);if(navigator.clipboard)navigator.clipboard.writeText(c).then(()=>{b.textContent=b.dataset.copied},select);else select()">Salin</button>
+<p><a href="https://testerexchange.com/agents/#copilot">OAuth / API</a> · <a href="https://code.visualstudio.com/docs/agents/reference/mcp-configuration" rel="noopener">VS Code MCP</a></p>
 
 
-
+<p>Masuk dengan OAuth dan coba about terlebih dahulu. get_testers dapat memakai kredit.</p>
 
 </section>
 

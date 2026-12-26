@@ -72,7 +72,7 @@
 <meta name="theme-color" content="#1f7a4d">
 <link rel="stylesheet" href="/static.css">
 <script defer src="/lp.js"></script>
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"Направили сте Android апликацију у VS Code + Copilot-у? Обезбедите 12 тестера на 14 дана","description":"VS Code + Copilot може да напише вашу Android апликацију, али Google Play и даље тражи 12 тестера на 14 дана. Направите AAB, покрените затворено тестирање, а затим обезбедите тестере бесплатно тестирањем апликација или уз плаћање, уз VS Code + Copilot MCP конфигурацију за копирање и лепљење.","inLanguage":"sr","datePublished":"2026-11-15","dateModified":"2026-11-15","author":{"@type":"Organization","name":"Tester Exchange","url":"https://testerexchange.com/"},"url":"https://testerexchange.com/sr/get-12-testers-vscode-copilot/","publisher":{"@type":"Organization","name":"Tester Exchange","url":"https://testerexchange.com/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Tester Exchange","item":"https://testerexchange.com/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://testerexchange.com/sr/"},{"@type":"ListItem","position":3,"name":"Направили сте Android апликацију у VS Code + Copilot-у? Обезбедите 12 тестера на 14 дана","item":"https://testerexchange.com/sr/get-12-testers-vscode-copilot/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Може ли VS Code + Copilot да одради 14-дневни тест уместо мене?","acceptedAnswer":{"@type":"Answer","text":"Не. За тих 14 дана потребни су стварни људи који користе вашу апликацију на својим Android телефонима. VS Code + Copilot може да изгради апликацију и води подешавање."}},{"@type":"Question","name":"Да ли је Tester Exchange званична VS Code + Copilot интеграција?","acceptedAnswer":{"@type":"Answer","text":"Не. То је независна услуга која ради са сваким клијентом који подржава удаљени MCP преко HTTP-а, а VS Code + Copilot то подржава."}},{"@type":"Question","name":"Куда иде AAB?","acceptedAnswer":{"@type":"Answer","text":"Отпремите га у издање затвореног тестирања у Play Console-у, а затим на тој траци (track) додајте Google групу или листу имејлова својих тестера."}},{"@type":"Question","name":"Постоји ли бесплатан начин да добијем 12 тестера?","acceptedAnswer":{"@type":"Answer","text":"Да. Тестирајте апликације других програмера на https://testerexchange.com/earn; свака апликација коју тестирате доводи једног тестера вашој."}}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"Направили сте Android апликацију у VS Code + Copilot-у? Обезбедите 12 тестера на 14 дана","description":"VS Code + Copilot може да напише вашу Android апликацију, али Google Play и даље тражи 12 тестера на 14 дана. Направите AAB, покрените затворено тестирање, а затим обезбедите тестере бесплатно тестирањем апликација или уз плаћање, уз VS Code + Copilot MCP конфигурацију за копирање и лепљење.","inLanguage":"sr","datePublished":"2026-11-15","dateModified":"2026-12-26","author":{"@type":"Organization","name":"Tester Exchange","url":"https://testerexchange.com/"},"url":"https://testerexchange.com/sr/get-12-testers-vscode-copilot/","publisher":{"@type":"Organization","name":"Tester Exchange","url":"https://testerexchange.com/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Tester Exchange","item":"https://testerexchange.com/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://testerexchange.com/sr/"},{"@type":"ListItem","position":3,"name":"Направили сте Android апликацију у VS Code + Copilot-у? Обезбедите 12 тестера на 14 дана","item":"https://testerexchange.com/sr/get-12-testers-vscode-copilot/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Може ли VS Code + Copilot да одради 14-дневни тест уместо мене?","acceptedAnswer":{"@type":"Answer","text":"Не. За тих 14 дана потребни су стварни људи који користе вашу апликацију на својим Android телефонима. VS Code + Copilot може да изгради апликацију и води подешавање."}},{"@type":"Question","name":"Да ли је Tester Exchange званична VS Code + Copilot интеграција?","acceptedAnswer":{"@type":"Answer","text":"Не. То је независна услуга која ради са сваким клијентом који подржава удаљени MCP преко HTTP-а, а VS Code + Copilot то подржава."}},{"@type":"Question","name":"Куда иде AAB?","acceptedAnswer":{"@type":"Answer","text":"Отпремите га у издање затвореног тестирања у Play Console-у, а затим на тој траци (track) додајте Google групу или листу имејлова својих тестера."}},{"@type":"Question","name":"Постоји ли бесплатан начин да добијем 12 тестера?","acceptedAnswer":{"@type":"Answer","text":"Да. Тестирајте апликације других програмера на https://testerexchange.com/earn; свака апликација коју тестирате доводи једног тестера вашој."}}]}]}</script>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "b9db98dae8fd4c5ebe9bcc8ed928623c"}'></script>
 <script defer src="/m.js" data-site="testerexchange.com"></script>
 </head>
@@ -119,12 +119,26 @@
 
 <section id="mcp">
 <h2>4. Повежите Tester Exchange са VS Code + Copilot-ом (опционо)</h2>
-<p>Prvo napravite API ključ na https://testerexchange.com/api. Zatim u projektu napravite .vscode/mcp.json (ili koristite mcp.json u svom VS Code korisničkom profilu za sve projekte) sa konfiguracijom ispod, u formatu &quot;servers&quot; navedenom na https://testerexchange.com/agents/. Stavka &quot;inputs&quot; čini da VS Code traži ključ u polju za lozinku, pa se ne upisuje u fajl niti u git (VS Code MCP dokumentacija: https://code.visualstudio.com/docs/copilot/customization/mcp-servers):</p>
-<p>{&quot;inputs&quot;:[{&quot;type&quot;:&quot;promptString&quot;,&quot;id&quot;:&quot;tx-key&quot;,&quot;description&quot;:&quot;Tester Exchange API key (tx_...)&quot;,&quot;password&quot;:true}],&quot;servers&quot;:{&quot;tester-exchange&quot;:{&quot;type&quot;:&quot;http&quot;,&quot;url&quot;:&quot;https://vvrlxzbngxfxddywidoq.supabase.co/functions/v1/mcp&quot;,&quot;headers&quot;:{&quot;Authorization&quot;:&quot;Bearer ${input:tx-key}&quot;}}}}</p>
-<p>Nalepite svoj tx_ ključ kada VS Code zatraži. Copilot sam bira relevantne alate i traži vaše odobrenje kako se pojavljuju; serverima upravljate preko Chat: Open Customizations &gt; MCP Servers. Politika organizacije može blokirati MCP servere. Server je običan MCP preko Streamable HTTP bez OAuth; javni alati (about, pricing, platform_stats) rade bez ključa.</p>
+<p>Сачувајте ово као .mcp.json у основном директоријуму пројекта. VS Code не прослеђује Copilot-у сервере који траже унос кључа у дијалогу.</p><pre class="prompt" dir="ltr" tabindex="0"><code>{
+  &quot;mcpServers&quot;: {
+    &quot;tester-exchange&quot;: {
+      &quot;type&quot;: &quot;http&quot;,
+      &quot;url&quot;: &quot;https://vvrlxzbngxfxddywidoq.supabase.co/functions/v1/mcp/oauth&quot;,
+      &quot;tools&quot;: [
+        &quot;about&quot;,
+        &quot;pricing&quot;,
+        &quot;my_apps&quot;,
+        &quot;campaign_report&quot;,
+        &quot;get_testers&quot;
+      ]
+    }
+  }
+}</code></pre>
+<button type="button" class="ghost" data-copied="Копирано" onclick="const b=this,c=b.previousElementSibling.textContent;const select=()=>window.getSelection()?.selectAllChildren(b.previousElementSibling);if(navigator.clipboard)navigator.clipboard.writeText(c).then(()=>{b.textContent=b.dataset.copied},select);else select()">Копирај</button>
+<p><a href="https://testerexchange.com/agents/#copilot">OAuth / API</a> · <a href="https://code.visualstudio.com/docs/agents/reference/mcp-configuration" rel="noopener">VS Code MCP</a></p>
 
 
-
+<p>Пријавите се преко OAuth-а и прво испробајте about. Алат get_testers може потрошити кредите.</p>
 
 </section>
 

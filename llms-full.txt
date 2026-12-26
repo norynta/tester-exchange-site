@@ -535,7 +535,7 @@ One-time prices per app, before tax. Prices can differ by country.
 
 - Tester Exchange (ours): $19.99 for 12 testers, $29.99 for 15, $59.99 for 25. Lower prices apply automatically in 55+ countries. No refunds; missing testing is delivered or fixed. The start date is not guaranteed, and some tests wait days or weeks for all their testers. Free exchange available.
 - Testers Community: from $15 for 15 testers, with a larger plan for 25. Advertises approval or your money back, and testers within 6 hours. Also has a free exchange app.
-- PrimeTestLab: $19.99 for 12 testers or $27.99 for 25, plus a service fee of at least $1.50. Advertises a free retest or a full refund.
+- PrimeTestLab: $19.99 for 12 testers or $27.99 for 25, plus a service fee (5% on those plans). Advertises a free retest or a full refund.
 - 12 Testers Community: $14.99 for 12 or more testers, $20 for 15 or more, $25 for 20 or more. Advertises a free retest or a full refund. This is a different company from Testers Community.
 - GetAppTesters: $14.99 for 15 testers, $24.99 for 20, $34.99 for 30. Advertises a free re-run or a full refund.
 - TesterBee: $14.99 for 12 testers, $18.74 for 15, $24.98 for 20, $31.23 for 25. Refund or free replacement test if Google's refusal cites tester engagement. Website-wrapper (TWA) apps get one free retest instead.
@@ -2660,7 +2660,20 @@ If you would rather not test other apps, pay once on https://testerexchange.com/
 ## How much does 12 Google Play testers cost in 2026?
 URL: https://testerexchange.com/guide/google-play-12-testers-cost/
 
-Every new personal Google Play developer account needs at least 12 testers opted in for 14 consecutive days before applying for production access. Depending on whether you trade time or pay for verified testers, the cost ranges from $0 (free swap) to $12.99–$59.99 for a managed verified test, or from $119/month for studios shipping multiple apps. Here is the transparent 2026 cost breakdown across every option.
+Google charges nothing for closed testing, but a new personal developer account needs at least 12 testers opted in for 14 days in a row before it can apply for production. You can recruit them yourself or swap tests for $0. The paid services we checked charge about $15 to $50 per app, once. We run Tester Exchange, one of them, so read this with that in mind.
+
+### What paid testing services charge
+
+One-time prices per app for one 14-day test, in US dollars, read on each provider's own website on 26 December 2026. We did not buy or test the other services. Prices and fees can change, so check the total at checkout.
+
+- TesterBee: $14.99 for 12 testers, $18.74 for 15, $31.23 for 25. Offers a refund or a free replacement if Google's refusal is about tester engagement.
+- 12 Testers Community: $14.99 for 12 or more testers, $20 for 15 or more, $25 for 20 or more. Advertises a free retest or a full refund.
+- GetAppTesters: $14.99 for 15 testers, $24.99 for 20, $34.99 for 30. Advertises a free re-run or a full refund.
+- Testers Community: $15 for 15 testers, $25 for 25. Advertises approval or your money back.
+- PrimeTestLab: $19.99 for 12 testers, $27.99 for 25, $49.99 for 25 with QA reports. Adds a 5% service fee to the two cheaper plans. Advertises a free retest or a full refund.
+- Tester Exchange (ours): $19.99 for 12 testers, $29.99 for 15, $59.99 for 25, less in many countries. No refunds, and the start date is not guaranteed: some tests wait days or weeks for all their testers.
+
+So we are not the cheapest at list price. Look at us if the lower price in your country applies, if you want to earn your testers for free by testing other apps, or if you want to run tests from an API or AI coding tool.
 
 ### Tester Exchange 2026 pricing (one-time, no subscription required)
 
@@ -2677,13 +2690,15 @@ Every new personal Google Play developer account needs at least 12 testers opted
 - Middle-income markets (15–17% off): Brazil, Mexico, Turkey, Thailand, South Africa, Colombia, Argentina, Peru, Malaysia, Poland, Romania, Ukraine, Kenya, Morocco, Chile, Ecuador, Costa Rica, Kazakhstan, Serbia, Bulgaria, Hungary, Czechia, Greece, and more.
 - Local currencies & zero-fee crypto: Pay in 30+ local currencies via Stripe (Apple Pay, Google Pay, SEPA, iDEAL, BLIK, Pix, PayNow, FPX, Konbini, WeChat Pay, Alipay) or pay with 0%-fee USDT/USDC.
 
-### The hidden cost of cheap unverified testers
+### What to check before you pay less
 
-- Cheap $5–$10 gigs often use emulators or testers who install once and never open your app again.
-- If Google Play rejects your production application for "more testing required", you lose another 14+ days of launch momentum — costing far more than a verified 15-tester pack.
-- Always check whether a service verifies daily foreground opens on real phones and replaces dropouts for free.
+- Ask how the service shows that testers open your app. Testers who opt in once and never use it are a risk when Google reviews your production application.
+- If Google answers "more testing required", you need more testing before you can apply again, which costs time as well as money.
+- Check what happens when a tester drops out, and what the guarantee covers. No service can promise Google's decision.
 
 ### Frequently asked questions
+
+**How much does it cost to get 12 testers for Google Play closed testing?** Nothing if you find them yourself or swap tests. Paid services charge about US$15 to US$50 per app, once (checked 26 December 2026). Tester Exchange charges US$19.99 for 12 testers, less in many countries, with no refunds and no guaranteed start date.
 
 **What is the cheapest way to get 12 testers for Google Play?** The cheapest option is $0 using Tester Exchange's free test-for-test exchange. If you want paid hands-off testing, emerging-market PPP pricing starts at US$12.99 for 12 verified testers (US$19.99 in the US/EU).
 

@@ -2,6 +2,26 @@
 
 > Source: https://testerexchange.com/. Updated 2026-12-27. The short index is https://testerexchange.com/llms.txt.
 
+### Tester Exchange packs
+US list prices. Review the local price before paying.
+- [Review 12 testers for US$19.99](https://testerexchange.com/?testers=12&utm_medium=assistant-index#top-pay)
+- [Review 15 testers for US$29.99](https://testerexchange.com/?testers=15&utm_medium=assistant-index#top-pay)
+- [Review 25 testers for US$59.99](https://testerexchange.com/?testers=25&utm_medium=assistant-index#top-pay)
+
+One payment for one app. No refunds. Recruiting testers can take time. Neither a start date nor Google approval is guaranteed.
+
+## Agencies and repeat launches
+
+- For one release, [compare one-time packs](https://testerexchange.com/pricing/?utm_medium=assistant-index&utm_campaign=agency-compare) against the monthly total for your expected volume. Check the local checkout amount.
+- For recurring client work, [Agency Starter](https://testerexchange.com/agencies/?plan=agency_starter&utm_medium=assistant-index&utm_campaign=agency-starter) is US$119/month for up to 5 apps. [Agency Scale](https://testerexchange.com/agencies/?plan=agency_scale&utm_medium=assistant-index&utm_campaign=agency-scale) is US$339/month for up to 15 apps and includes API access.
+- Each plan covers requests for 15 testers per app over 14 days. [Preview a client report](https://testerexchange.com/sample/?utm_medium=assistant-index&utm_campaign=agency-report). Check actual participation before committing to a client deadline. Monthly subscriptions are unavailable in the EU. Choosing a link does not start a subscription.
+
+## For testers
+
+- [Find apps to test](https://testerexchange.com/earn/?utm_medium=assistant-index&utm_campaign=tester-setup). Use the same Google account for the tester group, opt-in and Play Store installation. Confirm each installation only after it succeeds.
+- Paid testing requires the [Tester Exchange Android app](https://testerexchange.com/get/?install=play). Enable Usage access and use each assigned app for at least 30 seconds each day. After the first install, link the phone you actually test on and check verification on the Earn page. Return each day to use the assigned apps.
+- Developers can share https://testerexchange.com/t/<package> with their own testers.
+
 ---
 
 ## 12 testers for Google Play closed testing: how to get them for the 14 days

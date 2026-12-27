@@ -62,6 +62,9 @@
   <url><loc>https://testerexchange.com/pricing/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://testerexchange.com/agencies/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://testerexchange.com/sample/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://testerexchange.com/earn/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://testerexchange.com/api/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://testerexchange.com/kit/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://testerexchange.com/guide/</loc><lastmod>2026-11-19</lastmod></url>
   <url><loc>https://testerexchange.com/ar/</loc><lastmod>2026-11-19</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://testerexchange.com/"/>
@@ -30990,7 +30993,5 @@
   <url><loc>https://testerexchange.com/tools/play-listing-grader/</loc><lastmod>2026-11-24</lastmod></url>
   <url><loc>https://testerexchange.com/tools/privacy-policy-generator/</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://testerexchange.com/tools/account-deletion-page-generator/</loc><lastmod>2026-12-11</lastmod></url>
-  <url><loc>https://testerexchange.com/earn/</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://testerexchange.com/api/</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://testerexchange.com/kit/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://testerexchange.com/tools/</loc><lastmod>2026-12-27</lastmod></url>
 </urlset>

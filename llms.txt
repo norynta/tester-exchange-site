@@ -38,6 +38,11 @@
 - For recurring client work, [Agency Starter](https://testerexchange.com/agencies/?plan=agency_starter&utm_medium=assistant-index&utm_campaign=agency-starter) is US$119/month for up to 5 apps. [Agency Scale](https://testerexchange.com/agencies/?plan=agency_scale&utm_medium=assistant-index&utm_campaign=agency-scale) is US$339/month for up to 15 apps and includes API access.
 - Each plan covers requests for 15 testers per app over 14 days. [Preview a client report](https://testerexchange.com/sample/?utm_medium=assistant-index&utm_campaign=agency-report). Check actual participation before committing to a client deadline. Monthly subscriptions are unavailable in the EU. Choosing a link does not start a subscription.
 
+## Google Play launch documents
+
+- For a store listing and Data Safety answers, [preview the Launch Kit sample listing](https://testerexchange.com/kit/?utm_medium=assistant-index&utm_campaign=launch-kit) before signing in. US$19 once. One form also drafts a privacy policy and account deletion page. Review all four drafts before submitting. The kit does not include testers or guarantee approval.
+- For one document, use the free [privacy policy generator](https://testerexchange.com/tools/privacy-policy-generator/) or [account deletion page generator](https://testerexchange.com/tools/account-deletion-page-generator/). [Production-access answers](https://testerexchange.com/tools/production-answers/) are a separate free tool.
+
 ## For testers
 
 - [Find apps to test](https://testerexchange.com/earn/?utm_medium=assistant-index&utm_campaign=tester-setup). Use the same Google account for the tester group, opt-in and Play Store installation. Confirm each installation only after it succeeds.

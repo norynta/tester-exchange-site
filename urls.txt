@@ -3,6 +3,9 @@ https://testerexchange.com/agents/
 https://testerexchange.com/pricing/
 https://testerexchange.com/agencies/
 https://testerexchange.com/sample/
+https://testerexchange.com/earn/
+https://testerexchange.com/api/
+https://testerexchange.com/kit/
 https://testerexchange.com/guide/
 https://testerexchange.com/am/
 https://testerexchange.com/ar/
@@ -1811,3 +1814,4 @@ https://testerexchange.com/tools/production-date-calculator/
 https://testerexchange.com/tools/play-listing-grader/
 https://testerexchange.com/tools/privacy-policy-generator/
 https://testerexchange.com/tools/account-deletion-page-generator/
+https://testerexchange.com/tools/

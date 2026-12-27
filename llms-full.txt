@@ -1969,29 +1969,27 @@ From 1 February 2027 Google Play refuses updates that target Android 15 or highe
 ## Lovable: publish on Google Play and get your 12 testers
 URL: https://testerexchange.com/guide/get-12-testers-lovable/
 
-Short answer: Lovable does not skip Google's rule. Lovable builds web apps, so there is no Android file to upload yet. To publish on Google Play you wrap the web app in a small Android shell, most commonly with Capacitor, and build a signed Android App Bundle (.aab). Then your account needs 12 testers opted in for 14 days in a row before you can apply for production. This guide covers the path in order and includes a prompt you can paste into your AI assistant.
+If your Lovable mobile app is ready for Android, download its signed Android App Bundle (.aab) and upload it to Play Console. Personal developer accounts created after November 13, 2023 need at least 12 testers continuously opted in for 14 days before applying for production access.
 
 ### From Lovable to Google Play
 
-Lovable builds web apps, so there is no Android file to upload yet. To publish on Google Play you wrap the web app in a small Android shell, most commonly with Capacitor, and build a signed Android App Bundle (.aab).
+For a website-only project, first check whether Lovable lets you add a mobile app. If that option is missing, check project compatibility in the Lovable documentation before choosing a separate Android build workflow.
 
-What Lovable gives you is a web app (a project you can sync to GitHub). Google Play only takes a signed Android App Bundle (.aab), so the work is getting from one to the other. Features and export options of any builder change often, so check Lovable's current documentation for your plan.
+Use Try on Android for a quick phone check. The APK from that step is different from the signed bundle you upload to Play Console.
 
-### Wrap the web app with Capacitor
+### Download the signed Android bundle
 
-Capacitor is an open-source runtime that loads your built web files inside an Android app. The AI prompt below asks your builder (or any coding assistant) to set it up.
+Open the mobile app’s publishing options in Lovable.
 
-1. Get the project code out of Lovable (GitHub sync or download) and open it on your computer. Install Node.js and Android Studio.
-2. Choose an application ID like com.yourname.yourapp. It must be unique and it can never be changed after you upload to Google Play.
-3. Run npx cap add android once, then npx cap sync android after every web build.
-4. Open the Android project (npx cap open android) and create a signing key in Android Studio: Build, Generate Signed Bundle / APK, Android App Bundle. Keep the key file and passwords safe; you need them for every update.
-5. Test the .aab on a real phone before you upload it.
+1. Check the app name, icon, listing text and screenshots.
+2. Choose Download for Play Store (Android). Keep the .aab and the store assets ZIP separate.
+3. Use the .aab for the release and the assets for your store listing.
 
-Give the app something a plain website does not: working offline pages, native share, notifications or at least a good mobile layout and a real purpose. Google can reject apps that only repackage a website without added value.
+Give testers a safe way to try restricted features without sharing your production credentials.
 
 ### Run the closed test: 12 testers for 14 days
 
-Google requires personal developer accounts created after 13 November 2023 to run a closed test with at least 12 testers who stay opted in for 14 days in a row before they can apply for production access. The requirement is the same whatever tool built Lovable app.
+Google requires personal developer accounts created after 13 November 2023 to run a closed test with at least 12 testers who stay opted in for 14 days in a row before they can apply for production access.
 
 1. In Play Console, create the app (name, default language, app or game, free or paid) and fill in the declarations Google asks for.
 2. Open Test and release, then Testing, then Closed testing. Create a release and upload your signed .aab file.
@@ -1999,23 +1997,23 @@ Google requires personal developer accounts created after 13 November 2023 to ru
 4. Check Countries / regions includes the countries your testers live in.
 5. Send the release for review. When the app status is Published, share the opt-in link; each tester must open it and accept.
 6. Keep at least 12 testers opted in for 14 consecutive days. Aim for 15 so one dropout does not move your date.
-7. When the Dashboard shows the Apply for production button, apply and answer the three parts of the form.
+7. Collect feedback, fix issues and retest. When Play Console lets you apply, describe actual engagement, feedback and changes. Google decides whether to approve access.
 
-No friends with Android phones? Tester Exchange gives you real people on their own phones, each day they open your app is recorded, and dropouts are replaced. You can also test other developers' apps free at https://testerexchange.com/earn and each app you test brings a tester to yours.
+Need help finding Android users? Tester Exchange connects you with testers. Check the opt-in count in Play Console. A replacement starts their own 14-day period.
 
 People find an app by the words in its store page. Once your app is live, Play Console shows the search terms they used. Check your title and descriptions against those terms and Google’s limits: https://norynta.com/play-listing-rewrite/ Your text stays on your device. The check is free, the rewrite help costs $19 once. It cannot promise a higher rank. It is made by us.
 
 ### Common mistakes
 
-- Do not use the Play Console "internal testing" track for the 12-tester requirement. It has to be a closed (or equivalent) test with 12 testers opted in.
+- Use closed testing for this requirement. Internal testing alone does not count.
 - Do not change the application ID after the first upload. A new ID is a new app and restarts the 14 days.
 - Do not hand testers a debug build or an .apk. Upload a signed .aab to the track so testers install from Google Play.
 - Make sure the app does real work on first launch. Testers who see a blank page or login wall they cannot pass will not keep using it.
-- Plan for 15 testers, not 12: dropouts before day 14 push the date back.
+- Invite a few extra testers so a departure is less likely to delay your application.
 
 ### Frequently asked questions
 
-**Can I publish a Lovable app on Google Play?** Yes, once you have a signed Android App Bundle (.aab). Lovable builds web apps, so there is no Android file to upload yet. To publish on Google Play you wrap the web app in a small Android shell, most commonly with Capacitor, and build a signed Android App Bundle (.aab).
+**Can I publish a Lovable app on Google Play?** Yes. For supported mobile projects, Lovable builds and signs the Android App Bundle for Google Play. You upload the bundle in your developer account.
 
 **Does Lovable get me the 12 testers?** No. The 12 testers are a Google Play requirement for new personal developer accounts, so you recruit them yourself or use a service. Tester Exchange provides real people on their own phones, or you can swap tests for free.
 

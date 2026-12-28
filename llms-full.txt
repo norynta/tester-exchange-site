@@ -228,13 +228,13 @@ Tester Exchange has an MCP server, an HTTP API and an A2A agent. The full list o
 ## What can you earn testing Android apps?
 URL: https://testerexchange.com/guide/android-app-testing-side-hustle/
 
-Each paid test earns US$0.75 only after 14 days verified by the Tester Exchange app. Only accept as many tests as you can keep up with. Assignment availability varies.
+New independent testers earn US$0.30 per paid test after 14 verified days. Exchange tests earn credits only. Only accept as many tests as you can keep up with. Assignment availability varies.
 
 ### How to calculate your reward
 
-- One completed paid test earns US$0.75.
-- Seven completed paid tests earn US$5.25.
-- Forty completed paid tests earn US$30. These examples assume every test qualifies. There is no guaranteed monthly volume.
+- One completed paid test earns US$0.30.
+- Seven completed paid tests earn US$2.10.
+- Forty completed paid tests earn US$12. These examples assume every test qualifies. There is no guaranteed monthly volume.
 - Separate from the completion reward, eligible new testers can earn US$0.50 for verifying 3 apps within 48 hours. Verify every active app each day to qualify for US$0.10 per day with 3–9 apps or US$0.30 with 10 or more.
 
 ### A daily testing routine
@@ -245,7 +245,7 @@ Each paid test earns US$0.75 only after 14 days verified by the Tester Exchange 
 
 ### Frequently asked questions
 
-**Do I earn money on the first day?** Each paid test earns US$0.75 only after 14 days verified by the Tester Exchange app.
+**Do I earn money on the first day?** New independent testers earn US$0.30 per paid test after 14 verified days. Exchange tests earn credits only.
 
 **How much time should I allow?** Seven apps require at least three and a half minutes of use per day, plus setup, switching apps and giving feedback.
 
@@ -471,7 +471,7 @@ Closed tests don't appear in the Play Store. You join through an opt-in link fro
 
 ### 3. Test closed-test apps with Tester Exchange
 
-- Each paid test earns US$0.75 only after 14 days verified by the Tester Exchange app.
+- New independent testers earn US$0.30 per paid test after 14 verified days. Exchange tests earn credits only.
 
 ### Step by step
 
@@ -497,7 +497,7 @@ For early access and beta apps, Google Play has a “Private feedback to develop
 
 **Do I need experience to become an app tester?** No. Developers need ordinary users who open the app every day and say when something doesn't work.
 
-**Do app testers get paid?** Each paid test earns US$0.75 only after 14 days verified by the Tester Exchange app. After your first completed test, you can request US$5.00 or more in USDC in a supported country. You need a compatible wallet. Withdrawals are reviewed.
+**Do app testers get paid?** New independent testers earn US$0.30 per paid test after 14 verified days. Exchange tests earn credits only. After your first completed test, you can request US$5.00 or more in USDC in a supported country. You need a compatible wallet. Withdrawals are reviewed.
 
 **Can I test apps on an iPhone?** Not these. Google Play tests need an Android phone with a Google Account.
 
@@ -514,7 +514,7 @@ Before joining, check what the platform asks you to do, what evidence it collect
 
 ### Top Android app testing platforms compared
 
-- Tester Exchange closed tests. Each paid test earns US$0.75 only after 14 days verified by the Tester Exchange app. After your first completed test, you can request US$5.00 or more in USDC in a supported country. You need a compatible wallet. Withdrawals are reviewed.
+- Tester Exchange closed tests. New independent testers earn US$0.30 per paid test after 14 verified days. Exchange tests earn credits only. After your first completed test, you can request US$5.00 or more in USDC in a supported country. You need a compatible wallet. Withdrawals are reviewed.
 - Recorded usability studies. You may need to talk through a task while sharing your screen.
 - Bug reporting. Check whether payment depends on a reproducible issue being accepted.
 - Playtesting. Check the required device, game genre and recording permissions.
@@ -530,7 +530,7 @@ Install the Tester Exchange companion app on your Android phone, link the phone 
 
 ### Frequently asked questions
 
-**How many completed paid tests earn at least US$5?** Seven eligible tests at US$0.75 each earn US$5.25.
+**How many completed paid tests earn at least US$5?** Seventeen eligible tests at US$0.30 each earn US$5.10.
 
 **Do I need a microphone or webcam to test Android apps?** No. On Tester Exchange you simply install pre-release apps from Google Play, open them for 30+ seconds daily for 14 days, and optionally send written bug notes.
 
@@ -983,7 +983,7 @@ Google requires personal developer accounts created after 13 November 2023 to ru
 
 ### What you earn
 
-- Each paid test earns US$0.75 only after 14 days verified by the Tester Exchange app. Separate from the completion reward, eligible new testers can earn US$0.50 for verifying 3 apps within 48 hours. Verify every active app each day to qualify for US$0.10 per day with 3–9 apps or US$0.30 with 10 or more.
+- New independent testers earn US$0.30 per paid test after 14 verified days. Exchange tests earn credits only. Separate from the completion reward, eligible new testers can earn US$0.50 for verifying 3 apps within 48 hours. Verify every active app each day to qualify for US$0.10 per day with 3–9 apps or US$0.30 with 10 or more.
 
 ### How it works, step by step
 
@@ -1020,7 +1020,7 @@ It suits people who already spend time on their phone and like trying new apps, 
 
 ### Frequently asked questions
 
-**How much can I earn testing apps?** Each paid test earns US$0.75 only after 14 days verified by the Tester Exchange app.
+**How much can I earn testing apps?** New independent testers earn US$0.30 per paid test after 14 verified days. Exchange tests earn credits only.
 
 **What is the minimum payout?** After your first completed test, you can request US$5.00 or more in USDC in a supported country. You need a compatible wallet. Withdrawals are reviewed.
 
@@ -1043,7 +1043,7 @@ A test can be available in Google Play while payouts are unavailable in your cou
 
 ### When do tests pay?
 
-Each paid test earns US$0.75 only after 14 days verified by the Tester Exchange app.
+New independent testers earn US$0.30 per paid test after 14 verified days. Exchange tests earn credits only.
 
 Install the Tester Exchange companion app on your Android phone, link the phone and enable Usage Access. Use each assigned app for at least 30 seconds daily and check that the day was verified.
 
@@ -2403,7 +2403,7 @@ Start with a single test and make sure the first day registers before taking on 
 
 ### How testing rewards work
 
-Each paid test earns US$0.75 only after 14 days verified by the Tester Exchange app.
+New independent testers earn US$0.30 per paid test after 14 verified days. Exchange tests earn credits only.
 
 Separate from the completion reward, eligible new testers can earn US$0.50 for verifying 3 apps within 48 hours. Verify every active app each day to qualify for US$0.10 per day with 3–9 apps or US$0.30 with 10 or more.
 
@@ -2411,7 +2411,7 @@ An eligible referral earns US$1.00 after your friend completes 3 verified testin
 
 ### How much do seven tests pay?
 
-Seven completed paid tests earn US$5.25. If you finish only six, the total is US$4.50.
+Seven completed paid tests earn US$2.10. If you finish only six, the total is US$1.80.
 
 ### Set up your first test
 
@@ -2427,7 +2427,7 @@ After your first completed test, you can request US$5.00 or more in USDC in a su
 
 **Is Tester Exchange legit?** Yes. Real Android developers pay for 14-day Google Play closed tests, and a share of every paid order funds tester cash payouts. All apps are installed from the official Google Play Store.
 
-**Does installing an app earn a payment?** Each paid test earns US$0.75 only after 14 days verified by the Tester Exchange app.
+**Does installing an app earn a payment?** New independent testers earn US$0.30 per paid test after 14 verified days. Exchange tests earn credits only.
 
 **Do I have to pay anything to join?** No. Testing apps is 100% free — you never pay to join or install free closed-test apps.
 
@@ -4225,7 +4225,7 @@ An eligible referral earns US$1.00 after your friend completes 3 verified testin
 
 **How many friends can I invite?** You can earn up to 100 paid referrals (US$100). After your first completed test, you can request US$5.00 or more in USDC in a supported country. You need a compatible wallet. Withdrawals are reviewed.
 
-**What does my friend get?** Each paid test earns US$0.75 only after 14 days verified by the Tester Exchange app.
+**What does my friend get?** New independent testers earn US$0.30 per paid test after 14 verified days. Exchange tests earn credits only.
 
 ---
 

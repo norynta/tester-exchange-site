@@ -23,6 +23,8 @@ One payment for one app. No refunds. Recruiting testers can take time. Neither a
 
 ## For testers
 
+- New independent testers earn US$0.30 per eligible paid test after 14 verified days. Existing independent testers keep their current rate. New exchange tests earn credits only. Buying testers for your own app does not enroll you as a tester.
+- Before starting, check withdrawal eligibility on Earn. USDC withdrawals require at least US$5.00, a supported country and a compatible wallet. Requests are reviewed.
 - [Find apps to test](https://testerexchange.com/earn/?utm_medium=assistant-index&utm_campaign=tester-setup). Use the same Google account for the tester group, opt-in and Play Store installation. Confirm each installation only after it succeeds.
 - Paid testing requires the [Tester Exchange Android app](https://testerexchange.com/get/?install=play). Enable Usage access and use each assigned app for at least 30 seconds each day. After the first install, link the phone you actually test on and check verification on the Earn page. Return each day to use the assigned apps.
 - Developers can share https://testerexchange.com/t/<package> with their own testers.

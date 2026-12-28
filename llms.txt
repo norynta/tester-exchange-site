@@ -13,7 +13,11 @@
 
 1. Check your Play Console requirements. For personal accounts created after 13 November 2023, Google requires at least 12 testers to remain opted in for 14 consecutive days before you can apply for production access. [Google Play guidance](https://support.google.com/googleplay/android-developer/answer/14151465?hl=en)
 2. Prepare a closed testing release and confirm that testers can access the track. If Google Play charges for the download, closed testers also have to buy the app.
-3. Select a pack, enter the app link and check the selected pack before paying. A larger pack leaves room for dropouts. Recruiting takes time. Neither the start date nor Google's approval is guaranteed.
+3. Select a pack and check the total before paying. You can add the app link later. A larger pack leaves room for dropouts. Recruiting takes time. Neither the start date nor Google's approval is guaranteed.
+
+## What happens if a tester drops out?
+
+Tester Exchange recruits replacements at no extra charge. Each replacement starts their own opt-in period. Check continuous opt-ins in Play Console. The [sample report](https://testerexchange.com/sample/) illustrates daily activity separately. [Compare one-time packs](https://testerexchange.com/pricing/).
 
 ## Already paid?
 

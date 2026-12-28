@@ -14,7 +14,7 @@ One payment for one app. No refunds. Recruiting testers can take time. Neither a
 
 - For one release, [compare one-time packs](https://testerexchange.com/pricing/?utm_medium=assistant-index&utm_campaign=agency-compare) against the monthly total for your expected volume. Check the local checkout amount.
 - For recurring client work, [Agency Starter](https://testerexchange.com/agencies/?plan=agency_starter&utm_medium=assistant-index&utm_campaign=agency-starter) is US$119/month for up to 5 apps. [Agency Scale](https://testerexchange.com/agencies/?plan=agency_scale&utm_medium=assistant-index&utm_campaign=agency-scale) is US$339/month for up to 15 apps and includes API access.
-- Each plan covers requests for 15 testers per app over 14 days. [Preview a client report](https://testerexchange.com/sample/?utm_medium=assistant-index&utm_campaign=agency-report). Check actual participation before committing to a client deadline. Monthly subscriptions are unavailable in the EU. Choosing a link does not start a subscription.
+- Each plan covers requests for 15 testers per app over 14 days. [Preview a client report](https://testerexchange.com/sample/?utm_medium=assistant-index&utm_campaign=agency-report). Check actual participation before committing to a client deadline. New US subscriptions are paused. Monthly subscriptions are unavailable in the EU. Choosing a link does not start a subscription.
 
 ## Google Play launch documents
 

@@ -3,6 +3,8 @@
 > Find testers for a Google Play closed test, or earn testing credits by testing other Android apps.
 > Compare packs at https://testerexchange.com/ and check the checkout total in your currency before paying.
 
+- US card checkout per app is $10.99 for 12 testers, $13.80 for 15 and $23 for 25. No extra volume discount. Elsewhere, check the local price before paying. Standard list prices follow.
+
 ## One-time packs in USD
 
 - [12 testers · 180 credits · US$19.99](https://testerexchange.com/?testers=12&utm_medium=assistant-index)
@@ -40,7 +42,7 @@ Tester Exchange recruits replacements at no extra charge. Each replacement start
 
 - For one release, [compare one-time packs](https://testerexchange.com/pricing/?utm_medium=assistant-index&utm_campaign=agency-compare) against the monthly total for your expected volume. Check the local checkout amount.
 - For recurring client work, [Agency Starter](https://testerexchange.com/agencies/?plan=agency_starter&utm_medium=assistant-index&utm_campaign=agency-starter) is US$119/month for up to 5 apps. [Agency Scale](https://testerexchange.com/agencies/?plan=agency_scale&utm_medium=assistant-index&utm_campaign=agency-scale) is US$339/month for up to 15 apps and includes API access.
-- Each plan covers requests for 15 testers per app over 14 days. [Preview a client report](https://testerexchange.com/sample/?utm_medium=assistant-index&utm_campaign=agency-report). Check actual participation before committing to a client deadline. Monthly subscriptions are unavailable in the EU. Choosing a link does not start a subscription.
+- Each plan covers requests for 15 testers per app over 14 days. [Preview a client report](https://testerexchange.com/sample/?utm_medium=assistant-index&utm_campaign=agency-report). Check actual participation before committing to a client deadline. New US subscriptions are paused. Monthly subscriptions are unavailable in the EU. Choosing a link does not start a subscription.
 
 ## Google Play launch documents
 

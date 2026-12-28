@@ -21,8 +21,17 @@
   var LOW = { IN:1, PK:1, BD:1, ID:1, PH:1, VN:1, NG:1, EG:1, NP:1, LK:1, GH:1, TZ:1, UG:1, ET:1, MM:1, KH:1, UZ:1, DZ:1, TN:1, ZW:1, ZM:1, SN:1, CM:1, CI:1, RW:1 }
   var MID = { BR:1, MX:1, TR:1, TH:1, ZA:1, CO:1, AR:1, PE:1, MY:1, PL:1, RO:1, UA:1, KE:1, MA:1, CL:1, EC:1, CR:1, DO:1, GT:1, KZ:1, AZ:1, GE:1, RS:1, BG:1, HU:1, CZ:1, SK:1, HR:1, GR:1, JO:1 }
   var PPP = { '12.99': [11.99, 8.99], '14.99': [13.99, 11.99], '24.99': [22.99, 16.99], '19.99': [16.99, 12.99], '29.99': [24.99, 18.99], '59.99': [49.99, 34.99] }
-  var info
-  try { info = TZ[Intl.DateTimeFormat().resolvedOptions().timeZone] } catch (e) { return }
+  var info, zone
+  try { zone = Intl.DateTimeFormat().resolvedOptions().timeZone; info = TZ[zone] } catch (e) { return }
+  // Visitors travelling abroad may have a different billing country.
+  if (/^(America\/(New_York|Chicago|Denver|Los_Angeles|Phoenix|Anchorage|Detroit|Boise)|Pacific\/Honolulu)$/.test(zone)) {
+    var us = { '19.99': '$10.99', '29.99': '$13.80', '59.99': '$23.00' }
+    els.forEach(function (el) {
+      var price = us[el.getAttribute('data-usd')]
+      if (price) el.textContent = 'US ' + price
+    })
+    return
+  }
   if (!info) return
   var cc = info[0], cur = info[1]
   function pppUsd(raw) {

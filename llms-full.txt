@@ -66,13 +66,13 @@ Installs from people who never open the app, or one shared phone with many accou
 - Friends and family. Free, but most people don't have 12 Android users willing to open an app daily for two weeks.
 - Test-for-test communities. Developers test each other's apps. Free, and testers understand what's needed. The risk is people who opt in and never open your app.
 - Paid tester services. Usually US$10–35 per app. Fast, but you're trusting that the testers are real and active.
-- Tester Exchange. A free test-for-test exchange: testers open each app once a day from their phone's browser, every day is recorded, and testers are paid in credits only for the days they actually opened the app.
+- Tester Exchange. A free test-for-test exchange: testers use assigned Android apps and earn credits for verified activity.
 
 ### How Tester Exchange works
 
 1. Add your app: paste its Google Play link at /start.
 2. Choose how to get testers: free (your phone is given apps to test, a minute a day, and each app you test brings a tester to yours) or skip testing with credits (paid apps get testers first).
-3. Open testerexchange.com/earn in your Android phone's browser and sign in with Google. There's no app to install.
+3. Open testerexchange.com/earn in your Android phone's browser and sign in with Google. Install each assigned app from Google Play. Paid testing also requires the Tester Exchange companion app with Usage access enabled.
 4. Add your testers to your closed test in Play Console.
 5. Testers open your app every day for 14 days, and each day they open it is recorded.
 6. After 14 days, open your report: daily active testers, feedback, and draft answers for Play Console's production-access questions.
@@ -453,7 +453,7 @@ For agent-to-agent setups, Tester Exchange publishes an A2A agent card at https:
 ## How to become an Android app tester
 URL: https://testerexchange.com/guide/become-an-android-app-tester/
 
-You don't need a job title or a special device to test apps. Any Android phone with a Google Account can join tests of apps that aren't public yet. There are three ways in: early access apps in the Play Store, beta versions of apps you already use, and closed tests that developers need real testers for. The last one is where testers are needed most, and you can join those from your phone's browser at https://testerexchange.com/earn.
+You can start testing Android apps for free with a Google Account and a real Android phone. Try a public beta for early access, or join a closed test to give a developer feedback. For paid tests on Tester Exchange, you also need the Android companion app to verify daily use.
 
 ### 1. Early access and beta apps in the Play Store
 
@@ -477,10 +477,10 @@ Closed tests don't appear in the Play Store. You join through an opt-in link fro
 
 ### Step by step
 
-1. On your Android phone, open https://testerexchange.com/earn and sign in.
-2. Tap the green button. The first time, it asks you to join the testers group (once), then to become a tester on Google Play.
-3. Install the app from Google Play through the test link and open it.
-4. Use it for a minute or two every day for 14 days, on a different screen each day.
+1. Open https://testerexchange.com/earn on your Android phone and sign in with Google. For paid tests, check withdrawal eligibility before you start. Assignments depend on availability.
+2. For paid testing, install the Tester Exchange companion app and enable Usage access.
+3. Use the same Google Account to join the tester group, opt in and install the assigned app through its Google Play test link. Confirm the install only after it succeeds.
+4. Link the phone you test on. Each day for 14 days, use a feature for at least 30 seconds. For example, save a draft and reopen it. Then check that the day is verified on Earn. If the day is missing, check Usage access for the companion app and confirm that you linked the phone you just used.
 5. Send short feedback when something breaks or confuses you: what you did, what you expected, what happened.
 6. Stay opted in and keep the app installed until day 14.
 

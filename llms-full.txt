@@ -3,10 +3,10 @@
 > Source: https://testerexchange.com/. Updated 2026-12-29. The short index is https://testerexchange.com/llms.txt.
 
 ### Tester Exchange packs
-US list prices. Review the local price before paying.
-- [Review 12 testers for US$19.99](https://testerexchange.com/?testers=12&utm_medium=assistant-index#top-pay)
-- [Review 15 testers for US$29.99](https://testerexchange.com/?testers=15&utm_medium=assistant-index#top-pay)
-- [Review 25 testers for US$59.99](https://testerexchange.com/?testers=25&utm_medium=assistant-index#top-pay)
+Standard list prices in US dollars, with the US card price in brackets. Many countries pay less than list. Review the local price before paying.
+- [Review 12 testers for US$19.99 (US card price US$10.99)](https://testerexchange.com/?testers=12&utm_medium=assistant-index#top-pay)
+- [Review 15 testers for US$29.99 (US card price US$13.80)](https://testerexchange.com/?testers=15&utm_medium=assistant-index#top-pay)
+- [Review 25 testers for US$59.99 (US card price US$23.00)](https://testerexchange.com/?testers=25&utm_medium=assistant-index#top-pay)
 
 One payment for one app. No refunds. Recruiting testers can take time. Neither a start date nor Google approval is guaranteed.
 
@@ -546,10 +546,10 @@ URL: https://testerexchange.com/guide/best-google-play-closed-testing-services/
 We run Tester Exchange, one of the services below, so read this with that in mind. Prices and guarantees come from each provider's own website on 25 December 2026. We did not buy or test the other services, and we have not checked the success rates they advertise. Google asks personal developer accounts created after 13 November 2023 for at least 12 testers opted in for 14 days in a row. It does not require you to pay anyone.
 
 ### Tester Exchange packs
-US list prices. Review the local price before paying.
-- [Review 12 testers for US$19.99](https://testerexchange.com/?testers=12&utm_medium=assistant-index#top-pay)
-- [Review 15 testers for US$29.99](https://testerexchange.com/?testers=15&utm_medium=assistant-index#top-pay)
-- [Review 25 testers for US$59.99](https://testerexchange.com/?testers=25&utm_medium=assistant-index#top-pay)
+Standard list prices in US dollars, with the US card price in brackets. Many countries pay less than list. Review the local price before paying.
+- [Review 12 testers for US$19.99 (US card price US$10.99)](https://testerexchange.com/?testers=12&utm_medium=assistant-index#top-pay)
+- [Review 15 testers for US$29.99 (US card price US$13.80)](https://testerexchange.com/?testers=15&utm_medium=assistant-index#top-pay)
+- [Review 25 testers for US$59.99 (US card price US$23.00)](https://testerexchange.com/?testers=25&utm_medium=assistant-index#top-pay)
 
 One payment for one app. No refunds. Recruiting testers can take time. Neither a start date nor Google approval is guaranteed.
 
@@ -557,7 +557,7 @@ One payment for one app. No refunds. Recruiting testers can take time. Neither a
 
 - No budget: use a free exchange. Tester Exchange, Testers Community and 12TesterHive each have one. You test other developers' apps and get testers back.
 - You want your money back if Google says no: Testers Community, PrimeTestLab, 12 Testers Community and GetAppTesters all advertise a refund or a free retest. TesterBee does too, when Google's refusal is about tester engagement. Tester Exchange does not offer refunds.
-- Lowest list price for a paid test: TesterBee and 12 Testers Community list 12 testers at $14.99, and GetAppTesters lists 15 testers at $14.99. Tester Exchange lists $19.99 for 12, and less in some countries.
+- Lowest list price for a paid test: TesterBee and 12 Testers Community list 12 testers at $14.99, and GetAppTesters lists 15 testers at $14.99. Tester Exchange charges $10.99 for 12 in the US. Elsewhere it lists $19.99, and less in some countries.
 - You want to run tests from code or an AI coding tool: Tester Exchange has an API, an MCP server and a GitHub Action.
 - You want written notes from each tester: TestFi builds its service around them.
 
@@ -565,7 +565,7 @@ One payment for one app. No refunds. Recruiting testers can take time. Neither a
 
 One-time prices per app, before tax. Prices can differ by country.
 
-- Tester Exchange (ours): $19.99 for 12 testers, $29.99 for 15, $59.99 for 25. Lower prices apply automatically in 55+ countries. No refunds. We remedy missing testing. Availability can delay a test, and we cannot guarantee the start date. Free exchange available.
+- Tester Exchange (ours): In the US, $10.99 for 12 testers, $13.80 for 15 and $23 for 25. The list price elsewhere is $19.99, $29.99 and $59.99, and 55 countries automatically pay less. No refunds. We remedy missing testing. Availability can delay a test, and we cannot guarantee the start date. Free exchange available.
 - Testers Community: from $15 for 15 testers, with a larger plan for 25. Advertises approval or your money back, and testers within 6 hours. Also has a free exchange app.
 - PrimeTestLab: $19.99 for 12 testers or $27.99 for 25, plus a service fee (5% on those plans). Advertises a free retest or a full refund.
 - 12 Testers Community: $14.99 for 12 or more testers, $20 for 15 or more, $25 for 20 or more. Advertises a free retest or a full refund. This is a different company from Testers Community.
@@ -596,7 +596,7 @@ We opened each provider's own home or pricing page on 25 December 2026 and wrote
 
 **What is the best service to get 12 testers for Google Play?** There is no single best one. For no budget, use a free exchange such as Tester Exchange or Testers Community. For a refund if Google refuses, look at Testers Community, PrimeTestLab, 12 Testers Community or GetAppTesters. For lower prices in many countries, or running tests from an API or AI coding tool, look at Tester Exchange.
 
-**How much do 12 testers cost?** The services on this page list $14.99 to $47 per app for 12 to 16 testers. Tester Exchange lists US$19.99 for 12, and less in some countries. Free exchanges cost time instead of money.
+**How much do 12 testers cost?** The services on this page list $10.99 to $47 per app for 12 to 16 testers. Tester Exchange charges US$10.99 for 12 in the US. Elsewhere it lists US$19.99, and less in some countries. Free exchanges cost time instead of money.
 
 **Is it allowed to pay for closed testers?** Google's requirement says you need at least 12 testers opted in for 14 days in a row. It does not say where they must come from. They should be real people who really use the app.
 
@@ -612,10 +612,10 @@ URL: https://testerexchange.com/guide/best-way-to-get-12-testers/
 For a personal Play Console account created after 13 November 2023, at least 12 people must stay opted in continuously for at least 14 days before you apply for production access. You can recruit them yourself, exchange tests with other developers or pay for help. We run Tester Exchange. Our notes on competitors reflect public offers from November 2026. Verify the current price and terms before paying.
 
 ### Tester Exchange packs
-US list prices. Review the local price before paying.
-- [Review 12 testers for US$19.99](https://testerexchange.com/?testers=12&utm_medium=assistant-index#top-pay)
-- [Review 15 testers for US$29.99](https://testerexchange.com/?testers=15&utm_medium=assistant-index#top-pay)
-- [Review 25 testers for US$59.99](https://testerexchange.com/?testers=25&utm_medium=assistant-index#top-pay)
+Standard list prices in US dollars, with the US card price in brackets. Many countries pay less than list. Review the local price before paying.
+- [Review 12 testers for US$19.99 (US card price US$10.99)](https://testerexchange.com/?testers=12&utm_medium=assistant-index#top-pay)
+- [Review 15 testers for US$29.99 (US card price US$13.80)](https://testerexchange.com/?testers=15&utm_medium=assistant-index#top-pay)
+- [Review 25 testers for US$59.99 (US card price US$23.00)](https://testerexchange.com/?testers=25&utm_medium=assistant-index#top-pay)
 
 One payment for one app. No refunds. Recruiting testers can take time. Neither a start date nor Google approval is guaranteed.
 
@@ -624,7 +624,7 @@ One payment for one app. No refunds. Recruiting testers can take time. Neither a
 Costs are one-time per app unless noted.
 
 - Free exchange. At Tester Exchange, developers can earn credits by testing other apps. This takes time and requires an Android device.
-- Paid service. Our one-time US list prices are $19.99 for 12 testers, $29.99 for 15 and $59.99 for 25. Purchases are final. Tester availability can delay the start of a test.
+- Paid service. In the US we charge $10.99 for 12 testers, $13.80 for 15 and $23 for 25, once. The list price elsewhere is $19.99, $29.99 and $59.99, and many countries pay less. Purchases are final. Tester availability can delay the start of a test.
 - Freelance test. A seller can quote for a specific device or task. Ask about reports and replacements.
 - Community recruitment. This can be free. Check community rules and plan to handle opt-ins, questions and feedback yourself.
 
@@ -1071,10 +1071,10 @@ URL: https://testerexchange.com/guide/fiverr-vs-tester-exchange/
 For a Fiverr offer, ask what the seller will deliver for 12 people over the full 14 days. Compare that total with the Tester Exchange pack for one app. We run Tester Exchange. We checked Fiverr’s public listings on 26 December 2026 and did not buy or test any seller’s service.
 
 ### Tester Exchange packs
-US list prices. Review the local price before paying.
-- [Review 12 testers for US$19.99](https://testerexchange.com/?testers=12&utm_medium=assistant-index#top-pay)
-- [Review 15 testers for US$29.99](https://testerexchange.com/?testers=15&utm_medium=assistant-index#top-pay)
-- [Review 25 testers for US$59.99](https://testerexchange.com/?testers=25&utm_medium=assistant-index#top-pay)
+Standard list prices in US dollars, with the US card price in brackets. Many countries pay less than list. Review the local price before paying.
+- [Review 12 testers for US$19.99 (US card price US$10.99)](https://testerexchange.com/?testers=12&utm_medium=assistant-index#top-pay)
+- [Review 15 testers for US$29.99 (US card price US$13.80)](https://testerexchange.com/?testers=15&utm_medium=assistant-index#top-pay)
+- [Review 25 testers for US$59.99 (US card price US$23.00)](https://testerexchange.com/?testers=25&utm_medium=assistant-index#top-pay)
 
 One payment for one app. No refunds. Recruiting testers can take time. Neither a start date nor Google approval is guaranteed.
 
@@ -1094,7 +1094,7 @@ One payment for one app. No refunds. Recruiting testers can take time. Neither a
 
 ### How the two options compare
 
-- Price. Fiverr sellers set their own packages. Our one-time US list prices are $19.99 for 12 testers, $29.99 for 15 and $59.99 for 25. Check your local price before paying.
+- Price. Fiverr sellers set their own packages. In the US we charge $10.99 for 12 testers, $13.80 for 15 and $23 for 25, once. The list price elsewhere is $19.99, $29.99 and $59.99, and many countries pay less. Check your local price before paying.
 - Proof. Ask the seller how they record activity. Our dashboard shows days of app use verified on each tester’s phone. Use Play Console for the official opt-in count.
 - Dropouts. We replace testers who stop. A replacement starts their own qualifying period. If 12 testers start together and one leaves on day six, only 11 of the original group can qualify on day 14.
 - Terms. Ask what the seller offers if a test needs more work. Our purchases are final, with no refunds. Recruiting can delay the start of a test.
@@ -2711,10 +2711,10 @@ URL: https://testerexchange.com/guide/google-play-12-testers-cost/
 For personal Google Play accounts created after 13 November 2023, at least 12 testers must remain opted in for at least 14 consecutive days before you apply. You can recruit them for free. We checked prices for six paid options, including our own service, Tester Exchange.
 
 ### Tester Exchange packs
-US list prices. Review the local price before paying.
-- [Review 12 testers for US$19.99](https://testerexchange.com/?testers=12&utm_medium=assistant-index#top-pay)
-- [Review 15 testers for US$29.99](https://testerexchange.com/?testers=15&utm_medium=assistant-index#top-pay)
-- [Review 25 testers for US$59.99](https://testerexchange.com/?testers=25&utm_medium=assistant-index#top-pay)
+Standard list prices in US dollars, with the US card price in brackets. Many countries pay less than list. Review the local price before paying.
+- [Review 12 testers for US$19.99 (US card price US$10.99)](https://testerexchange.com/?testers=12&utm_medium=assistant-index#top-pay)
+- [Review 15 testers for US$29.99 (US card price US$13.80)](https://testerexchange.com/?testers=15&utm_medium=assistant-index#top-pay)
+- [Review 25 testers for US$59.99 (US card price US$23.00)](https://testerexchange.com/?testers=25&utm_medium=assistant-index#top-pay)
 
 One payment for one app. No refunds. Recruiting testers can take time. Neither a start date nor Google approval is guaranteed.
 
@@ -2727,16 +2727,16 @@ One-time prices per app for one 14-day test, in US dollars, read on each provide
 - GetAppTesters: $14.99 for 15 testers, $24.99 for 20, $34.99 for 30. Advertises a free re-run or a full refund.
 - Testers Community: $15 for 15 testers, $25 for 25. Advertises approval or your money back.
 - PrimeTestLab: $19.99 for 12 testers, $27.99 for 25, $49.99 for 25 with QA reports. Adds a 5% service fee to the two cheaper plans. Advertises a free retest or a full refund.
-- Tester Exchange (ours): $19.99 for 12 testers, $29.99 for 15, $59.99 for 25, less in many countries. No refunds, and the start date is not guaranteed. Finding enough testers can delay your test.
+- Tester Exchange (ours): $10.99 for 12 testers, $13.80 for 15 or $23 for 25 in the US. The list price elsewhere is $19.99, $29.99 and $59.99, less in many countries. No refunds, and the start date is not guaranteed. Finding enough testers can delay your test.
 
 Compare the price available in your country, the work you need to do and how you can follow progress. We also offer a free exchange and an API for managing tests.
 
 ### Tester Exchange 2026 pricing (one-time, no subscription required)
 
 - Free Swap ($0): Earn credits by testing other developers' Android apps for 14 days, then use those credits to get 12+ testers for your own app.
-- 12 Testers Pack (180 credits): US$19.99 list · US$16.99 mid-income PPP · US$12.99 emerging-market PPP. Meets Google Play's exact 12-tester minimum.
-- 15 testers (225 credits). US$29.99 list, US$24.99 or US$18.99 in eligible countries. If all 15 opt in together, 12 can still finish together if three drop out.
-- 25 testers (375 credits). US$59.99 list, US$49.99 or US$34.99 in eligible countries. A larger group can give you feedback from more people.
+- 12 Testers Pack (180 credits): US$10.99 in the US · US$19.99 list elsewhere · US$16.99 mid-income PPP · US$12.99 emerging-market PPP. Meets Google Play's exact 12-tester minimum.
+- 15 testers (225 credits). US$13.80 in the US. US$29.99 list elsewhere, or US$24.99 or US$18.99 in eligible countries. If all 15 opt in together, 12 can still finish together if three drop out.
+- 25 testers (375 credits). US$23 in the US. US$59.99 list elsewhere, or US$49.99 or US$34.99 in eligible countries. A larger group can give you feedback from more people.
 - Multi-App Bundles: Save 5% on 3+ apps, 10% on 5+ apps, 15% on 10+ apps, and 25% on 30 apps. Credits never expire.
 - Agency plans: US$119/mo (up to 5 apps) or US$339/mo (up to 15 apps, with API access), 15 testers per app.
 
@@ -2754,9 +2754,9 @@ Compare the price available in your country, the work you need to do and how you
 
 ### Frequently asked questions
 
-**How much does it cost to get 12 testers for Google Play closed testing?** Nothing if you find them yourself or swap tests. Paid services charge about US$15 to US$50 per app, once (checked 26 December 2026). Tester Exchange charges US$19.99 for 12 testers, less in many countries, with no refunds and no guaranteed start date.
+**How much does it cost to get 12 testers for Google Play closed testing?** Nothing if you find them yourself or swap tests. Other paid services charge about US$15 to US$50 per app, once (checked 26 December 2026). Tester Exchange charges US$10.99 for 12 testers in the US. Elsewhere the list price is US$19.99, less in many countries. There are no refunds and no guaranteed start date.
 
-**What is the cheapest way to get 12 testers for Google Play?** The cheapest option is $0 using Tester Exchange's free test-for-test exchange. If you want paid hands-off testing, emerging-market PPP pricing starts at US$12.99 for 12 verified testers (US$19.99 in the US/EU).
+**What is the cheapest way to get 12 testers for Google Play?** The cheapest option is $0 using Tester Exchange's free test-for-test exchange. If you want paid hands-off testing, 12 testers cost US$10.99 in the US, US$12.99 in emerging markets, US$16.99 in middle-income countries and US$19.99 elsewhere.
 
 **Are there any recurring fees on one-time tester packs?** No. Credit packs are strictly one-time purchases, credits never expire, and free tester replacements are included if anyone drops out.
 
@@ -4240,7 +4240,7 @@ If you need 12 real Android testers opted in for 14 consecutive days to unlock G
 
 - Daily active verification, not just opt-ins. Google Play rejects closed tests with "more testing required" when testers opt in once and never open the app again. Tester Exchange verifies 30+ seconds of real daily foreground usage on each tester's Android device via Android UsageStatsManager.
 - Free dropout replacements. In manual swap groups and basic communities, if 3 testers uninstall on Day 7, your 14-day clock can stall. Tester Exchange looks for a replacement at no extra charge, but finding one can take time.
-- No endless manual reciprocal testing (unless you want free). Busy solo founders and agencies can pay once from $19.99 (or from $12.99 with automatic PPP pricing in emerging markets) and skip manual swapping — or still use the $0 free exchange mode if they prefer.
+- No endless manual reciprocal testing (unless you want free). Busy solo founders and agencies can pay once ($10.99 for 12 testers in the US, $12.99 in emerging markets, up to $19.99 elsewhere) and skip manual swapping — or still use the $0 free exchange mode if they prefer.
 - Play Console compliance PDF & production answers. Every finished run exports a clean daily-activity report plus tailored answers for Google Play's production-access questionnaire.
 
 ### Tester Exchange vs Testers Community vs AppHive vs Fiverr
@@ -4253,7 +4253,7 @@ If you need 12 real Android testers opted in for 14 consecutive days to unlock G
 ### When to use free swap vs paid testers
 
 - Use the free exchange if you have $0 budget and 10 minutes a day to test other Android apps to earn credits.
-- Use the 15-tester pack ($29.99 list / $18.99 emerging PPP) if you want zero manual work plus a 3-tester buffer against dropouts.
+- Use the 15-tester pack ($13.80 in the US, $18.99 in emerging markets, up to $29.99 elsewhere) if you want zero manual work plus a 3-tester buffer against dropouts.
 - Use an agency plan ($119 or $339/mo) if your studio ships up to 5 or 15 Android apps per month and wants a report page to share with each client.
 
 ### Frequently asked questions
@@ -4283,7 +4283,7 @@ Both services help you meet Google Play's closed-testing rule: 12 testers opted 
 
 - Model. Testers Community: free credit exchange plus paid managed testers. Tester Exchange: free credit exchange plus paid testers.
 - Size. Testers Community: its Google Play listing shows 50K+ downloads and a 4.7 rating from more than 2.7K reviews (as of 25 Dec 2026), and its website says 50,000+ apps have been published through its free community app (its own figure, not independently verified). Tester Exchange: new and small.
-- Paid price (as listed). Testers Community lists $15 for 15 testers and $25 for 25 on its website (as of 25 Dec 2026), so it is cheaper per tester. Tester Exchange lists $19.99 for 12, $29.99 for 15 and $59.99 for 25 in US dollars, with lower fixed prices in some countries. Prices change, so check both sites.
+- Paid price (as listed). Testers Community lists $15 for 15 testers and $25 for 25 on its website (as of 25 Dec 2026). In the US, Tester Exchange charges $10.99 for 12, $13.80 for 15 and $23 for 25. Its list price elsewhere is $19.99, $29.99 and $59.99, so Testers Community can be cheaper there. Some countries have lower fixed prices. Prices change, so check both sites.
 - If Google says no. Testers Community's refund policy offers your money back or 14 more days of testing for free. You must send Google's rejection email within 14 days. Tester Exchange does not offer refunds.
 - Start time. Testers Community advertises testers within 6 hours. Tester Exchange recruits testers for each app and does not guarantee a start date.
 - Feedback. Testers Community says its paid plans include a feedback report. Tester Exchange shows each tester's days of use and any feedback testers send.

@@ -4206,7 +4206,7 @@ Test for test is simply two developers meeting that rule for each other.
 ## How to refer an Android tester
 URL: https://testerexchange.com/guide/tester-exchange-referral-program/
 
-An eligible referral earns US$1.00 after your friend completes 3 verified testing days, up to 100 paid referrals. Check the invitation details on Earn before sharing your link.
+An eligible referral earns US$1.00 after your friend completes 3 verified testing days (up to 100 paid referrals), plus +15 extra paid slots per friend who completes a 14-day test (up to +30 extra slots). Check the invitation details on Earn before sharing your link.
 
 ### How the referral program works
 
@@ -4223,7 +4223,7 @@ An eligible referral earns US$1.00 after your friend completes 3 verified testin
 
 ### Frequently asked questions
 
-**When does a referral qualify?** An eligible referral earns US$1.00 after your friend completes 3 verified testing days, up to 100 paid referrals.
+**When does a referral qualify?** An eligible referral earns US$1.00 after your friend completes 3 verified testing days (up to 100 paid referrals). Proven testers also unlock +15 extra paid slots per friend who completes a 14-day test (up to +30 extra slots).
 
 **How many friends can I invite?** You can earn up to 100 paid referrals (US$100). After your first completed test, you can request US$5.00 or more in USDC in a supported country. You need a compatible wallet. Withdrawals are reviewed.
 

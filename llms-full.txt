@@ -990,10 +990,10 @@ Google requires personal developer accounts created after 13 November 2023 to ru
 ### How it works, step by step
 
 1. On your Android phone, open https://testerexchange.com/earn in your browser and sign in. Install the Tester Exchange companion app on the phone you will use. Link it to your account and enable Usage Access so the app can verify your test days.
-2. Your list of apps fills itself. Tap the green button: the first time, it asks you to join the testers group (once), then to become a tester on Google Play.
-3. Install the app from Google Play through the test link.
-4. Open the app and actually use it for a minute or two every day for 14 days. Try the main features, and send feedback if something breaks or confuses you.
-5. Stay in the test for all 14 days. Don't leave the test or uninstall the app early.
+2. Choose an assigned app on Earn. Use the same Google Account for the testers group (if required), the opt-in page and Google Play.
+3. Install the app through its Google Play test link. Confirm the install on Earn only after it succeeds. If the app is unavailable, report it from the setup checklist.
+4. Use a feature for at least 30 seconds each day. For example, change a setting, close the app and check whether it stays changed when you reopen it. Send the developer feedback if something breaks.
+5. Check on Earn that today’s use is verified before midnight UTC. If the day is missing, check Usage Access on the linked phone, reopen the companion to sync and refresh Earn. Stay opted in and keep using each app daily for all 14 days.
 
 ### The rules
 

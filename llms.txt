@@ -46,7 +46,6 @@ Tester Exchange recruits replacements at no extra charge. Each replacement start
 
 ## Google Play launch documents
 
-- For a store listing and Data Safety answers, [preview the Launch Kit sample listing](https://testerexchange.com/kit/?utm_medium=assistant-index&utm_campaign=launch-kit) before signing in. US$19 once. One form also drafts a privacy policy and account deletion page. Review all four drafts before submitting. The kit does not include testers or guarantee approval.
 - For one document, use the free [privacy policy generator](https://testerexchange.com/tools/privacy-policy-generator/) or [account deletion page generator](https://testerexchange.com/tools/account-deletion-page-generator/). [Production-access answers](https://testerexchange.com/tools/production-answers/) are a separate free tool.
 
 ## For testers

@@ -979,6 +979,10 @@ URL: https://testerexchange.com/guide/earn-money-testing-android-apps/
 
 Start with one app and check that your phone verifies its use. This guide covers how much a completed test earns, the time involved and the feedback developers need.
 
+### Is your first Android test counting?
+
+Check today’s status on Earn before midnight UTC. If your day is missing, choose the step where you got stuck.
+
 ### Why developers need testers
 
 Google requires personal developer accounts created after 13 November 2023 to run a closed test with at least 12 testers who stay opted in for 14 days in a row before the app can go public. Many solo developers don't know 12 Android users who will do that, so they look for testers. Google also checks whether testers actually used the app. That's why the work is simple but needs to be real: open the app and use it, every day, on your own phone.
@@ -1023,6 +1027,8 @@ It suits people who already spend time on their phone and like trying new apps, 
 ### Frequently asked questions
 
 **How much can I earn testing apps?** New independent testers earn US$0.30 per paid test after 14 verified days. Exchange tests earn credits only.
+
+**How do I check whether today’s Android test counted?** Open Earn and check today’s verification for the assigned app before midnight UTC. Installing alone is insufficient. Use a feature for at least 30 seconds, sync the linked companion app and refresh Earn.
 
 **What is the minimum payout?** After your first completed test, you can request US$5.00 or more in USDC in a supported country. You need a compatible wallet. Withdrawals are reviewed.
 

@@ -93,10 +93,30 @@
 
 <section id="first-day">
 <h2>Is your first Android test counting?</h2>
-<p>Check today’s status on Earn before midnight UTC. If your day is missing, choose the step where you got stuck.</p>
+<p>Use a feature in your assigned app for at least 30 seconds. Sync the companion app and check Earn before midnight UTC. If today’s use is missing, choose the step where you got stuck.</p>
 
 
-<details><summary>My phone isn’t linked</summary><p>Open the <a href="https://testerexchange.com/get/?install=play">Tester Exchange companion app</a> on the Android phone you use for testing. Link it to your Earn account and enable Usage Access so it can verify daily use.</p></details><details><summary>Google Play says the app is unavailable</summary><p>Check which Google Account is active in Play. Use that same account for the testers group if required, the opt-in page and Play. Retry the assigned test link. If it still fails, report it in the setup checklist. Only confirm a successful install.</p></details><details><summary>I installed the app but today is missing</summary><p>Use a real feature in the assigned app for at least 30 seconds. Check Usage Access on your linked phone, reopen the companion to sync, then refresh <a href="https://testerexchange.com/earn/?lang=en">testerexchange.com/earn</a>. Check each app separately before taking another test.</p></details>
+<p><strong id="test-cutoff">The testing day ends at midnight UTC.</strong>
+<a href="https://testerexchange.com/earn/?lang=en&amp;utm_campaign=r1405-1144">Check today’s verification on Earn</a></p>
+<script>
+(() => {
+  const cutoff = document.getElementById('test-cutoff')
+  const format = new Intl.DateTimeFormat('en', {
+    weekday: 'short', month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit', timeZoneName: 'short'
+  })
+  let timer
+  function refresh() {
+    clearTimeout(timer)
+    const now = Date.now()
+    const next = new Date(now).setUTCHours(24, 0, 0, 0)
+    cutoff.textContent = 'Verify before ' + format.format(next) + ' (your device time).'
+    timer = setTimeout(refresh, next - now)
+  }
+  refresh()
+  document.addEventListener('visibilitychange', refresh)
+  window.addEventListener('pageshow', refresh)
+})()
+</script><details><summary>My phone isn’t linked</summary><p>Open the <a href="https://testerexchange.com/get/?install=play">Tester Exchange companion app</a> on the Android phone you use for testing. Link it to your Earn account and enable Usage Access so it can verify daily use.</p></details><details><summary>Google Play says the app is unavailable</summary><p>Check which Google Account is active in Play. Use that same account for the testers group if required, the opt-in page and Play. Retry the assigned test link. If it still fails, report it in the setup checklist. Only confirm a successful install.</p></details><details><summary>I installed the app but today is missing</summary><p>Use a real feature in the assigned app for at least 30 seconds. Check Usage Access on your linked phone, reopen the companion to sync, then refresh <a href="https://testerexchange.com/earn/?lang=en">testerexchange.com/earn</a>. Check each app separately before taking another test.</p></details>
 
 </section>
 

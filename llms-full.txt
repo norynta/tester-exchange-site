@@ -981,7 +981,7 @@ Start with one app and check that your phone verifies its use. This guide covers
 
 ### Is your first Android test counting?
 
-Check today’s status on Earn before midnight UTC. If your day is missing, choose the step where you got stuck.
+Use a feature in your assigned app for at least 30 seconds. Sync the companion app and check Earn before midnight UTC. If today’s use is missing, choose the step where you got stuck.
 
 ### How many paid tests reach the US$5 minimum?
 

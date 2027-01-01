@@ -93,7 +93,7 @@ Every guide below is also in all 54 other site languages at /<lang>/<slug>/ (lan
 - [Organization vs personal Google Play developer account](https://testerexchange.com/guide/organization-vs-personal-developer-account/)
 - [Automate Google Play closed testing with AI agents](https://testerexchange.com/guide/automate-closed-testing-with-ai-agents/)
 - [Does the 14-day closed test reset when testers drop out?](https://testerexchange.com/guide/does-14-day-closed-test-reset/)
-- [Earn money testing Android apps: an honest guide](https://testerexchange.com/guide/earn-money-testing-android-apps/)
+- [Earn money testing Android apps — estimate completed tests to reach US$5](https://testerexchange.com/guide/earn-money-testing-android-apps/)
 - [How to become an Android app tester (Play Store early access, betas, closed tests)](https://testerexchange.com/guide/become-an-android-app-tester/)
 - [Get 12 free Google Play testers by testing other apps (credit math)](https://testerexchange.com/guide/get-free-testers-by-testing-apps/)
 - [Closed testing for games on Google Play: a guide for Unity, Unreal and Godot](https://testerexchange.com/guide/closed-testing-for-games/)

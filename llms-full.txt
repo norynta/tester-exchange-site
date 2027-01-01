@@ -983,6 +983,14 @@ Start with one app and check that your phone verifies its use. This guide covers
 
 Check today’s status on Earn before midnight UTC. If your day is missing, choose the step where you got stuck.
 
+### How many paid tests reach the US$5 minimum?
+
+Starting from zero, 16 completed paid tests earn US$4.80 and 17 earn US$5.10. You can finish them over time. Each requires 14 verified days at the new independent tester rate of US$0.30 per completed paid test.
+
+Try a sample cash balance below. Leave out pending rewards and exchange credits. This estimate excludes bonuses. Test availability varies.
+
+You need at least one completed test, a supported country and a compatible wallet to request USDC. Withdrawals are reviewed.
+
 ### Why developers need testers
 
 Google requires personal developer accounts created after 13 November 2023 to run a closed test with at least 12 testers who stay opted in for 14 days in a row before the app can go public. Many solo developers don't know 12 Android users who will do that, so they look for testers. Google also checks whether testers actually used the app. That's why the work is simple but needs to be real: open the app and use it, every day, on your own phone.
@@ -1029,6 +1037,8 @@ It suits people who already spend time on their phone and like trying new apps, 
 **How much can I earn testing apps?** New independent testers earn US$0.30 per paid test after 14 verified days. Exchange tests earn credits only.
 
 **How do I check whether today’s Android test counted?** Open Earn and check today’s verification for the assigned app before midnight UTC. Installing alone is insufficient. Use a feature for at least 30 seconds, sync the linked companion app and refresh Earn.
+
+**How many paid tests reach the US$5 minimum?** Starting from zero, 16 completed paid tests earn US$4.80 and 17 earn US$5.10. You can finish them over time. Each requires 14 verified days at the new independent tester rate of US$0.30 per completed paid test. You need at least one completed test, a supported country and a compatible wallet to request USDC. Withdrawals are reviewed.
 
 **What is the minimum payout?** After your first completed test, you can request US$5.00 or more in USDC in a supported country. You need a compatible wallet. Withdrawals are reviewed.
 
